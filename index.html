@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
-<meta name="description" content="HamGZ Studio: 61 alat online gratis untuk kreator, pelajar, dan guru Indonesia — hapus background & upscale AI, kompres gambar, OCR, gabung/kompres PDF, video ke MP3, kompres & potong video, subtitle, thumbnail YouTube, estimasi CPM, terbilang, nilai, QR code, CV, dan mockup. File diproses di perangkatmu, tidak diunggah.">
+<meta name="description" content="HamGZ Studio: 64 alat online gratis untuk kreator, pelajar, dan guru Indonesia — hapus background & upscale AI, kompres gambar, OCR, gabung/kompres PDF, video ke MP3, kompres & potong video, subtitle, thumbnail YouTube, estimasi CPM, terbilang, nilai, QR code, CV, dan mockup. File diproses di perangkatmu, tidak diunggah.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HamGZ Studio">
 <meta property="og:locale" content="id_ID">
 <meta property="og:title" content="HamGZ Studio — Alat Online Gratis">
-<meta property="og:description" content="61 alat gratis untuk kreator, pelajar, dan guru: gambar AI, video, PDF, sekolah, konten, motion graphic, CV & mockup. Tanpa daftar, file tidak diunggah.">
+<meta property="og:description" content="64 alat gratis untuk kreator, pelajar, dan guru: gambar AI, video, PDF, sekolah, konten, motion graphic, CV & mockup. Tanpa daftar, file tidak diunggah.">
 <meta name="twitter:card" content="summary">
 <title>HamGZ Studio — Alat Online Gratis</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -135,7 +135,7 @@ canvas.preview,img.preview,video.preview{max-width:100%;max-height:460px;border-
 <div class="hero">
 <span class="kicker"><i></i> Gratis · tanpa daftar · filemu tidak diunggah</span>
 <h1>Semua alat konten &amp; tugas, <span class="grad">satu studio.</span></h1>
-<p class="sub">Kompres gambar, urus subtitle, hitung CPM YouTube, sampai bantu tugas sekolah dan guru. Pilih alatnya, langsung pakai. File yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman ini memuat font dari Google; alat OCR/PDF/video/AI gambar memuat library, mesin, dan model AI dari CDN saat dipakai; alat Thumbnail mengambil gambar dari YouTube.</p>
+<p class="sub">Kompres gambar, urus subtitle, hitung CPM YouTube, sampai bantu tugas sekolah dan guru. Pilih alatnya, langsung pakai. File yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman ini memuat font dari Google; alat OCR/PDF/video/AI gambar/motion/mockup memuat library, mesin, dan model AI dari CDN saat dipakai; alat Thumbnail mengambil gambar dari YouTube.</p>
 <div class="search"><div class="box">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
 <input id="q" type="text" placeholder="Cari alat… mis. kompres, terbilang, thumbnail" aria-label="Cari alat">
@@ -151,10 +151,10 @@ canvas.preview,img.preview,video.preview{max-width:100%;max-height:460px;border-
 <button class="back" id="backBtn">← Semua alat</button>
 <div class="toolhead"><span class="badge" id="toolBadge"></span><h1 id="toolTitle"></h1><p class="sub" id="toolDesc" style="font-size:15.5px"></p></div>
 <div class="panel" id="toolBody"></div>
-<p class="hint">File yang kamu pilih diproses di browser kamu dan tidak diunggah ke server kami. Pengecualian yang perlu kamu tahu: halaman ini memuat font dari Google, alat OCR/PDF/video/AI gambar memuat library, mesin, dan model AI dari CDN saat dipakai, dan alat Thumbnail YouTube meminta gambar thumbnail ke server YouTube. Filemu sendiri tidak dikirim ke mana pun.</p>
+<p class="hint">File yang kamu pilih diproses di browser kamu dan tidak diunggah ke server kami. Pengecualian yang perlu kamu tahu: halaman ini memuat font dari Google, alat OCR/PDF/video/AI gambar/motion/mockup memuat library, mesin, dan model AI dari CDN saat dipakai, dan alat Thumbnail YouTube meminta gambar thumbnail ke server YouTube. Filemu sendiri tidak dikirim ke mana pun.</p>
 </main>
 
-<footer><div class="wrap"><b>HamGZ Studio</b> — studio alat online untuk kreator, pelajar, dan guru Indonesia.<br>Animasi &amp; klip: YouTube <b>HamGZ</b> · TikTok <b>@hamgzclip</b><br>Privasi: file yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman memuat font dari Google, alat OCR/PDF/video/AI gambar memuat library, mesin, dan model AI dari CDN saat dipakai, dan alat Thumbnail mengambil gambar dari YouTube.</div></footer>
+<footer><div class="wrap"><b>HamGZ Studio</b> — studio alat online untuk kreator, pelajar, dan guru Indonesia.<br>Animasi &amp; klip: YouTube <b>HamGZ</b> · TikTok <b>@hamgzclip</b><br>Privasi: file yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman memuat font dari Google, alat OCR/PDF/video/AI gambar/motion/mockup memuat library, mesin, dan model AI dari CDN saat dipakai, dan alat Thumbnail mengambil gambar dari YouTube.</div></footer>
 
 <script>
 "use strict";
@@ -207,8 +207,8 @@ var CATS=[
 {id:"guru",name:"Bantu Guru",icon:"users",desc:"Nilai akhir, acak kelompok, dan timer kelas."},
 {id:"konten",name:"Alat Konten",icon:"play",desc:"Thumbnail, estimasi penghasilan, caption, dan ide judul."},
 {id:"serbaguna",name:"Alat Serbaguna",icon:"grid",desc:"Diskon, PPN, cicilan, umur, QR, dan kata sandi."},
-{id:"motion",name:"Motion Graphic",icon:"motion",desc:"Animasi teks, easing, lower third, dan teks berjalan."},
-{id:"cv",name:"CV & Mockup",icon:"brief",desc:"Buat CV, surat lamaran, dan mockup HP siap unduh."}];
+{id:"motion",name:"Motion Graphic",icon:"motion",desc:"Animasi teks, rute perjalanan, transisi transparan, easing, dan lower third."},
+{id:"cv",name:"CV & Mockup",icon:"brief",desc:"Buat CV, surat lamaran, mockup HP, dan kemasan 3D siap unduh."}];
 
 /* status: live = berfungsi penuh, soon = segera hadir */
 var TOOLS=[
@@ -278,13 +278,13 @@ var TOOLS=[
 {id:"easing",cat:"motion",icon:"motion",name:"Easing & Spring",desc:"Bandingkan kurva gerak, salin cubic-bezier.",kw:"spring interpolate remotion"},
 {id:"lower-third",cat:"motion",icon:"video",name:"Lower Third PNG",desc:"Nama & jabatan jadi PNG transparan.",kw:"nama pembicara overlay"},
 {id:"teks-berjalan",cat:"motion",icon:"type",name:"Teks Berjalan",desc:"Running text untuk live & pengumuman.",kw:"marquee running"},
-{id:"rute-perjalanan",cat:"motion",icon:"motion",name:"Animasi Rute Perjalanan",desc:"Garis rute bergerak di peta.",kw:"travel map",soon:1},
-{id:"transisi-transparan",cat:"motion",icon:"wand",name:"Transisi Transparan",desc:"Aset transisi siap tempel di editor.",kw:"overlay alpha",soon:1},
+{id:"rute-perjalanan",cat:"motion",icon:"motion",name:"Animasi Rute Perjalanan",desc:"Rute melengkung + ikon bergerak, unduh WebM.",kw:"travel map peta perjalanan pesawat mobil kereta kapal rute kota"},
+{id:"transisi-transparan",cat:"motion",icon:"wand",name:"Transisi Transparan",desc:"Overlay alpha WebM/PNG siap tempel di editor.",kw:"overlay alpha transisi transparan webm png sequence capcut premiere"},
 
 {id:"buat-cv",cat:"cv",icon:"brief",name:"Buat CV Sederhana",desc:"Isi data, unduh CV sebagai file HTML rapi.",kw:"resume lamaran kerja"},
 {id:"surat-lamaran",cat:"cv",icon:"file",name:"Surat Lamaran",desc:"Template surat lamaran siap salin.",kw:"cover letter kerja"},
 {id:"mockup-hp",cat:"cv",icon:"image",name:"Mockup HP",desc:"Pasang screenshot-mu di bingkai HP, unduh PNG.",kw:"phone frame screenshot"},
-{id:"mockup-kemasan",cat:"cv",icon:"brief",name:"Mockup Kemasan 3D",desc:"Desain label jadi kemasan 3D.",kw:"packaging produk",soon:1}
+{id:"mockup-kemasan",cat:"cv",icon:"brief",name:"Mockup Kemasan 3D",desc:"Label jadi kotak, kaleng, botol, atau pouch 3D.",kw:"packaging produk kemasan label botol kaleng pouch kotak"}
 ];
 
 /* ---------- pembantu UI alat ---------- */
@@ -795,7 +795,8 @@ var LIB_URLS={
  pdfjs:"https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs",
  pdfworker:"https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs",
  tesseract:"https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js",
- jszip:"https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"};
+ jszip:"https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js",
+ three:"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"};
 var libCache={};
 function loadLib(key,globalName){
  if(window[globalName])return Promise.resolve(window[globalName]);
@@ -2711,12 +2712,858 @@ RENDER["upscale"]=function(body){
 };
 
 
+
+/* ===== MOTION & MOCKUP: Rute / Transisi Transparan / Kemasan 3D =====
+   Semua digambar lokal (Canvas 2D + Three.js lazy + ffmpeg.wasm yang sama).
+   Tidak ada tile peta/layanan luar: latar rute skematik atau gambar pengguna. */
+function mmClamp(v,a,b){return Math.max(a,Math.min(b,v))}
+function mmLerp(a,b,t){return a+(b-a)*t}
+function mmEase(t){t=mmClamp(t,0,1);return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+function mmEaseOut(t){t=mmClamp(t,0,1);return 1-Math.pow(1-t,3)}
+function mmRatioSize(ratio,base){
+ if(ratio==="16:9")return{w:1280,h:720};
+ if(ratio==="1:1")return{w:960,h:960};
+ return{w:720,h:1280};
+}
+function mmChecker(ctx,w,h,size){
+ size=size||28;
+ for(var y=0;y<h;y+=size)for(var x=0;x<w;x+=size){
+  ctx.fillStyle=((x/size+y/size)%2===0)?"#26324a":"#151e30";
+  ctx.fillRect(x,y,size,size);
+ }
+}
+async function mmRecordCanvas(cv,durationSec,drawFrame,state,onProgress){
+ if(!cv.captureStream||typeof MediaRecorder==="undefined")
+  throw new Error("Browser ini tidak mendukung perekaman video dari canvas. Coba Chrome/Edge terbaru, atau unduh PNG frame akhir.");
+ var mime="";
+ ["video/webm;codecs=vp9","video/webm;codecs=vp8","video/webm","video/mp4;codecs=avc1.42E01E","video/mp4"].forEach(function(m){
+  if(!mime&&MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(m))mime=m;
+ });
+ if(!mime)throw new Error("Browser ini tidak mendukung rekaman video dari canvas. Coba Chrome/Edge/Safari terbaru, atau unduh PNG frame akhir.");
+ var stream=cv.captureStream(30);
+ var track=stream.getVideoTracks()[0];
+ var rec=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:8000000});
+ var chunks=[];
+ rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
+ var stopped=new Promise(function(resolve,reject){
+  rec.onstop=function(){resolve({blob:new Blob(chunks,{type:mime.split(";")[0]}),ext:mime.indexOf("mp4")>=0?"mp4":"webm"})};
+  rec.onerror=function(e){reject(new Error("Perekaman video gagal di browser ini. Coba lagi atau pakai Chrome/Edge."))};
+ });
+ drawFrame(0);
+ rec.start(200);
+ var t0=performance.now(),durMs=Math.max(300,durationSec*1000);
+ await new Promise(function(resolve){
+  var iv=setInterval(function(){
+   if(state&&state.cancelled){clearInterval(iv);resolve();return}
+   var t=mmClamp((performance.now()-t0)/durMs,0,1);
+   drawFrame(t);
+   if(track&&track.requestFrame)try{track.requestFrame()}catch(e){}
+   if(onProgress)onProgress(t);
+   if(t>=1){clearInterval(iv);resolve()}
+  },1000/30);
+ });
+ drawFrame(1);
+ if(track&&track.requestFrame)try{track.requestFrame()}catch(e){}
+ await new Promise(function(r){setTimeout(r,180)});
+ if(rec.state!=="inactive")rec.stop();
+ stream.getTracks().forEach(function(t){try{t.stop()}catch(e){}});
+ if(state&&state.cancelled)throw new Error("__batal__");
+ return stopped;
+}
+/* ffmpeg generik untuk banyak file masukan (frame PNG transisi). */
+async function runFFmpegFiles(files,args,outName,state,onStatus,onProgress){
+ if(ffBusy)throw new Error("Proses video lain masih berjalan. Tunggu selesai atau batalkan dulu.");
+ var ff=await getFFmpeg(onStatus);
+ if(state.cancelled)throw new Error("__batal__");
+ ffBusy=true;
+ var logs=[];
+ var logFn=function(e){if(e&&e.message)logs.push(e.message);if(logs.length>300)logs.shift()};
+ var progFn=function(e){if(onProgress&&e&&isFinite(e.progress))onProgress(mmClamp(e.progress,0,1))};
+ ff.on("log",logFn);ff.on("progress",progFn);
+ var names=Object.keys(files);
+ try{
+  if(onStatus)onStatus("Menyiapkan frame di perangkatmu…");
+  for(var i=0;i<names.length;i++){
+   var data=files[names[i]];
+   await ff.writeFile(names[i],data instanceof Uint8Array?data:new Uint8Array(await data.arrayBuffer()));
+   if(state.cancelled)throw new Error("__batal__");
+  }
+  var cancelPromise=new Promise(function(_,reject){state._rejectCancel=function(){reject(new Error("__batal__"))}});
+  var code=await Promise.race([ff.exec(args.concat(["-y",outName])),cancelPromise]);
+  if(state.cancelled)throw new Error("__batal__");
+  if(code!==0)throw new Error("Encode video transparan gagal di browser ini. Alternatif aman: unduh urutan PNG (ZIP), semua editor bisa memakainya.");
+  var out=await ff.readFile(outName);
+  return new Blob([out.buffer],{type:"video/webm"});
+ }finally{
+  try{ff.off("log",logFn)}catch(e){}
+  try{ff.off("progress",progFn)}catch(e){}
+  for(var j=0;j<names.length;j++){try{await ff.deleteFile(names[j])}catch(e){}}
+  try{await ff.deleteFile(outName)}catch(e){}
+  ffBusy=false;
+ }
+}
+function mmProgressHtml(){
+ return '<div id="progWrap" hidden style="margin-top:14px"><div style="background:#0b1120;border:1px solid var(--line);border-radius:999px;height:16px;overflow:hidden">'
+ +'<div id="progBar" style="height:100%;width:0%;background:linear-gradient(90deg,var(--vio),var(--cyan));transition:width .2s"></div></div>'
+ +'<p class="hint" id="progText" style="margin:7px 0 0"></p></div>';
+}
+function mmSetProgress(body,ratio,text){
+ var w=$("#progWrap",body);if(!w)return;w.hidden=false;
+ $("#progBar",body).style.width=Math.round(mmClamp(ratio,0,1)*100)+"%";
+ if(text)$("#progText",body).textContent=text;
+}
+function mmHideProgress(body){var w=$("#progWrap",body);if(w)w.hidden=true}
+
+/* --- Animasi Rute Perjalanan --- */
+var MM_CITIES={
+ "Jakarta":[.22,.58],"Bandung":[.285,.64],"Yogyakarta":[.39,.67],"Semarang":[.415,.60],
+ "Surabaya":[.58,.64],"Medan":[.07,.25],"Palembang":[.16,.48],"Makassar":[.78,.60],
+ "Denpasar":[.68,.78],"Balikpapan":[.69,.40],"Manado":[.87,.28],"Jayapura":[.96,.47],
+ "Pontianak":[.42,.34],"Banjarmasin":[.60,.51],"Kupang":[.80,.84],"Ambon":[.89,.52]};
+RENDER["rute-perjalanan"]=function(body){
+ var cityOpts=Object.keys(MM_CITIES).map(function(c){return[c,c]});
+ body.innerHTML='<div class="frow">'
+ +S("Kota asal (preset skematik)","asalPreset",cityOpts,"Jakarta")
+ +S("Kota tujuan (preset skematik)","tujuanPreset",cityOpts,"Surabaya")
+ +F("Label asal","labelAsal","text","Jakarta")
+ +F("Label tujuan","labelTujuan","text","Surabaya")
+ +S("Ikon bergerak","kendaraan",[["pesawat","✈ Pesawat"],["mobil","Mobil"],["kereta","Kereta"],["kapal","Kapal"],["penanda","Penanda lokasi"]],"pesawat")
+ +'<label class="f"><span>Warna garis rute</span><input type="color" id="warna" value="#c6f16d"></label>'
+ +F("Durasi video (detik)","durasi","number",4,'min="2" max="10" step="0.5"')
+ +S("Rasio video","rasio",[["9:16","9:16 tegak — Shorts/Reels/TikTok"],["16:9","16:9 mendatar — YouTube"],["1:1","1:1 persegi"]],"9:16")
+ +S("Latar","latar",[["skematik","Peta skematik Indonesia (gambar sendiri, bukan peta akurat)"],["gradien","Gradien + grid"],["unggah","Gambar latar unggahanku"]],"skematik")
+ +'<label class="f"><span>Gambar latar sendiri (bila dipilih)</span><input type="file" id="bgFile" accept="image/*"></label>'
+ +S("Klik kanvas mengatur titik","klikTitik",[["asal","Titik asal"],["tujuan","Titik tujuan"]],"tujuan")
+ +'</div>'
+ +'<canvas class="preview" id="cv" width="720" height="1280" style="cursor:crosshair;touch-action:manipulation"></canvas>'
+ +'<div class="result" id="res" aria-live="polite"></div>'
+ +mmProgressHtml()
+ +'<div class="btnrow"><button class="btn" id="play">▶ Pratinjau animasi</button>'
+ +'<button class="btn lime" id="dlWebm">Unduh video (WebM/MP4)</button>'
+ +'<button class="btn ghost" id="dlPng">Unduh PNG frame akhir</button>'
+ +'<button class="btn ghost" id="cancel" hidden>Batalkan</button></div>'
+ +'<p class="hint">Posisi kota hanya skematik untuk gaya travel-map, bukan peta navigasi akurat. Klik kanvas untuk memindahkan titik terpilih. Chrome/Edge/Android menghasilkan WebM, Safari baru menghasilkan MP4. Catatan jujur: CapCut HP tidak mengimpor WebM — bila tujuanmu CapCut, konversi dulu ke MP4 (alat Kompres Video bisa) atau rekam dari Safari. Jangan pindah tab selama merekam.</p>';
+ var cv=$("#cv",body),ctx=cv.getContext("2d"),res=$("#res",body);
+ var st={alive:true,cancelled:false,raf:0,bgImg:null,bgUrl:null,
+  asal:MM_CITIES["Jakarta"].slice(),tujuan:MM_CITIES["Surabaya"].slice(),t:REDUCED?1:0};
+ function valsR(){return vals(body)}
+ function curvePoints(w,h){
+  var a={x:st.asal[0]*w,y:st.asal[1]*h},b={x:st.tujuan[0]*w,y:st.tujuan[1]*h};
+  var mx=(a.x+b.x)/2,my=(a.y+b.y)/2,dx=b.x-a.x,dy=b.y-a.y;
+  var dist=Math.hypot(dx,dy)||1;
+  var lift=mmClamp(dist*.28,50,Math.min(w,h)*.34);
+  var c={x:mx-dy/dist*lift,y:my-Math.abs(dx)/dist*lift-lift*.35};
+  c.y=mmClamp(c.y,h*.08,h*.92);c.x=mmClamp(c.x,w*.05,w*.95);
+  return{a:a,b:b,c:c};
+ }
+ function pointAt(p,t){
+  var u=1-t;
+  return{x:u*u*p.a.x+2*u*t*p.c.x+t*t*p.b.x,
+         y:u*u*p.a.y+2*u*t*p.c.y+t*t*p.b.y,
+         ang:Math.atan2(2*u*(p.c.y-p.a.y)+2*t*(p.b.y-p.c.y),2*u*(p.c.x-p.a.x)+2*t*(p.b.x-p.c.x))};
+ }
+ function drawBackground(v,w,h){
+  var g=ctx.createLinearGradient(0,0,w,h);
+  g.addColorStop(0,"#0d2b45");g.addColorStop(.55,"#123a5c");g.addColorStop(1,"#0a1f38");
+  ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+  if(v.latar==="unggah"&&st.bgImg){
+   drawCover(ctx,st.bgImg,0,0,w,h);
+   ctx.fillStyle="rgba(6,14,28,.34)";ctx.fillRect(0,0,w,h);
+  }else{
+   ctx.strokeStyle="rgba(140,190,230,.14)";ctx.lineWidth=1;
+   var step=Math.round(Math.min(w,h)/9);
+   for(var x=step;x<w;x+=step){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,h);ctx.stroke()}
+   for(var y=step;y<h;y+=step){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke()}
+   if(v.latar==="skematik"){
+    /* gugusan pulau abstrak hasil gambar sendiri (bukan data peta) */
+    var islands=[[.16,.34,.20,.10,-.55],[.40,.66,.30,.075,.06],[.50,.42,.17,.16,.25],
+     [.70,.60,.13,.10,-.2],[.82,.42,.16,.07,.45],[.90,.56,.10,.05,.1],[.62,.80,.16,.045,.03]];
+    islands.forEach(function(s){
+     ctx.save();ctx.translate(s[0]*w,s[1]*h);ctx.rotate(s[4]);
+     ctx.fillStyle="rgba(64,145,108,.88)";
+     ctx.beginPath();ctx.ellipse(0,0,s[2]*w/2,s[3]*h/2,0,0,Math.PI*2);ctx.fill();
+     ctx.fillStyle="rgba(112,190,128,.75)";
+     ctx.beginPath();ctx.ellipse(-s[2]*w*.12,-s[3]*h*.14,s[2]*w*.30,s[3]*h*.28,0,0,Math.PI*2);ctx.fill();
+     ctx.restore();
+    });
+    ctx.fillStyle="rgba(255,255,255,.55)";
+    for(var i=0;i<70;i++){
+     var px=((i*137)%100)/100*w,py=((i*89)%100)/100*h;
+     ctx.beginPath();ctx.arc(px,py,1.6,0,Math.PI*2);ctx.fill();
+    }
+   }
+  }
+  var vg=ctx.createRadialGradient(w/2,h/2,Math.min(w,h)*.25,w/2,h/2,Math.max(w,h)*.78);
+  vg.addColorStop(0,"rgba(0,0,0,0)");vg.addColorStop(1,"rgba(0,0,0,.38)");
+  ctx.fillStyle=vg;ctx.fillRect(0,0,w,h);
+ }
+ function drawPin(p,label,color,w,h,pulse,alignRight){
+  var r=Math.max(13,Math.min(w,h)*.026);
+  ctx.save();
+  ctx.strokeStyle=color;ctx.lineWidth=4;ctx.globalAlpha=.55*(1-pulse);
+  ctx.beginPath();ctx.arc(p.x,p.y,r*(1.4+pulse*1.7),0,Math.PI*2);ctx.stroke();
+  ctx.globalAlpha=1;
+  ctx.shadowColor="rgba(0,0,0,.5)";ctx.shadowBlur=12;ctx.shadowOffsetY=4;
+  ctx.fillStyle=color;
+  ctx.beginPath();ctx.arc(p.x,p.y-r*.55,r,0,Math.PI*2);ctx.fill();
+  ctx.beginPath();ctx.moveTo(p.x-r*.72,p.y-r*.05);ctx.lineTo(p.x+r*.72,p.y-r*.05);ctx.lineTo(p.x,p.y+r*1.25);ctx.closePath();ctx.fill();
+  ctx.shadowColor="transparent";
+  ctx.fillStyle="#10203a";ctx.beginPath();ctx.arc(p.x,p.y-r*.55,r*.42,0,Math.PI*2);ctx.fill();
+  ctx.font="800 "+Math.max(24,Math.min(w,h)*.042)+"px 'Plus Jakarta Sans',sans-serif";
+  var tw=ctx.measureText(label).width,pad=18,bw=tw+pad*2,bh=Math.max(44,Math.min(w,h)*.075);
+  var bx=mmClamp(p.x-bw/2,10,w-bw-10),by=p.y-r*2.2-bh;
+  if(by<10)by=p.y+r*1.7;
+  ctx.fillStyle="rgba(8,17,34,.88)";
+  ctx.beginPath();ctx.roundRect(bx,by,bw,bh,bh/2);ctx.fill();
+  ctx.strokeStyle="rgba(255,255,255,.28)";ctx.lineWidth=2;ctx.stroke();
+  ctx.fillStyle="#fff";ctx.textAlign="center";ctx.textBaseline="middle";
+  ctx.fillText(label,bx+bw/2,by+bh/2+1);
+  ctx.restore();
+ }
+ function drawVehicle(kind,p,size,color){
+  ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.ang);
+  ctx.shadowColor="rgba(0,0,0,.55)";ctx.shadowBlur=14;ctx.shadowOffsetY=5;
+  ctx.fillStyle="#ffffff";ctx.strokeStyle="rgba(10,25,45,.65)";ctx.lineWidth=3;
+  var s=size;
+  if(kind==="pesawat"){
+   ctx.beginPath();
+   ctx.moveTo(s,0);ctx.quadraticCurveTo(s*.25,-s*.24,-s*.25,-s*.20);
+   ctx.lineTo(-s*.75,-s*.78);ctx.lineTo(-s*.98,-s*.72);ctx.lineTo(-s*.72,-s*.12);
+   ctx.lineTo(-s*.95,0);ctx.lineTo(-s*.72,s*.12);ctx.lineTo(-s*.98,s*.72);
+   ctx.lineTo(-s*.75,s*.78);ctx.lineTo(-s*.25,s*.20);ctx.quadraticCurveTo(s*.25,s*.24,s,0);
+   ctx.closePath();ctx.fill();ctx.stroke();
+   ctx.fillStyle=color;ctx.beginPath();ctx.ellipse(s*.34,0,s*.28,s*.11,0,0,Math.PI*2);ctx.fill();
+  }else if(kind==="mobil"){
+   ctx.beginPath();ctx.roundRect(-s*.95,-s*.42,s*1.9,s*.72,s*.22);ctx.fill();ctx.stroke();
+   ctx.fillStyle=color;ctx.beginPath();ctx.roundRect(-s*.48,-s*.72,s*.95,s*.48,s*.18);ctx.fill();ctx.stroke();
+   ctx.fillStyle="#17263d";
+   [-.58,.58].forEach(function(x){ctx.beginPath();ctx.arc(x*s,s*.34,s*.24,0,Math.PI*2);ctx.fill();
+    ctx.fillStyle="#dbeafe";ctx.beginPath();ctx.arc(x*s,s*.34,s*.10,0,Math.PI*2);ctx.fill();ctx.fillStyle="#17263d"});
+  }else if(kind==="kereta"){
+   ctx.beginPath();ctx.roundRect(-s,-s*.48,s*2,s*.82,s*.24);ctx.fill();ctx.stroke();
+   ctx.fillStyle=color;ctx.fillRect(-s*.82,-s*.18,s*1.64,s*.18);
+   ctx.fillStyle="#bfe8ff";
+   for(var i=0;i<4;i++){ctx.beginPath();ctx.roundRect(-s*.78+i*s*.42,-s*.38,s*.28,s*.24,5);ctx.fill()}
+   ctx.fillStyle="#17263d";
+   [-.62,.62].forEach(function(x){ctx.beginPath();ctx.arc(x*s,s*.42,s*.20,0,Math.PI*2);ctx.fill()});
+  }else if(kind==="kapal"){
+   ctx.fillStyle=color;ctx.beginPath();
+   ctx.moveTo(-s*.95,s*.18);ctx.lineTo(s*.95,s*.18);ctx.lineTo(s*.62,s*.66);ctx.lineTo(-s*.62,s*.66);ctx.closePath();ctx.fill();ctx.stroke();
+   ctx.fillStyle="#fff";ctx.beginPath();ctx.roundRect(-s*.55,-s*.34,s*1.05,s*.52,8);ctx.fill();ctx.stroke();
+   ctx.fillStyle="#17263d";ctx.fillRect(-s*.08,-s*.82,s*.16,s*.5);
+   ctx.fillStyle="#ff7ab0";ctx.beginPath();ctx.moveTo(s*.08,-s*.82);ctx.lineTo(s*.62,-s*.66);ctx.lineTo(s*.08,-s*.50);ctx.closePath();ctx.fill();
+  }else{
+   ctx.fillStyle=color;ctx.beginPath();ctx.arc(0,-s*.28,s*.62,0,Math.PI*2);ctx.fill();ctx.stroke();
+   ctx.beginPath();ctx.moveTo(-s*.45,s*.05);ctx.lineTo(s*.45,s*.05);ctx.lineTo(0,s*.95);ctx.closePath();ctx.fill();ctx.stroke();
+   ctx.fillStyle="#fff";ctx.beginPath();ctx.arc(0,-s*.28,s*.26,0,Math.PI*2);ctx.fill();
+  }
+  ctx.restore();
+ }
+ function draw(t){
+  var v=valsR(),size=mmRatioSize(v.rasio);
+  if(cv.width!==size.w||cv.height!==size.h){cv.width=size.w;cv.height=size.h}
+  var w=cv.width,h=cv.height;
+  drawBackground(v,w,h);
+  var p=curvePoints(w,h),prog=mmEase(t);
+  /* bayangan rute penuh samar */
+  ctx.save();ctx.strokeStyle="rgba(255,255,255,.22)";ctx.lineWidth=Math.max(4,Math.min(w,h)*.008);
+  ctx.setLineDash([2,16]);ctx.lineCap="round";
+  ctx.beginPath();ctx.moveTo(p.a.x,p.a.y);ctx.quadraticCurveTo(p.c.x,p.c.y,p.b.x,p.b.y);ctx.stroke();ctx.restore();
+  /* rute progresif putus-putus */
+  var steps=Math.max(8,Math.round(140*prog));
+  ctx.save();
+  ctx.strokeStyle=v.warna;ctx.lineWidth=Math.max(7,Math.min(w,h)*.014);ctx.lineCap="round";
+  ctx.shadowColor=v.warna;ctx.shadowBlur=16;
+  ctx.setLineDash([Math.min(w,h)*.035,Math.min(w,h)*.026]);
+  ctx.lineDashOffset=-performance.now()/28;
+  ctx.beginPath();
+  for(var i=0;i<=steps;i++){
+   var q=pointAt(p,prog*i/steps);
+   if(i===0)ctx.moveTo(q.x,q.y);else ctx.lineTo(q.x,q.y);
+  }
+  ctx.stroke();ctx.restore();
+  var pulse=(performance.now()%1400)/1400;
+  drawPin(p.a,String(v.labelAsal||"Asal"),"#4fd8e8",w,h,pulse);
+  drawPin(p.b,String(v.labelTujuan||"Tujuan"),"#ff7ab0",w,h,(pulse+.45)%1);
+  var pos=pointAt(p,prog);
+  drawVehicle(v.kendaraan,pos,Math.max(34,Math.min(w,h)*.062),v.warna);
+  /* judul kecil */
+  ctx.save();ctx.textAlign="center";
+  ctx.font="800 "+Math.max(25,Math.min(w,h)*.045)+"px 'Plus Jakarta Sans',sans-serif";
+  ctx.fillStyle="rgba(255,255,255,.94)";
+  ctx.shadowColor="rgba(0,0,0,.6)";ctx.shadowBlur=12;
+  ctx.fillText(String(v.labelAsal||"")+"  →  "+String(v.labelTujuan||""),w/2,Math.max(48,h*.055));
+  ctx.restore();
+ }
+ function validate(){
+  var v=valsR();
+  if(!String(v.labelAsal).trim()||!String(v.labelTujuan).trim())
+   throw new Error("Label asal dan tujuan wajib diisi.");
+  var d=Math.hypot(st.asal[0]-st.tujuan[0],st.asal[1]-st.tujuan[1]);
+  if(d<.06)throw new Error("Titik asal dan tujuan terlalu berdekatan. Geser salah satu titik di kanvas.");
+  var dur=n(v.durasi);
+  if(!(dur>=2&&dur<=10))throw new Error("Durasi harus 2–10 detik.");
+  if(v.latar==="unggah"&&!st.bgImg)throw new Error("Pilih gambar latar dulu, atau ganti latar ke skematik/gradien.");
+  return v;
+ }
+ function stopAnim(){if(st.raf)cancelAnimationFrame(st.raf);st.raf=0}
+ function play(){
+  try{validate()}catch(e){res.innerHTML='<span class="err">'+esc(e.message)+"</span>";return}
+  stopAnim();
+  if(REDUCED){st.t=1;draw(1);res.textContent="Pratinjau ditampilkan sebagai frame akhir karena prefers-reduced-motion aktif. Unduhan video tetap bisa dibuat.";return}
+  var dur=n(valsR().durasi)||4,t0=performance.now();
+  res.textContent="Memutar pratinjau…";
+  function step(now){
+   if(!st.alive)return;
+   st.t=mmClamp((now-t0)/(dur*1000),0,1);draw(st.t);
+   if(st.t<1)st.raf=requestAnimationFrame(step);
+   else{st.raf=0;res.textContent="Pratinjau selesai. Siap diunduh sebagai WebM atau PNG frame akhir."}
+  }
+  st.raf=requestAnimationFrame(step);
+ }
+ ["asalPreset","tujuanPreset"].forEach(function(id){
+  $("#"+id,body).addEventListener("change",function(){
+   var key=id==="asalPreset"?"asal":"tujuan";
+   st[key]=MM_CITIES[this.value].slice();
+   $("#"+(key==="asal"?"labelAsal":"labelTujuan"),body).value=this.value;
+   draw(st.t);
+  });
+ });
+ $$("input,select",body).forEach(function(e){
+  if(e.id==="bgFile"||e.id==="asalPreset"||e.id==="tujuanPreset")return;
+  e.addEventListener("input",function(){draw(st.t)});
+  e.addEventListener("change",function(){draw(st.t)});
+ });
+ $("#bgFile",body).addEventListener("change",function(){
+  var f=this.files[0];if(!f)return;
+  if(!/^image\//.test(f.type)){res.innerHTML='<span class="err">File latar harus gambar.</span>';return}
+  loadImg(f,function(img){
+   st.bgImg=img;$("#latar",body).value="unggah";draw(st.t);
+   res.textContent="Latar sendiri siap: "+f.name+" ("+img.naturalWidth+"×"+img.naturalHeight+" px).";
+  });
+ });
+ cv.addEventListener("pointerdown",function(e){
+  var r=cv.getBoundingClientRect();
+  var x=mmClamp((e.clientX-r.left)/r.width,0,1),y=mmClamp((e.clientY-r.top)/r.height,0,1);
+  var key=$("#klikTitik",body).value;
+  st[key]=[x,y];draw(st.t);
+  res.textContent="Titik "+(key==="asal"?"asal":"tujuan")+" dipindah. Label tetap bisa kamu ubah manual.";
+ });
+ $("#play",body).onclick=play;
+ $("#dlPng",body).onclick=function(){
+  try{validate()}catch(e){res.innerHTML='<span class="err">'+esc(e.message)+"</span>";return}
+  draw(1);
+  cv.toBlob(function(b){
+   if(b){downloadBlob(b,"hamgz-rute-"+baseName($("#labelAsal",body).value)+"-ke-"+baseName($("#labelTujuan",body).value)+".png");
+    res.innerHTML="<b>PNG frame akhir terunduh.</b> "+cv.width+"×"+cv.height+" px."}
+  },"image/png");
+ };
+ $("#dlWebm",body).onclick=async function(){
+  var v;try{v=validate()}catch(e){res.innerHTML='<span class="err">'+esc(e.message)+"</span>";return}
+  stopAnim();st.cancelled=false;
+  var btn=this;busyBtn(btn,true,"Merekam video…");$("#cancel",body).hidden=false;
+  var dur=n(v.durasi)||4,t0=Date.now();
+  try{
+   var rec=await mmRecordCanvas(cv,dur,function(t){draw(t)},st,function(t){
+    mmSetProgress(body,t,"Merekam animasi rute… "+Math.round(t*100)+"% (jangan pindah tab)");
+   });
+   if(!st.alive)return;
+   downloadBlob(rec.blob,"hamgz-rute-"+baseName(v.labelAsal)+"-ke-"+baseName(v.labelTujuan)+"."+rec.ext);
+   mmSetProgress(body,1,"Selesai dalam "+num((Date.now()-t0)/1000,1)+" detik.");
+   res.innerHTML="<b>Video rute terunduh.</b> "+cv.width+"×"+cv.height+" px · "+num(dur,1)+" detik · "+fmtBytes(rec.blob.size)+" ("+rec.ext.toUpperCase()+").";
+  }catch(e){
+   if(!st.alive)return;mmHideProgress(body);
+   res.innerHTML=e.message==="__batal__"?"Perekaman dibatalkan.":'<span class="err">'+esc(e.message)+"</span>";
+  }
+  if(st.alive){busyBtn(btn,false,"Unduh video (WebM/MP4)");$("#cancel",body).hidden=true}
+ };
+ $("#cancel",body).onclick=function(){st.cancelled=true;stopAnim()};
+ registerCleanup(function(){
+  st.alive=false;st.cancelled=true;stopAnim();
+  if(st.bgUrl)URL.revokeObjectURL(st.bgUrl);
+ });
+ draw(st.t);
+ res.textContent=REDUCED?"Frame akhir ditampilkan (prefers-reduced-motion). Atur rute lalu unduh WebM/PNG."
+  :"Atur asal–tujuan, klik kanvas untuk memindahkan titik, lalu pratinjau atau unduh. Posisi preset hanya skematik.";
+};
+
+/* --- Transisi Transparan (overlay alpha) --- */
+RENDER["transisi-transparan"]=function(body){
+ body.innerHTML='<div class="frow">'
+ +S("Gaya transisi","gaya",[
+   ["sapuan","Sapuan warna (kiri → kanan)"],
+   ["lingkaran","Lingkaran membesar"],
+   ["miring","Garis miring diagonal"],
+   ["kotak","Kotak-kotak bertahap"],
+   ["bentuk","Bentuk berlian membesar"]],"sapuan")
+ +'<label class="f"><span>Warna utama</span><input type="color" id="warna" value="#7c5cff"></label>'
+ +'<label class="f"><span>Warna aksen</span><input type="color" id="aksen" value="#c6f16d"></label>'
+ +F("Durasi (detik)","durasi","number",1.5,'min="0.6" max="3" step="0.1"')
+ +S("Ukuran video","ukuran",[
+   ["1280x720","1280×720 — 16:9 HD"],
+   ["1920x1080","1920×1080 — 16:9 Full HD"],
+   ["1080x1920","1080×1920 — 9:16 tegak"],
+   ["1080x1080","1080×1080 — 1:1 persegi"],
+   ["720x1280","720×1280 — 9:16 ringan"]],"1280x720")
+ +S("Frame per detik","fps",[["24","24 fps"],["30","30 fps (disarankan)"],["60","60 fps — file lebih besar"]],"30")
+ +'</div>'
+ +'<canvas class="preview" id="cv" width="1280" height="720"></canvas>'
+ +'<div class="result" id="res" aria-live="polite"></div>'
+ +mmProgressHtml()
+ +'<div class="btnrow"><button class="btn" id="play">▶ Pratinjau di checkerboard</button>'
+ +'<button class="btn lime" id="dlWebm">Unduh WebM transparan</button>'
+ +'<button class="btn ghost" id="dlZip">Unduh urutan PNG (ZIP)</button>'
+ +'<button class="btn ghost" id="cancel" hidden>Batalkan</button></div>'
+ +'<p class="hint">Cara pakai: taruh file ini sebagai overlay di atas potongan dua klip, tepat di titik potongnya. WebM alpha (VP8) umumnya terbaca transparan di Premiere Pro, After Effects, dan DaVinci Resolve; sebagian editor HP (termasuk CapCut di beberapa perangkat) bisa menampilkannya hitam — untuk itu pakai urutan PNG ZIP, yang transparansinya didukung semua editor. Encode WebM berjalan di perangkatmu dan bisa butuh sekitar semenit untuk 720p; urutan PNG jauh lebih cepat. Pola checkerboard hanya pratinjau, tidak ikut terunduh.</p>';
+ var cv=$("#cv",body),ctx=cv.getContext("2d"),res=$("#res",body);
+ var st={alive:true,cancelled:false,raf:0,t:REDUCED?.5:0};
+ function dims(){var p=$("#ukuran",body).value.split("x");return{w:+p[0],h:+p[1]}}
+ function coverPhase(t){return t<.5?mmEaseOut(t*2):1-mmEaseOut((t-.5)*2)}
+ function drawShape(c,v,w,h,t){
+  var p=coverPhase(t);
+  c.save();
+  if(v.gaya==="sapuan"){
+   var edge=mmLerp(-w*.18,w*1.18,p);
+   var grad=c.createLinearGradient(edge-w*.16,0,edge,0);
+   grad.addColorStop(0,v.warna);grad.addColorStop(.8,v.warna);grad.addColorStop(1,v.aksen);
+   c.fillStyle=grad;
+   c.beginPath();
+   c.moveTo(-w*.2,0);c.lineTo(edge,0);c.lineTo(edge-w*.14,h);c.lineTo(-w*.2,h);c.closePath();c.fill();
+  }else if(v.gaya==="lingkaran"){
+   var r=p*Math.hypot(w,h)/2*1.02;
+   var rg=c.createRadialGradient(w/2,h/2,r*.55,w/2,h/2,Math.max(1,r));
+   rg.addColorStop(0,v.warna);rg.addColorStop(.82,v.warna);rg.addColorStop(1,v.aksen);
+   c.fillStyle=rg;c.beginPath();c.arc(w/2,h/2,Math.max(0,r),0,Math.PI*2);c.fill();
+  }else if(v.gaya==="miring"){
+   var x=mmLerp(-w*.55,w*1.25,p),skew=w*.28;
+   c.fillStyle=v.warna;
+   c.beginPath();c.moveTo(-w*.6,0);c.lineTo(x,0);c.lineTo(x-skew,h);c.lineTo(-w*.6,h);c.closePath();c.fill();
+   c.fillStyle=v.aksen;
+   c.beginPath();c.moveTo(x,0);c.lineTo(x+w*.055,0);c.lineTo(x-skew+w*.055,h);c.lineTo(x-skew,h);c.closePath();c.fill();
+  }else if(v.gaya==="kotak"){
+   var cols=w>=h?12:8,rows=w>=h?7:14;
+   var cw=w/cols,ch=h/rows;
+   for(var gy=0;gy<rows;gy++)for(var gx=0;gx<cols;gx++){
+    var delay=((gx+gy)/(cols+rows))*.55;
+    var local=mmClamp((p-delay)/.45,0,1);
+    if(local<=0)continue;
+    var s=mmEaseOut(local);
+    c.fillStyle=((gx+gy)%7===0)?v.aksen:v.warna;
+    var inset=(1-s)*Math.min(cw,ch)*.5;
+    c.fillRect(gx*cw+inset,gy*ch+inset,cw-inset*2+1,ch-inset*2+1);
+   }
+  }else{ /* bentuk berlian */
+   var rx=p*w*.78,ry=p*h*.78;
+   c.translate(w/2,h/2);c.rotate(Math.PI/4);
+   var dg=c.createLinearGradient(-rx,-ry,rx,ry);
+   dg.addColorStop(0,v.aksen);dg.addColorStop(.25,v.warna);dg.addColorStop(1,v.warna);
+   c.fillStyle=dg;
+   c.beginPath();c.roundRect(-rx,-ry,rx*2,ry*2,Math.min(rx,ry)*.18);c.fill();
+  }
+  c.restore();
+ }
+ function draw(t,preview){
+  var v=vals(body),d=dims();
+  if(cv.width!==d.w||cv.height!==d.h){cv.width=d.w;cv.height=d.h}
+  ctx.clearRect(0,0,d.w,d.h);
+  if(preview)mmChecker(ctx,d.w,d.h,Math.max(18,Math.round(Math.min(d.w,d.h)/22)));
+  drawShape(ctx,v,d.w,d.h,t);
+ }
+ function validate(){
+  var v=vals(body),dur=n(v.durasi);
+  if(!(dur>=.6&&dur<=3))throw new Error("Durasi transisi harus 0,6–3 detik.");
+  return v;
+ }
+ function stopAnim(){if(st.raf)cancelAnimationFrame(st.raf);st.raf=0}
+ function play(){
+  var v;try{v=validate()}catch(e){res.innerHTML='<span class="err">'+esc(e.message)+"</span>";return}
+  stopAnim();
+  if(REDUCED){st.t=.5;draw(.5,true);
+   res.textContent="Frame tengah ditampilkan diam (prefers-reduced-motion). Area checkerboard = transparan.";return}
+  var dur=n(v.durasi),t0=performance.now();
+  res.textContent="Memutar pratinjau… checkerboard yang terlihat = area transparan.";
+  function step(now){
+   if(!st.alive)return;
+   st.t=mmClamp((now-t0)/(dur*1000),0,1);draw(st.t,true);
+   if(st.t<1)st.raf=requestAnimationFrame(step);
+   else{st.raf=0;res.textContent="Pratinjau selesai. Unduh WebM transparan atau urutan PNG."}
+  }
+  st.raf=requestAnimationFrame(step);
+ }
+ async function renderFrames(v,onProgress){
+  var d=dims(),fps=+v.fps||30,dur=n(v.durasi);
+  var total=Math.max(2,Math.round(dur*fps));
+  var off=document.createElement("canvas");off.width=d.w;off.height=d.h;
+  var octx=off.getContext("2d");
+  var frames=[];
+  for(var i=0;i<total;i++){
+   if(st.cancelled)throw new Error("__batal__");
+   var t=total===1?0:i/(total-1);
+   octx.clearRect(0,0,d.w,d.h);
+   drawShape(octx,v,d.w,d.h,t);
+   var blob=await canvasBlob(off,"image/png");
+   if(!blob)throw new Error("Frame gagal dibuat. Coba ukuran yang lebih kecil.");
+   frames.push(blob);
+   if(onProgress)onProgress((i+1)/total);
+   if(i%6===5)await new Promise(function(r){setTimeout(r,0)});
+  }
+  return{frames:frames,fps:fps,total:total,w:d.w,h:d.h};
+ }
+ $$("input,select",body).forEach(function(e){
+  e.addEventListener("input",function(){draw(st.t,true)});
+  e.addEventListener("change",function(){draw(st.t,true)});
+ });
+ $("#play",body).onclick=play;
+ $("#cancel",body).onclick=function(){
+  st.cancelled=true;stopAnim();
+  if(ffBusy)ffCancel(st);
+ };
+ $("#dlZip",body).onclick=async function(){
+  var v;try{v=validate()}catch(e){res.innerHTML='<span class="err">'+esc(e.message)+"</span>";return}
+  stopAnim();st.cancelled=false;
+  var btn=this;busyBtn(btn,true,"Membuat frame PNG…");$("#cancel",body).hidden=false;
+  try{
+   var JSZip=await loadLib("jszip","JSZip");
+   var out=await renderFrames(v,function(r){mmSetProgress(body,r*.8,"Menggambar frame transparan… "+Math.round(r*100)+"%")});
+   var zip=new JSZip();
+   out.frames.forEach(function(b,i){
+    zip.file("transisi-"+String(i+1).padStart(4,"0")+".png",b);
+   });
+   zip.file("BACA-DULU.txt","Urutan PNG transparan HamGZ Studio\n"+out.w+"x"+out.h+" px, "+out.fps+" fps, "+out.total+" frame.\nImpor sebagai image sequence di editor, taruh di atas titik potong dua klip.\n");
+   mmSetProgress(body,.9,"Membungkus ZIP…");
+   var blob=await zip.generateAsync({type:"blob"});
+   if(!st.alive)return;
+   downloadBlob(blob,"hamgz-transisi-"+v.gaya+"-png.zip");
+   mmSetProgress(body,1,"Selesai.");
+   res.innerHTML="<b>Urutan PNG terunduh.</b> "+out.total+" frame · "+out.w+"×"+out.h+" px · "+out.fps+" fps · "+fmtBytes(blob.size)+". Impor sebagai image sequence di editor.";
+  }catch(e){
+   if(!st.alive)return;mmHideProgress(body);
+   res.innerHTML=e.message==="__batal__"?"Proses dibatalkan.":'<span class="err">'+esc(e.message)+"</span>";
+  }
+  if(st.alive){busyBtn(btn,false,"Unduh urutan PNG (ZIP)");$("#cancel",body).hidden=true}
+ };
+ $("#dlWebm",body).onclick=async function(){
+  var v;try{v=validate()}catch(e){res.innerHTML='<span class="err">'+esc(e.message)+"</span>";return}
+  stopAnim();st.cancelled=false;
+  var btn=this;busyBtn(btn,true,"Membuat WebM transparan…");$("#cancel",body).hidden=false;
+  var t0=Date.now();
+  try{
+   var out=await renderFrames(v,function(r){mmSetProgress(body,r*.45,"Menggambar frame transparan… "+Math.round(r*100)+"%")});
+   var files={};
+   out.frames.forEach(function(b,i){files["frame"+String(i).padStart(4,"0")+".png"]=b});
+   var blob=await runFFmpegFiles(files,[
+    "-hide_banner","-framerate",String(out.fps),"-i","frame%04d.png",
+    "-an","-c:v","libvpx","-pix_fmt","yuva420p","-b:v","0","-crf","18",
+    "-auto-alt-ref","0","-deadline","realtime","-cpu-used","8"],
+    "transisi.webm",st,
+    function(msg){if(st.alive)mmSetProgress(body,.5,msg)},
+    function(r){if(st.alive)mmSetProgress(body,.5+r*.5,"Meng-encode WebM alpha… "+Math.round(r*100)+"%")});
+   if(!st.alive)return;
+   downloadBlob(blob,"hamgz-transisi-"+v.gaya+".webm");
+   mmSetProgress(body,1,"Selesai dalam "+num((Date.now()-t0)/1000,1)+" detik.");
+   res.innerHTML="<b>WebM transparan terunduh.</b> "+out.w+"×"+out.h+" px · "+num(n(v.durasi),1)+" detik · "+fmtBytes(blob.size)+". Taruh sebagai overlay di titik potong. Bila editor HP-mu menampilkannya hitam, pakai urutan PNG ZIP.";
+  }catch(e){
+   if(!st.alive)return;mmHideProgress(body);
+   res.innerHTML=e.message==="__batal__"?"Proses dibatalkan.":'<span class="err">'+esc(e.message)+"</span>";
+  }
+  if(st.alive){busyBtn(btn,false,"Unduh WebM transparan");$("#cancel",body).hidden=true}
+ };
+ registerCleanup(function(){
+  st.alive=false;st.cancelled=true;stopAnim();
+  if(ffBusy)ffCancel(st);
+ });
+ draw(st.t,true);
+ res.textContent=REDUCED?"Frame tengah: warna menutup layar, checkerboard di tepi = transparan."
+  :"Tekan pratinjau untuk melihat transisi menutup lalu membuka lagi. Checkerboard = area transparan.";
+};
+
+/* --- Mockup Kemasan 3D (Three.js lazy) --- */
+function mmDefaultLabelCanvas(){
+ var cv=document.createElement("canvas");cv.width=900;cv.height=1100;
+ var c=cv.getContext("2d");
+ var g=c.createLinearGradient(0,0,0,1100);
+ g.addColorStop(0,"#173f2c");g.addColorStop(1,"#0d2b1e");
+ c.fillStyle=g;c.fillRect(0,0,900,1100);
+ c.fillStyle="#c6f16d";c.fillRect(0,0,900,26);c.fillRect(0,1074,900,26);
+ c.textAlign="center";
+ c.fillStyle="#c6f16d";c.font="800 54px 'Plus Jakarta Sans',sans-serif";
+ c.fillText("HAMGZ",450,150);
+ c.fillStyle="#ffffff";c.font="800 128px 'Plus Jakarta Sans',sans-serif";
+ c.fillText("KOPI",450,330);c.fillText("PAGI",450,468);
+ c.fillStyle="#ffc46b";c.beginPath();c.arc(450,650,118,0,Math.PI*2);c.fill();
+ c.fillStyle="#5b3418";c.beginPath();c.ellipse(450,650,72,96,.5,0,Math.PI*2);c.fill();
+ c.strokeStyle="#2d1a0c";c.lineWidth=13;c.beginPath();
+ c.moveTo(408,574);c.bezierCurveTo(486,630,414,676,492,728);c.stroke();
+ c.fillStyle="#eaf5df";c.font="700 48px 'Plus Jakarta Sans',sans-serif";
+ c.fillText("Sangrai segar · 200 g",450,884);
+ c.font="600 38px 'Plus Jakarta Sans',sans-serif";c.fillStyle="#bcd8c2";
+ c.fillText("Contoh label — unggah desainmu",450,958);
+ return cv;
+}
+RENDER["mockup-kemasan"]=function(body){
+ body.innerHTML='<label class="f"><span>Unggah desain label (PNG/JPG, tegak lebih bagus)</span><input type="file" id="file" accept="image/*"></label>'
+ +'<div class="frow" style="margin-top:14px">'
+ +S("Jenis kemasan","jenis",[
+   ["kotak","Kotak produk"],["kaleng","Kaleng silinder"],
+   ["botol","Botol"],["pouch","Kantong / pouch"]],"kotak")
+ +'<label class="f"><span>Warna latar</span><input type="color" id="bg" value="#162034"></label>'
+ +'<label class="f"><span>Warna sisi kemasan</span><input type="color" id="side" value="#173f2c"></label>'
+ +F("Putar kiri–kanan (°)","rotY","number",-24,'min="-180" max="180" step="1"')
+ +F("Miring atas–bawah (°)","rotX","number",8,'min="-45" max="45" step="1"')
+ +F("Cahaya (%)","light","number",110,'min="40" max="180" step="5"')
+ +S("Putar otomatis","auto",[["tidak","Tidak"],["ya","Ya — pelan"]],"tidak")
+ +'</div>'
+ +'<div id="stage3d" style="border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#162034;min-height:340px;display:grid;place-items:center">'
+ +'<p class="hint" id="loadMsg" style="padding:24px">Memuat mesin 3D dari CDN… desainmu tetap di perangkatmu.</p></div>'
+ +'<div class="result" id="res" aria-live="polite"></div>'
+ +'<div class="btnrow"><button class="btn lime" id="dl" disabled style="opacity:.5">Unduh mockup PNG</button>'
+ +'<button class="btn ghost" id="front">Hadapkan label ke depan</button></div>'
+ +'<p class="hint">Seret gambar 3D untuk memutar. Label ditempel apa adanya (tidak dibalik cermin); untuk kaleng/botol label melengkung mengikuti badan kemasan, jadi teks di tepi kiri–kanan akan tampak melengkung — itu wajar. Mesin 3D (±600 KB) diunduh dari CDN pertama kali alat ini dibuka, lalu dari cache.</p>';
+ var res=$("#res",body),stage=$("#stage3d",body);
+ var st={alive:true,raf:0,renderer:null,scene:null,camera:null,group:null,
+  labelTex:null,labelImg:null,file:null,url:null,drag:null,autoAngle:0};
+ function makeTexture(THREE,source){
+  var tex=new THREE.CanvasTexture(source);
+  if(THREE.SRGBColorSpace)tex.colorSpace=THREE.SRGBColorSpace;
+  tex.anisotropy=8;
+  return tex;
+ }
+ function labelSource(){
+  if(st.labelImg){
+   var cv=document.createElement("canvas");
+   cv.width=st.labelImg.naturalWidth;cv.height=st.labelImg.naturalHeight;
+   cv.getContext("2d").drawImage(st.labelImg,0,0);
+   return cv;
+  }
+  return mmDefaultLabelCanvas();
+ }
+ function buildPackage(){
+  var THREE=window.THREE;if(!THREE||!st.scene)return;
+  var v=vals(body);
+  if(st.group){
+   st.scene.remove(st.group);
+   st.group.traverse(function(o){
+    if(o.geometry)o.geometry.dispose();
+    if(o.material)(Array.isArray(o.material)?o.material:[o.material]).forEach(function(m){
+     if(m.map&&m.map!==st.labelTex)m.map.dispose();m.dispose()});
+   });
+  }
+  if(st.labelTex)st.labelTex.dispose();
+  st.labelTex=makeTexture(THREE,labelSource());
+  var sideMat=new THREE.MeshStandardMaterial({color:new THREE.Color(v.side),roughness:.55,metalness:.05});
+  var labelMat=new THREE.MeshStandardMaterial({map:st.labelTex,roughness:.42,metalness:.02});
+  var metalMat=new THREE.MeshStandardMaterial({color:0xc8d2de,roughness:.28,metalness:.85});
+  var group=new THREE.Group();
+  function add(geo,mat,x,y,z){
+   var mesh=new THREE.Mesh(geo,mat);
+   mesh.position.set(x||0,y||0,z||0);
+   mesh.castShadow=true;mesh.receiveShadow=true;
+   group.add(mesh);return mesh;
+  }
+  if(v.jenis==="kotak"){
+   var mats=[sideMat,sideMat,sideMat,sideMat,labelMat,sideMat];
+   add(new THREE.BoxGeometry(2.35,3.15,1.25),mats,0,0,0);
+   var top=add(new THREE.BoxGeometry(2.39,.10,1.29),
+    new THREE.MeshStandardMaterial({color:new THREE.Color(v.side).multiplyScalar(1.25),roughness:.5}),0,1.62,0);
+   top.castShadow=true;
+  }else if(v.jenis==="kaleng"){
+   add(new THREE.CylinderGeometry(1.08,1.08,3.0,72,1,false),[sideMat,metalMat,metalMat],0,0,0);
+   var canLabel=add(new THREE.CylinderGeometry(1.09,1.09,2.94,72,1,true,-1.15,2.3),labelMat,0,0,0);
+   canLabel.castShadow=false;
+   add(new THREE.TorusGeometry(.86,.045,12,64),metalMat,0,1.51,0).rotation.x=Math.PI/2;
+  }else if(v.jenis==="botol"){
+   var pts=[];
+   [[0,-1.65],[.92,-1.65],[1.02,-1.45],[1.02,.35],[.88,.92],[.42,1.28],[.38,1.72],[.44,1.78],[.44,1.98],[0,1.98]]
+    .forEach(function(p){pts.push(new THREE.Vector2(p[0],p[1]))});
+   var glassMat=new THREE.MeshPhysicalMaterial({
+    color:new THREE.Color(v.side),roughness:.16,metalness:0,
+    transparent:true,opacity:.94,clearcoat:.65,clearcoatRoughness:.25});
+   add(new THREE.LatheGeometry(pts,72),glassMat,0,0,0);
+   var labTex=st.labelTex.clone();labTex.needsUpdate=true;
+   var labMat=new THREE.MeshStandardMaterial({map:labTex,roughness:.45,side:THREE.FrontSide});
+   /* segmen silinder di depan botol; thetaStart dipilih agar label menghadap kamera */
+   var label=add(new THREE.CylinderGeometry(1.035,1.035,1.72,64,1,true,-.72,1.44),labMat,0,-.48,0);
+   label.castShadow=false;
+   add(new THREE.CylinderGeometry(.47,.47,.34,48),
+    new THREE.MeshStandardMaterial({color:0xc6f16d,roughness:.35,metalness:.25}),0,2.08,0);
+  }else{ /* pouch */
+   add(new THREE.BoxGeometry(2.45,3.05,.58),sideMat,0,-.08,0);
+   var front=add(new THREE.PlaneGeometry(2.28,2.78),labelMat,0,-.12,.305);
+   front.castShadow=false;
+   add(new THREE.BoxGeometry(2.5,.34,.34),
+    new THREE.MeshStandardMaterial({color:new THREE.Color(v.side).multiplyScalar(1.3),roughness:.6}),0,1.58,0);
+   add(new THREE.BoxGeometry(2.5,.10,.66),sideMat,0,-1.64,0);
+  }
+  group.position.y=.08;
+  st.group=group;st.scene.add(group);
+  applyView();
+ }
+ function applyView(){
+  if(!st.group)return;
+  var v=vals(body);
+  var ry=(n(v.rotY)||0)*Math.PI/180+st.autoAngle;
+  var rx=(n(v.rotX)||0)*Math.PI/180;
+  st.group.rotation.set(rx,ry,0);
+  if(st.scene)st.scene.background=new window.THREE.Color(v.bg);
+  stage.style.background=v.bg;
+  if(st.keyLight)st.keyLight.intensity=2.6*(mmClamp(n(v.light)||110,40,180)/100);
+  if(st.fillLight)st.fillLight.intensity=.85*(mmClamp(n(v.light)||110,40,180)/100);
+ }
+ function resize(){
+  if(!st.renderer)return;
+  var w=Math.max(300,stage.clientWidth||720);
+  var h=Math.round(mmClamp(w*.78,340,620));
+  st.renderer.setSize(w,h,false);
+  st.renderer.domElement.style.width="100%";
+  st.renderer.domElement.style.height=h+"px";
+  st.renderer.domElement.style.display="block";
+  st.camera.aspect=w/h;st.camera.updateProjectionMatrix();
+ }
+ async function init(){
+  try{
+   var THREE=window.THREE;
+   if(!THREE){try{THREE=await import(LIB_URLS.three);window.THREE=THREE}catch(e){throw new Error("Gagal memuat mesin 3D dari CDN. Periksa koneksi internetmu lalu buka lagi alat ini — desainmu tidak diunggah.")}}
+   if(!st.alive)return;
+   var renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+   renderer.setPixelRatio(Math.min(2,window.devicePixelRatio||1));
+   renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+   if(THREE.SRGBColorSpace)renderer.outputColorSpace=THREE.SRGBColorSpace;
+   renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.08;
+   stage.innerHTML="";stage.appendChild(renderer.domElement);
+   renderer.domElement.setAttribute("aria-label","Pratinjau kemasan 3D, seret untuk memutar");
+   renderer.domElement.style.touchAction="none";renderer.domElement.style.cursor="grab";
+   var scene=new THREE.Scene();
+   var camera=new THREE.PerspectiveCamera(38,1,.1,100);
+   camera.position.set(0,1.15,8.2);camera.lookAt(0,.05,0);
+   scene.add(new THREE.HemisphereLight(0xffffff,0x24304a,.95));
+   var key=new THREE.DirectionalLight(0xffffff,2.8);
+   key.position.set(4.5,6.5,5);key.castShadow=true;
+   key.shadow.mapSize.set(2048,2048);
+   key.shadow.camera.left=-4;key.shadow.camera.right=4;
+   key.shadow.camera.top=5;key.shadow.camera.bottom=-3;
+   key.shadow.bias=-.0004;
+   scene.add(key);
+   var fill=new THREE.DirectionalLight(0xbfe0ff,.9);
+   fill.position.set(-5,2.5,4);scene.add(fill);
+   var rim=new THREE.DirectionalLight(0xc6f16d,.75);
+   rim.position.set(-2,4,-5);scene.add(rim);
+   var ground=new THREE.Mesh(new THREE.PlaneGeometry(18,18),
+    new THREE.ShadowMaterial({opacity:.34}));
+   ground.rotation.x=-Math.PI/2;ground.position.y=-1.78;ground.receiveShadow=true;
+   scene.add(ground);
+   st.renderer=renderer;st.scene=scene;st.camera=camera;
+   st.keyLight=key;st.fillLight=fill;
+   buildPackage();resize();
+   var dl=$("#dl",body);dl.disabled=false;dl.style.opacity=1;
+   res.textContent=st.file?"Labelmu terpasang. Seret untuk memutar, lalu unduh PNG."
+    :"Ini label contoh. Unggah desainmu untuk menggantinya, atau langsung unduh contoh ini.";
+   var last=performance.now();
+   function loop(now){
+    if(!st.alive)return;
+    var dt=Math.min(.05,(now-last)/1000);last=now;
+    if(!REDUCED&&$("#auto",body).value==="ya"&&!st.drag){
+     st.autoAngle+=dt*.55;applyView();
+    }
+    renderer.render(scene,camera);
+    st.raf=requestAnimationFrame(loop);
+   }
+   st.raf=requestAnimationFrame(loop);
+   /* seret untuk memutar */
+   var el=renderer.domElement;
+   el.addEventListener("pointerdown",function(e){
+    st.drag={x:e.clientX,y:e.clientY,ry:n($("#rotY",body).value)||0,rx:n($("#rotX",body).value)||0};
+    el.setPointerCapture(e.pointerId);el.style.cursor="grabbing";
+   });
+   el.addEventListener("pointermove",function(e){
+    if(!st.drag)return;
+    var ry=mmClamp(st.drag.ry+(e.clientX-st.drag.x)*.45,-180,180);
+    var rx=mmClamp(st.drag.rx+(e.clientY-st.drag.y)*.3,-45,45);
+    $("#rotY",body).value=Math.round(ry);$("#rotX",body).value=Math.round(rx);
+    st.autoAngle=0;applyView();
+   });
+   ["pointerup","pointercancel"].forEach(function(ev){
+    el.addEventListener(ev,function(){st.drag=null;el.style.cursor="grab"});
+   });
+  }catch(e){
+   if(!st.alive)return;
+   stage.innerHTML='<p class="hint" style="padding:24px"><span class="err">'+esc(e.message)+"</span></p>";
+   res.innerHTML='<span class="err">Mesin 3D gagal dimuat. Periksa koneksi lalu buka lagi alat ini.</span>';
+  }
+ }
+ $("#file",body).addEventListener("change",function(){
+  var f=this.files[0];if(!f)return;
+  if(!/^image\//.test(f.type)){
+   res.innerHTML='<span class="err">File label harus gambar (PNG/JPG/WebP).</span>';return;
+  }
+  if(f.size>25*1048576){
+   res.innerHTML='<span class="err">Label terlalu besar ('+fmtBytes(f.size)+'). Batas aman 25 MB.</span>';return;
+  }
+  loadImg(f,function(img){
+   st.file=f;st.labelImg=img;
+   if(st.scene)buildPackage();
+   res.innerHTML="<b>Label terpasang:</b> "+esc(f.name)+" ("+img.naturalWidth+"×"+img.naturalHeight+" px). Seret untuk memutar, lalu unduh PNG.";
+  });
+ });
+ $$("input,select",body).forEach(function(e){
+  if(e.id==="file")return;
+  e.addEventListener("input",function(){
+   if(e.id==="jenis"||e.id==="side")buildPackage();else applyView();
+  });
+  e.addEventListener("change",function(){
+   if(e.id==="jenis"||e.id==="side")buildPackage();else applyView();
+  });
+ });
+ $("#front",body).onclick=function(){
+  $("#rotY",body).value=0;$("#rotX",body).value=4;st.autoAngle=0;applyView();
+  res.textContent="Label dihadapkan ke depan.";
+ };
+ $("#dl",body).onclick=function(){
+  if(!st.renderer){res.innerHTML='<span class="err">Mesin 3D belum siap. Tunggu sebentar lalu coba lagi.</span>';return}
+  var btn=this;busyBtn(btn,true,"Merender PNG…");
+  var oldW=st.renderer.domElement.width,oldH=st.renderer.domElement.height;
+  var oldRatio=st.renderer.getPixelRatio();
+  try{
+   st.renderer.setPixelRatio(1);
+   st.renderer.setSize(1200,1200,false);
+   st.camera.aspect=1;st.camera.updateProjectionMatrix();
+   st.renderer.render(st.scene,st.camera);
+   st.renderer.domElement.toBlob(function(b){
+    st.renderer.setPixelRatio(oldRatio);resize();
+    busyBtn(btn,false,"Unduh mockup PNG");
+    if(!b){res.innerHTML='<span class="err">PNG gagal dibuat. Coba lagi.</span>';return}
+    var jenis=$("#jenis",body).value;
+    downloadBlob(b,"hamgz-mockup-"+jenis+".png");
+    res.innerHTML="<b>Mockup terunduh.</b> 1200×1200 px · "+fmtBytes(b.size)
+     +(st.file?" · label dari "+esc(st.file.name):" · memakai label contoh");
+   },"image/png");
+  }catch(e){
+   st.renderer.setPixelRatio(oldRatio);resize();
+   busyBtn(btn,false,"Unduh mockup PNG");
+   res.innerHTML='<span class="err">Render PNG gagal: '+esc(e.message)+"</span>";
+  }
+ };
+ window.addEventListener("resize",resize);
+ registerCleanup(function(){
+  st.alive=false;
+  if(st.raf)cancelAnimationFrame(st.raf);
+  window.removeEventListener("resize",resize);
+  if(st.url)URL.revokeObjectURL(st.url);
+  if(st.renderer){
+   try{st.renderer.dispose()}catch(e){}
+   var gl=st.renderer.getContext&&st.renderer.getContext();
+   var ext=gl&&gl.getExtension&&gl.getExtension("WEBGL_lose_context");
+   if(ext)ext.loseContext();
+  }
+ });
+ init();
+};
+
+
 /* ===== HUB ===== */
 var activeCat="semua",query="";
 var currentTool=null,hubScroll=0;
 var SOON_ALT={
- "subtitle-otomatis":"srt-vtt",
- "rute-perjalanan":"easing","transisi-transparan":"lower-third","mockup-kemasan":"mockup-hp"};
+ "subtitle-otomatis":"srt-vtt"};
 var SYNONYMS={
  latar:["background","latar"],background:["latar","background"],
  foto:["gambar","foto"],gambar:["gambar","foto"],suara:["audio","mp3","suara","voiceover"],
