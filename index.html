@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
-<meta name="description" content="HamGZ Studio: 59 alat online gratis untuk kreator, pelajar, dan guru Indonesia — kompres gambar, OCR, gabung/kompres PDF, video ke MP3, kompres & potong video, subtitle, thumbnail YouTube, estimasi CPM, terbilang, nilai, QR code, CV, dan mockup. File diproses di perangkatmu, tidak diunggah.">
+<meta name="description" content="HamGZ Studio: 61 alat online gratis untuk kreator, pelajar, dan guru Indonesia — hapus background & upscale AI, kompres gambar, OCR, gabung/kompres PDF, video ke MP3, kompres & potong video, subtitle, thumbnail YouTube, estimasi CPM, terbilang, nilai, QR code, CV, dan mockup. File diproses di perangkatmu, tidak diunggah.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HamGZ Studio">
 <meta property="og:locale" content="id_ID">
 <meta property="og:title" content="HamGZ Studio — Alat Online Gratis">
-<meta property="og:description" content="59 alat gratis untuk kreator, pelajar, dan guru: gambar, video, PDF, sekolah, konten, motion graphic, CV & mockup. Tanpa daftar, file tidak diunggah.">
+<meta property="og:description" content="61 alat gratis untuk kreator, pelajar, dan guru: gambar AI, video, PDF, sekolah, konten, motion graphic, CV & mockup. Tanpa daftar, file tidak diunggah.">
 <meta name="twitter:card" content="summary">
 <title>HamGZ Studio — Alat Online Gratis</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -135,7 +135,7 @@ canvas.preview,img.preview,video.preview{max-width:100%;max-height:460px;border-
 <div class="hero">
 <span class="kicker"><i></i> Gratis · tanpa daftar · filemu tidak diunggah</span>
 <h1>Semua alat konten &amp; tugas, <span class="grad">satu studio.</span></h1>
-<p class="sub">Kompres gambar, urus subtitle, hitung CPM YouTube, sampai bantu tugas sekolah dan guru. Pilih alatnya, langsung pakai. File yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman ini memuat font dari Google; alat OCR/PDF/video memuat library/mesin dari CDN saat dibuka; alat Thumbnail mengambil gambar dari YouTube.</p>
+<p class="sub">Kompres gambar, urus subtitle, hitung CPM YouTube, sampai bantu tugas sekolah dan guru. Pilih alatnya, langsung pakai. File yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman ini memuat font dari Google; alat OCR/PDF/video/AI gambar memuat library, mesin, dan model AI dari CDN saat dipakai; alat Thumbnail mengambil gambar dari YouTube.</p>
 <div class="search"><div class="box">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
 <input id="q" type="text" placeholder="Cari alat… mis. kompres, terbilang, thumbnail" aria-label="Cari alat">
@@ -151,10 +151,10 @@ canvas.preview,img.preview,video.preview{max-width:100%;max-height:460px;border-
 <button class="back" id="backBtn">← Semua alat</button>
 <div class="toolhead"><span class="badge" id="toolBadge"></span><h1 id="toolTitle"></h1><p class="sub" id="toolDesc" style="font-size:15.5px"></p></div>
 <div class="panel" id="toolBody"></div>
-<p class="hint">File yang kamu pilih diproses di browser kamu dan tidak diunggah ke server kami. Pengecualian yang perlu kamu tahu: halaman ini memuat font dari Google, alat OCR/PDF/video memuat library/mesin dari CDN saat dibuka, dan alat Thumbnail YouTube meminta gambar thumbnail ke server YouTube. Filemu sendiri tidak dikirim ke mana pun.</p>
+<p class="hint">File yang kamu pilih diproses di browser kamu dan tidak diunggah ke server kami. Pengecualian yang perlu kamu tahu: halaman ini memuat font dari Google, alat OCR/PDF/video/AI gambar memuat library, mesin, dan model AI dari CDN saat dipakai, dan alat Thumbnail YouTube meminta gambar thumbnail ke server YouTube. Filemu sendiri tidak dikirim ke mana pun.</p>
 </main>
 
-<footer><div class="wrap"><b>HamGZ Studio</b> — studio alat online untuk kreator, pelajar, dan guru Indonesia.<br>Animasi &amp; klip: YouTube <b>HamGZ</b> · TikTok <b>@hamgzclip</b><br>Privasi: file yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman memuat font dari Google, alat OCR/PDF/video memuat library/mesin dari CDN saat dibuka, dan alat Thumbnail mengambil gambar dari YouTube.</div></footer>
+<footer><div class="wrap"><b>HamGZ Studio</b> — studio alat online untuk kreator, pelajar, dan guru Indonesia.<br>Animasi &amp; klip: YouTube <b>HamGZ</b> · TikTok <b>@hamgzclip</b><br>Privasi: file yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman memuat font dari Google, alat OCR/PDF/video/AI gambar memuat library, mesin, dan model AI dari CDN saat dipakai, dan alat Thumbnail mengambil gambar dari YouTube.</div></footer>
 
 <script>
 "use strict";
@@ -200,7 +200,7 @@ hash:'<path d="M9 3 7 21M17 3l-2 18M4 8h17M3 16h17"/>'};
 function icon(n,s){return '<svg width="'+(s||20)+'" height="'+(s||20)+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICONS[n]||ICONS.grid)+"</svg>"}
 
 var CATS=[
-{id:"gambar",name:"Alat Gambar",icon:"image",desc:"Kompres, ubah ukuran, potong, dan olah foto langsung di browser."},
+{id:"gambar",name:"Alat Gambar",icon:"image",desc:"Hapus background & upscale AI, kompres, ubah ukuran, potong, dan olah foto langsung di browser."},
 {id:"video",name:"Alat Video",icon:"video",desc:"Ambil MP3, kompres, potong klip, urus subtitle, dan hitungan teknis video."},
 {id:"pdf",name:"Alat PDF",icon:"file",desc:"Buat, gabung, pisah, kompres, dan ubah PDF tanpa aplikasi tambahan."},
 {id:"sekolah",name:"Alat Sekolah",icon:"book",desc:"Bantu tugas: kata, angka, satuan, dan nilai."},
@@ -224,8 +224,8 @@ var TOOLS=[
 {id:"gambar-base64",cat:"gambar",icon:"code",name:"Gambar ke Base64",desc:"Ubah gambar jadi teks data URI.",kw:"encode data uri"},
 {id:"base64-gambar",cat:"gambar",icon:"code",name:"Base64 ke Gambar",desc:"Tempel Base64, unduh gambarnya.",kw:"decode"},
 {id:"favicon",cat:"gambar",icon:"grid",name:"Favicon Generator",desc:"Gambar jadi ikon situs 16–512 px.",kw:"ikon situs ico png"},
-{id:"hapus-background",cat:"gambar",icon:"wand",name:"Hapus Background",desc:"Pisahkan subjek dari latarnya.",kw:"remove bg transparan latar belakang hapus latar",soon:1},
-{id:"upscale",cat:"gambar",icon:"wand",name:"Upscale Gambar",desc:"Perbesar resolusi dengan AI.",kw:"ai resolusi",soon:1},
+{id:"hapus-background",cat:"gambar",icon:"wand",name:"Hapus Background",desc:"Pisahkan subjek dari latarnya dengan AI lokal.",kw:"remove bg transparan latar belakang hapus latar ai cutout"},
+{id:"upscale",cat:"gambar",icon:"wand",name:"Upscale Gambar",desc:"Perbesar resolusi 2×/4× dengan AI lokal.",kw:"ai resolusi perbesar tajam enhance"},
 {id:"ocr-gambar",cat:"gambar",icon:"type",name:"Gambar ke Teks (OCR)",desc:"Salin tulisan dari foto, bahasa Indonesia & Inggris.",kw:"ocr scan teks tulisan foto dokumen"},
 
 {id:"srt-vtt",cat:"video",icon:"type",name:"SRT ↔ VTT & Geser Waktu",desc:"Ubah format subtitle dan geser timing-nya.",kw:"subtitle caption timing"},
@@ -2338,11 +2338,383 @@ RENDER["video-clipper"]=function(body){
 };
 
 
+/* ===== AI GAMBAR: Hapus Background + Upscale (model lokal di browser) =====
+   Runtime ONNX Runtime Web (wasm 1 thread, tanpa COOP/COEP) dimuat lazy dari
+   CDN hanya saat tombol proses ditekan. Gambar pengguna tidak diunggah;
+   yang diunduh hanya runtime + model, lalu tersimpan di cache browser.
+   - Hapus Background: ORMBG quantized (Apache-2.0), model ±44 MB.
+   - Upscale: Real-ESRGAN general-x4v3 (BSD-3-Clause), model ±5 MB, native 4x;
+     pilihan 2x = hasil 4x diturunkan separuh (cara resmi Real-ESRGAN). */
+var AI_ORT_JS="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.wasm.min.js";
+var AI_ORT_DIR="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/";
+var AI_MODELS={
+ bg:{url:"https://huggingface.co/onnx-community/ormbg-ONNX/resolve/main/onnx/model_quantized.onnx",label:"model hapus background (±44 MB)"},
+ up:{url:"https://huggingface.co/vlad-grig/realesr-general-x4v3-onnx/resolve/0e95d93e454cf6b5de9bdf5a1c9e7ec340d38231/onnx/model.onnx",label:"model upscale (±5 MB)"}};
+var aiSessions={},aiBusy=false;
+async function loadOrt(onStatus){
+ if(window.ort)return window.ort;
+ if(onStatus)onStatus("Memuat mesin AI dari CDN (pertama kali ±13 MB, lalu tersimpan di cache browser)…");
+ await new Promise(function(resolve,reject){
+  var s=document.createElement("script");s.src=AI_ORT_JS;s.async=true;
+  s.onload=function(){window.ort?resolve():reject(new Error("Gagal memuat mesin AI dari CDN. Periksa koneksi internetmu lalu tekan proses lagi — gambarmu tidak diunggah, yang diunduh hanya mesinnya."))};
+  s.onerror=function(){s.remove();reject(new Error("Gagal memuat mesin AI dari CDN. Periksa koneksi internetmu lalu tekan proses lagi — gambarmu tidak diunggah, yang diunduh hanya mesinnya."))};
+  document.head.appendChild(s)});
+ var ort=window.ort;
+ ort.env.wasm.wasmPaths=AI_ORT_DIR;
+ ort.env.wasm.numThreads=1; /* GitHub Pages tanpa COOP/COEP = single-thread */
+ return ort;
+}
+async function fetchModelBytes(url,label,onProgress){
+ var resp;
+ try{resp=await fetch(url)}catch(e){throw new Error("Gagal mengunduh "+label+" dari CDN. Periksa koneksi internetmu lalu tekan proses lagi — gambarmu tidak diunggah, yang diunduh hanya modelnya.")}
+ if(!resp.ok)throw new Error("Gagal mengunduh "+label+" (server menjawab "+resp.status+"). Coba lagi sebentar lagi — gambarmu tidak diunggah.");
+ if(!resp.body||!resp.body.getReader)return new Uint8Array(await resp.arrayBuffer());
+ var total=+resp.headers.get("content-length")||0,reader=resp.body.getReader(),chunks=[],got=0;
+ for(;;){
+  var part=await reader.read();
+  if(part.done)break;
+  chunks.push(part.value);got+=part.value.length;
+  if(onProgress)onProgress(total?got/total:0,"Mengunduh "+label+"… "+fmtBytes(got)+(total?" dari "+fmtBytes(total):""));
+ }
+ var out=new Uint8Array(got),off=0;
+ chunks.forEach(function(c){out.set(c,off);off+=c.length});
+ return out;
+}
+async function getAiSession(key,onStatus,onProgress){
+ if(aiSessions[key])return aiSessions[key];
+ var ort=await loadOrt(onStatus);
+ var m=AI_MODELS[key];
+ if(onStatus)onStatus("Mengunduh "+m.label+" (pertama kali saja, sesudahnya dari cache browser)…");
+ var bytes=await fetchModelBytes(m.url,m.label,onProgress);
+ if(onStatus)onStatus("Menyiapkan model AI di perangkatmu…");
+ try{
+  var session=await ort.InferenceSession.create(bytes,{executionProviders:["wasm"]});
+ }catch(e){
+  throw new Error("Model AI gagal disiapkan di browser ini (mungkin memori kurang). Tutup tab lain lalu coba lagi, atau pakai gambar yang lebih kecil.");
+ }
+ aiSessions[key]=session;
+ return session;
+}
+function aiProgressHtml(){
+ return '<div id="progWrap" hidden style="margin-top:14px"><div style="background:#0b1120;border:1px solid var(--line);border-radius:999px;height:16px;overflow:hidden">'
+ +'<div id="progBar" style="height:100%;width:0%;background:linear-gradient(90deg,var(--vio),var(--cyan));transition:width .25s"></div></div>'
+ +'<p class="hint" id="progText" style="margin:7px 0 0"></p></div>';
+}
+function aiSetProgress(body,ratio,text){
+ var w=$("#progWrap",body);if(!w)return;w.hidden=false;
+ $("#progBar",body).style.width=Math.round(Math.max(0,Math.min(1,ratio))*100)+"%";
+ if(text)$("#progText",body).textContent=text;
+}
+function aiHideProgress(body){var w=$("#progWrap",body);if(w)w.hidden=true}
+function canvasBlob(cv,type,q){return new Promise(function(r){cv.toBlob(r,type,q)})}
+function imgToTensorData(img,w,h){
+ var cv=document.createElement("canvas");cv.width=w;cv.height=h;
+ var ctx=cv.getContext("2d",{willReadFrequently:true});
+ ctx.drawImage(img,0,0,w,h);
+ var d=ctx.getImageData(0,0,w,h).data;
+ var data=new Float32Array(3*w*h);
+ for(var i=0;i<w*h;i++){data[i]=d[i*4]/255;data[w*h+i]=d[i*4+1]/255;data[2*w*h+i]=d[i*4+2]/255}
+ return data;
+}
+
+/* --- Hapus Background --- */
+RENDER["hapus-background"]=function(body){
+ body.innerHTML='<label class="f"><span>Pilih gambar (orang, produk, hewan, benda)</span><input type="file" id="file" accept="image/*"></label>'
+ +'<div class="frow" style="margin-top:14px">'
+ +S("Latar hasil","latar",[["transparan","Transparan (PNG)"],["putih","Putih"],["hitam","Hitam"],["warna","Warna pilihan"]],"transparan")
+ +'<label class="f"><span>Warna pilihan</span><input type="color" id="warna" value="#00b140" style="width:100%;min-height:46px;background:#0b1120;border:1.5px solid var(--line);border-radius:11px;padding:6px"></label>'
+ +'</div>'
+ +'<div class="thumbs"><figure><img class="preview" id="prevBefore" alt="Gambar asli" style="object-fit:contain" hidden><figcaption id="capBefore"></figcaption></figure>'
+ +'<figure><img class="preview" id="prevAfter" alt="Hasil hapus background" style="object-fit:contain" hidden><figcaption id="capAfter"></figcaption></figure></div>'
+ +'<div class="result" id="res" aria-live="polite">Belum ada gambar. Alat ini berjalan 100% di browser kamu — foto tidak diunggah ke server mana pun. Tapi pertama kali dipakai, browser perlu mengunduh mesin + model AI total ±57 MB (sebaiknya pakai Wi-Fi); sesudahnya tersimpan di cache browser.</div>'
+ +aiProgressHtml()
+ +'<div class="btnrow"><button class="btn lime" id="go" disabled style="opacity:.5">Hapus background</button>'
+ +'<button class="btn ghost" id="cancel" hidden>Batalkan</button>'
+ +'<button class="btn ghost" id="dlAgain" hidden>Unduh hasil lagi</button></div>'
+ +'<p class="hint">Hasil terbaik untuk subjek yang jelas dengan tepi tegas. Rambut sangat halus, benda transparan (kaca, plastik bening), dan latar yang warnanya mirip subjek bisa menghasilkan tepi kurang rapi. Gambar dengan sisi terpanjang di atas 4096 px dikecilkan dulu agar browser tidak kehabisan memori. Model: ORMBG (Apache-2.0) + ONNX Runtime Web (MIT), berjalan lokal di browser.</p>';
+ var st={file:null,img:null,url:null,resultBlob:null,resultName:"",alive:true,cancelled:false,timer:null};
+ var res=$("#res",body),go=$("#go",body),cancelBtn=$("#cancel",body);
+ function showAfter(blob){
+  var u=URL.createObjectURL(blob);
+  var pa=$("#prevAfter",body);pa.src=u;pa.hidden=false;
+  $("#capAfter",body).textContent="Sesudah — latar kotak-kotak artinya transparan";
+ }
+ $("#file",body).addEventListener("change",function(){
+  st.file=this.files[0]||null;st.img=null;st.resultBlob=null;
+  $("#dlAgain",body).hidden=true;aiHideProgress(body);
+  var pa=$("#prevAfter",body);pa.hidden=true;$("#capAfter",body).textContent="";
+  if(st.url){URL.revokeObjectURL(st.url);st.url=null}
+  go.disabled=true;go.style.opacity=.5;
+  if(!st.file)return;
+  if(st.file.size>25*1048576){
+   res.innerHTML='<span class="err">File terlalu besar ('+fmtBytes(st.file.size)+').</span> Batas aman alat ini 25 MB. Kecilkan dulu gambarnya di alat Kompres Gambar.';
+   return;
+  }
+  st.url=URL.createObjectURL(st.file);
+  var img=new Image();
+  img.onload=function(){
+   st.img=img;
+   var pb=$("#prevBefore",body);pb.src=st.url;pb.hidden=false;
+   $("#capBefore",body).textContent="Sebelum";
+   var longest=Math.max(img.naturalWidth,img.naturalHeight);
+   res.innerHTML="<b>"+esc(st.file.name)+"</b> · "+img.naturalWidth+"×"+img.naturalHeight+" px · "+fmtBytes(st.file.size)
+    +(longest>4096?"<br><span class=\"err\">Sisi terpanjang di atas 4096 px — hasil akan dikecilkan ke 4096 px agar browser aman.</span>":"")
+    +"<br>Siap diproses di perangkatmu, tidak diunggah.";
+   go.disabled=false;go.style.opacity=1;
+  };
+  img.onerror=function(){
+   $("#prevBefore",body).hidden=true;$("#capBefore",body).textContent="";
+   res.innerHTML='<span class="err">File itu bukan gambar yang bisa dibaca browser.</span> Pilih file JPG, PNG, atau WEBP.';
+  };
+  img.src=st.url;
+ });
+ cancelBtn.onclick=function(){
+  st.cancelled=true;cancelBtn.hidden=true;aiHideProgress(body);
+  if(st.timer){clearInterval(st.timer);st.timer=null}
+  busyBtn(go,false,"Hapus background");
+  res.innerHTML="Proses dibatalkan. Hasil yang sedang dihitung akan dibuang.";
+ };
+ $("#dlAgain",body).onclick=function(){if(st.resultBlob)downloadBlob(st.resultBlob,st.resultName)};
+ go.onclick=async function(){
+  if(!st.img)return;
+  if(aiBusy){res.innerHTML='<span class="err">Proses AI lain masih berjalan.</span> Tunggu selesai dulu.';return}
+  var v=vals(body);
+  st.cancelled=false;aiBusy=true;
+  busyBtn(go,true,"Memproses…");cancelBtn.hidden=false;$("#dlAgain",body).hidden=true;
+  aiSetProgress(body,0,"Menyiapkan…");
+  var t0=Date.now();
+  try{
+   var session=await getAiSession("bg",
+    function(msg){if(st.alive)aiSetProgress(body,0,msg)},
+    function(r,msg){if(st.alive)aiSetProgress(body,r*0.8,msg)});
+   if(st.cancelled)throw new Error("__batal__");
+   var img=st.img,longest=Math.max(img.naturalWidth,img.naturalHeight);
+   var scale=longest>4096?4096/longest:1;
+   var W=Math.round(img.naturalWidth*scale),H=Math.round(img.naturalHeight*scale);
+   aiSetProgress(body,0.85,"AI memisahkan subjek dari latar di perangkatmu… 0 detik");
+   st.timer=setInterval(function(){
+    if(st.alive)aiSetProgress(body,0.85,"AI memisahkan subjek dari latar di perangkatmu… "+Math.round((Date.now()-t0)/1000)+" detik (di HP bisa puluhan detik, jangan tutup halaman)");
+   },1000);
+   var S=1024;
+   var tensor=new window.ort.Tensor("float32",imgToTensorData(img,S,S),[1,3,S,S]);
+   var feeds={};feeds[session.inputNames[0]]=tensor;
+   var out=await session.run(feeds);
+   if(st.timer){clearInterval(st.timer);st.timer=null}
+   if(st.cancelled)throw new Error("__batal__");
+   var mask=out[session.outputNames[0]];
+   var mc=document.createElement("canvas");mc.width=S;mc.height=S;
+   var mctx=mc.getContext("2d");var mid=mctx.createImageData(S,S);
+   for(var i=0;i<S*S;i++){
+    var a=Math.max(0,Math.min(1,mask.data[i]));
+    mid.data[i*4+3]=Math.round(Math.pow(a,0.85)*255);
+   }
+   mctx.putImageData(mid,0,0);
+   var oc=document.createElement("canvas");oc.width=W;oc.height=H;
+   var octx=oc.getContext("2d",{willReadFrequently:true});
+   octx.drawImage(img,0,0,W,H);
+   octx.globalCompositeOperation="destination-in";
+   octx.drawImage(mc,0,0,W,H);
+   /* bersihkan alpha sisa: hampir transparan jadi 0, hampir opak jadi 255 */
+   var id=octx.getImageData(0,0,W,H),dd=id.data;
+   for(var j=3;j<dd.length;j+=4){if(dd[j]<12)dd[j]=0;else if(dd[j]>245)dd[j]=255}
+   octx.putImageData(id,0,0);
+   var finalCv=oc;
+   if(v.latar!=="transparan"){
+    finalCv=document.createElement("canvas");finalCv.width=W;finalCv.height=H;
+    var fctx=finalCv.getContext("2d");
+    fctx.fillStyle=v.latar==="putih"?"#ffffff":v.latar==="hitam"?"#000000":(v.warna||"#00b140");
+    fctx.fillRect(0,0,W,H);fctx.drawImage(oc,0,0);
+   }
+   var blob=await canvasBlob(finalCv,"image/png");
+   if(!blob)throw new Error("Hasil gagal dibuat. Coba gambar yang lebih kecil.");
+   if(!st.alive)return;
+   st.resultBlob=blob;st.resultName=baseName(st.file.name)+"-tanpa-background.png";
+   downloadBlob(blob,st.resultName);
+   showAfter(blob);
+   $("#dlAgain",body).hidden=false;
+   aiSetProgress(body,1,"Selesai dalam "+num((Date.now()-t0)/1000,1)+" detik.");
+   res.innerHTML="<b>Selesai.</b> Hasil "+W+"×"+H+" px ("+fmtBytes(blob.size)+") sudah diunduh sebagai PNG"
+    +(v.latar==="transparan"?" transparan":" berlatar "+esc(v.latar))
+    +". Periksa tepinya — rambut sangat halus dan latar mirip subjek bisa kurang rapi.";
+  }catch(e){
+   if(st.timer){clearInterval(st.timer);st.timer=null}
+   if(!st.alive)return;
+   aiHideProgress(body);
+   if(e.message==="__batal__")res.innerHTML="Proses dibatalkan. Kamu bisa memproses lagi kapan saja.";
+   else res.innerHTML='<span class="err">'+esc(e.message||"Proses gagal.")+"</span>";
+  }
+  aiBusy=false;
+  if(st.alive){busyBtn(go,false,"Hapus background");cancelBtn.hidden=true}
+ };
+ registerCleanup(function(){
+  st.alive=false;st.cancelled=true;
+  if(st.timer)clearInterval(st.timer);
+  if(st.url)URL.revokeObjectURL(st.url);
+ });
+};
+
+/* --- Upscale Gambar (AI) --- */
+RENDER["upscale"]=function(body){
+ body.innerHTML='<label class="f"><span>Pilih gambar kecil yang mau diperbesar</span><input type="file" id="file" accept="image/*"></label>'
+ +'<div class="frow" style="margin-top:14px">'
+ +S("Skala perbesaran","skala",[["2","2× (disarankan)"],["4","4× (lebih lama)"]],"2")
+ +S("Format unduhan","fmt",[["image/png","PNG"],["image/jpeg","JPG"]],"image/png")
+ +'</div>'
+ +'<div class="thumbs"><figure><img class="preview" id="prevBefore" alt="Gambar asli" style="object-fit:contain" hidden><figcaption id="capBefore"></figcaption></figure>'
+ +'<figure><img class="preview" id="prevAfter" alt="Hasil upscale AI" style="object-fit:contain" hidden><figcaption id="capAfter"></figcaption></figure></div>'
+ +'<div class="result" id="res" aria-live="polite">Belum ada gambar. Upscale AI berjalan di perangkat kamu, gambar tidak diunggah. Pertama kali dipakai, browser mengunduh mesin + model AI total ±18 MB (sebaiknya pakai Wi-Fi), sesudahnya tersimpan di cache browser.</div>'
+ +aiProgressHtml()
+ +'<div class="btnrow"><button class="btn lime" id="go" disabled style="opacity:.5">Perbesar dengan AI</button>'
+ +'<button class="btn ghost" id="cancel" hidden>Batalkan</button>'
+ +'<button class="btn ghost" id="dlAgain" hidden>Unduh hasil lagi</button></div>'
+ +'<p class="hint">AI memperbesar gambar dengan menebak detail yang masuk akal — detail asli yang sudah hilang tidak bisa dikembalikan persis. Hasilnya biasanya lebih tajam, tapi teks sangat kecil dan wajah jauh bisa berubah bentuk. Input dibatasi sisi terpanjang 1024 px agar proses tidak terlalu lama (di HP bisa puluhan detik). Model: Real-ESRGAN general-x4v3 (BSD-3-Clause) + ONNX Runtime Web (MIT), berjalan lokal di browser.</p>';
+ var st={file:null,img:null,url:null,resultBlob:null,resultName:"",alive:true,cancelled:false,timer:null};
+ var res=$("#res",body),go=$("#go",body),cancelBtn=$("#cancel",body);
+ $("#file",body).addEventListener("change",function(){
+  st.file=this.files[0]||null;st.img=null;st.resultBlob=null;
+  $("#dlAgain",body).hidden=true;aiHideProgress(body);
+  var pa=$("#prevAfter",body);pa.hidden=true;$("#capAfter",body).textContent="";
+  if(st.url){URL.revokeObjectURL(st.url);st.url=null}
+  go.disabled=true;go.style.opacity=.5;
+  if(!st.file)return;
+  if(st.file.size>25*1048576){
+   res.innerHTML='<span class="err">File terlalu besar ('+fmtBytes(st.file.size)+').</span> Batas aman alat ini 25 MB.';
+   return;
+  }
+  st.url=URL.createObjectURL(st.file);
+  var img=new Image();
+  img.onload=function(){
+   var longest=Math.max(img.naturalWidth,img.naturalHeight);
+   var pb=$("#prevBefore",body);pb.src=st.url;pb.hidden=false;
+   $("#capBefore",body).textContent="Sebelum — "+img.naturalWidth+"×"+img.naturalHeight+" px";
+   if(longest>1024){
+    res.innerHTML='<span class="err">Gambar terlalu besar untuk upscale AI di browser ('+img.naturalWidth+"×"+img.naturalHeight+' px).</span> Batas aman sisi terpanjang 1024 px. Kecilkan dulu di alat Ubah Ukuran, atau gambar ini sebenarnya sudah cukup besar.';
+    return;
+   }
+   st.img=img;
+   res.innerHTML="<b>"+esc(st.file.name)+"</b> · "+img.naturalWidth+"×"+img.naturalHeight+" px · "+fmtBytes(st.file.size)
+    +"<br>Siap diperbesar di perangkatmu, tidak diunggah.";
+   go.disabled=false;go.style.opacity=1;
+  };
+  img.onerror=function(){
+   $("#prevBefore",body).hidden=true;$("#capBefore",body).textContent="";
+   res.innerHTML='<span class="err">File itu bukan gambar yang bisa dibaca browser.</span> Pilih file JPG, PNG, atau WEBP.';
+  };
+  img.src=st.url;
+ });
+ cancelBtn.onclick=function(){
+  st.cancelled=true;cancelBtn.hidden=true;aiHideProgress(body);
+  if(st.timer){clearInterval(st.timer);st.timer=null}
+  busyBtn(go,false,"Perbesar dengan AI");
+  res.innerHTML="Proses dibatalkan. Kamu bisa mengubah pilihan lalu memproses lagi.";
+ };
+ $("#dlAgain",body).onclick=function(){if(st.resultBlob)downloadBlob(st.resultBlob,st.resultName)};
+ go.onclick=async function(){
+  if(!st.img)return;
+  if(aiBusy){res.innerHTML='<span class="err">Proses AI lain masih berjalan.</span> Tunggu selesai dulu.';return}
+  var v=vals(body),targetScale=+v.skala||2;
+  st.cancelled=false;aiBusy=true;
+  busyBtn(go,true,"Memproses…");cancelBtn.hidden=false;$("#dlAgain",body).hidden=true;
+  aiSetProgress(body,0,"Menyiapkan…");
+  var t0=Date.now();
+  try{
+   var session=await getAiSession("up",
+    function(msg){if(st.alive)aiSetProgress(body,0,msg)},
+    function(r,msg){if(st.alive)aiSetProgress(body,r*0.3,msg)});
+   if(st.cancelled)throw new Error("__batal__");
+   var img=st.img,W=img.naturalWidth,H=img.naturalHeight,SCALE=4,TILE=256,OV=16;
+   var src=document.createElement("canvas");src.width=W;src.height=H;
+   var sctx=src.getContext("2d",{willReadFrequently:true});
+   sctx.drawImage(img,0,0);
+   var oc=document.createElement("canvas");oc.width=W*SCALE;oc.height=H*SCALE;
+   var octx=oc.getContext("2d");
+   var step=TILE-OV*2,totalTiles=Math.ceil(W/step)*Math.ceil(H/step),doneTiles=0;
+   aiSetProgress(body,0.3,"AI memperbesar gambar per bagian di perangkatmu… 0/"+totalTiles);
+   for(var ty=0;ty<H;ty+=step){
+    for(var tx=0;tx<W;tx+=step){
+     if(st.cancelled)throw new Error("__batal__");
+     var x0=Math.max(0,tx-OV),y0=Math.max(0,ty-OV);
+     var tw=Math.min(TILE,W-x0),th=Math.min(TILE,H-y0);
+     var id=sctx.getImageData(x0,y0,tw,th).data;
+     var td=new Float32Array(3*tw*th);
+     for(var i=0;i<tw*th;i++){td[i]=id[i*4]/255;td[tw*th+i]=id[i*4+1]/255;td[2*tw*th+i]=id[i*4+2]/255}
+     var feeds={};feeds[session.inputNames[0]]=new window.ort.Tensor("float32",td,[1,3,th,tw]);
+     var out=await session.run(feeds);
+     var ot=out[session.outputNames[0]],od=ot.data,plane=tw*SCALE*th*SCALE;
+     var tc=document.createElement("canvas");tc.width=tw*SCALE;tc.height=th*SCALE;
+     var tctx=tc.getContext("2d");var tid=tctx.createImageData(tw*SCALE,th*SCALE);
+     for(var k=0;k<plane;k++){
+      tid.data[k*4]=Math.max(0,Math.min(255,od[k]*255));
+      tid.data[k*4+1]=Math.max(0,Math.min(255,od[plane+k]*255));
+      tid.data[k*4+2]=Math.max(0,Math.min(255,od[2*plane+k]*255));
+      tid.data[k*4+3]=255;
+     }
+     tctx.putImageData(tid,0,0);
+     var cropL=(tx===0?0:OV)*SCALE,cropT=(ty===0?0:OV)*SCALE;
+     var destX=tx*SCALE,destY=ty*SCALE;
+     var drawW=Math.min(tw*SCALE-cropL,oc.width-destX),drawH=Math.min(th*SCALE-cropT,oc.height-destY);
+     octx.drawImage(tc,cropL,cropT,drawW,drawH,destX,destY,drawW,drawH);
+     doneTiles++;
+     if(st.alive)aiSetProgress(body,0.3+0.65*(doneTiles/totalTiles),
+      "AI memperbesar gambar per bagian di perangkatmu… "+doneTiles+"/"+totalTiles+" bagian · "+Math.round((Date.now()-t0)/1000)+" detik");
+     /* beri napas ke UI di antara bagian */
+     await new Promise(function(r){setTimeout(r,0)});
+    }
+   }
+   if(st.cancelled)throw new Error("__batal__");
+   var finalCv=oc;
+   if(targetScale===2){
+    finalCv=document.createElement("canvas");finalCv.width=W*2;finalCv.height=H*2;
+    var fctx=finalCv.getContext("2d");
+    fctx.imageSmoothingEnabled=true;fctx.imageSmoothingQuality="high";
+    fctx.drawImage(oc,0,0,finalCv.width,finalCv.height);
+   }
+   /* jaga transparansi asli bila ada */
+   var alphaCv=document.createElement("canvas");alphaCv.width=finalCv.width;alphaCv.height=finalCv.height;
+   var actx=alphaCv.getContext("2d");
+   actx.drawImage(img,0,0,alphaCv.width,alphaCv.height);
+   var fx=finalCv.getContext("2d");
+   fx.globalCompositeOperation="destination-in";
+   fx.drawImage(alphaCv,0,0);
+   fx.globalCompositeOperation="source-over";
+   var fmt=v.fmt||"image/png",ext=fmt==="image/jpeg"?"jpg":"png";
+   var outCv=finalCv;
+   if(fmt==="image/jpeg"){
+    outCv=document.createElement("canvas");outCv.width=finalCv.width;outCv.height=finalCv.height;
+    var octx2=outCv.getContext("2d");octx2.fillStyle="#fff";octx2.fillRect(0,0,outCv.width,outCv.height);
+    octx2.drawImage(finalCv,0,0);
+   }
+   var blob=await canvasBlob(outCv,fmt,0.92);
+   if(!blob)throw new Error("Hasil gagal dibuat. Coba gambar yang lebih kecil.");
+   if(!st.alive)return;
+   st.resultBlob=blob;st.resultName=baseName(st.file.name)+"-upscale-"+targetScale+"x."+ext;
+   downloadBlob(blob,st.resultName);
+   var pa=$("#prevAfter",body);pa.src=URL.createObjectURL(blob);pa.hidden=false;
+   $("#capAfter",body).textContent="Sesudah — "+finalCv.width+"×"+finalCv.height+" px ("+targetScale+"×)";
+   $("#dlAgain",body).hidden=false;
+   aiSetProgress(body,1,"Selesai dalam "+num((Date.now()-t0)/1000,1)+" detik.");
+   res.innerHTML="<b>Selesai.</b> "+W+"×"+H+" px → <span class=\"big\">"+finalCv.width+"×"+finalCv.height+" px</span> ("+fmtBytes(blob.size)+") sudah diunduh. Detailnya tebakan AI — periksa teks kecil dan wajah sebelum dipakai untuk keperluan penting.";
+  }catch(e){
+   if(!st.alive)return;
+   aiHideProgress(body);
+   if(e.message==="__batal__")res.innerHTML="Proses dibatalkan. Kamu bisa mengubah pilihan lalu memproses lagi.";
+   else res.innerHTML='<span class="err">'+esc(e.message||"Proses gagal.")+"</span>";
+  }
+  aiBusy=false;
+  if(st.alive){busyBtn(go,false,"Perbesar dengan AI");cancelBtn.hidden=true}
+ };
+ registerCleanup(function(){
+  st.alive=false;st.cancelled=true;
+  if(st.timer)clearInterval(st.timer);
+  if(st.url)URL.revokeObjectURL(st.url);
+ });
+};
+
+
 /* ===== HUB ===== */
 var activeCat="semua",query="";
 var currentTool=null,hubScroll=0;
 var SOON_ALT={
- "hapus-background":"blur-sensor","upscale":"ubah-ukuran",
  "subtitle-otomatis":"srt-vtt",
  "rute-perjalanan":"easing","transisi-transparan":"lower-third","mockup-kemasan":"mockup-hp"};
 var SYNONYMS={
