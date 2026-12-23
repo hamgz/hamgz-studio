@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
-<meta name="description" content="HamGZ Studio: 50 alat online gratis untuk kreator, pelajar, dan guru Indonesia — kompres gambar, subtitle, thumbnail YouTube, estimasi CPM, terbilang, nilai, QR code, CV, dan mockup. File diproses di perangkatmu, tidak diunggah.">
+<meta name="description" content="HamGZ Studio: 56 alat online gratis untuk kreator, pelajar, dan guru Indonesia — kompres gambar, OCR, gabung/kompres PDF, subtitle, thumbnail YouTube, estimasi CPM, terbilang, nilai, QR code, CV, dan mockup. File diproses di perangkatmu, tidak diunggah.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HamGZ Studio">
 <meta property="og:locale" content="id_ID">
 <meta property="og:title" content="HamGZ Studio — Alat Online Gratis">
-<meta property="og:description" content="50 alat gratis untuk kreator, pelajar, dan guru: gambar, video, PDF, sekolah, konten, motion graphic, CV & mockup. Tanpa daftar, file tidak diunggah.">
+<meta property="og:description" content="56 alat gratis untuk kreator, pelajar, dan guru: gambar, video, PDF, sekolah, konten, motion graphic, CV & mockup. Tanpa daftar, file tidak diunggah.">
 <meta name="twitter:card" content="summary">
 <title>HamGZ Studio — Alat Online Gratis</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -135,7 +135,7 @@ canvas.preview,img.preview{max-width:100%;max-height:460px;border-radius:12px;bo
 <div class="hero">
 <span class="kicker"><i></i> Gratis · tanpa daftar · filemu tidak diunggah</span>
 <h1>Semua alat konten &amp; tugas, <span class="grad">satu studio.</span></h1>
-<p class="sub">Kompres gambar, urus subtitle, hitung CPM YouTube, sampai bantu tugas sekolah dan guru. Pilih alatnya, langsung pakai. File yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman ini memuat font dari Google, dan alat Thumbnail mengambil gambar dari YouTube.</p>
+<p class="sub">Kompres gambar, urus subtitle, hitung CPM YouTube, sampai bantu tugas sekolah dan guru. Pilih alatnya, langsung pakai. File yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman ini memuat font dari Google; alat OCR/PDF memuat library dari CDN saat dibuka; alat Thumbnail mengambil gambar dari YouTube.</p>
 <div class="search"><div class="box">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
 <input id="q" type="text" placeholder="Cari alat… mis. kompres, terbilang, thumbnail" aria-label="Cari alat">
@@ -151,10 +151,10 @@ canvas.preview,img.preview{max-width:100%;max-height:460px;border-radius:12px;bo
 <button class="back" id="backBtn">← Semua alat</button>
 <div class="toolhead"><span class="badge" id="toolBadge"></span><h1 id="toolTitle"></h1><p class="sub" id="toolDesc" style="font-size:15.5px"></p></div>
 <div class="panel" id="toolBody"></div>
-<p class="hint">File yang kamu pilih diproses di browser kamu dan tidak diunggah ke server kami. Pengecualian yang perlu kamu tahu: halaman ini memuat font dari Google, dan alat Thumbnail YouTube meminta gambar thumbnail ke server YouTube.</p>
+<p class="hint">File yang kamu pilih diproses di browser kamu dan tidak diunggah ke server kami. Pengecualian yang perlu kamu tahu: halaman ini memuat font dari Google, alat OCR/PDF memuat library dari CDN saat dibuka, dan alat Thumbnail YouTube meminta gambar thumbnail ke server YouTube. Filemu sendiri tidak dikirim ke mana pun.</p>
 </main>
 
-<footer><div class="wrap"><b>HamGZ Studio</b> — studio alat online untuk kreator, pelajar, dan guru Indonesia.<br>Animasi &amp; klip: YouTube <b>HamGZ</b> · TikTok <b>@hamgzclip</b><br>Privasi: file yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman memuat font dari Google; alat Thumbnail mengambil gambar dari YouTube.</div></footer>
+<footer><div class="wrap"><b>HamGZ Studio</b> — studio alat online untuk kreator, pelajar, dan guru Indonesia.<br>Animasi &amp; klip: YouTube <b>HamGZ</b> · TikTok <b>@hamgzclip</b><br>Privasi: file yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman memuat font dari Google, alat OCR/PDF memuat library dari CDN saat dibuka, dan alat Thumbnail mengambil gambar dari YouTube.</div></footer>
 
 <script>
 "use strict";
@@ -202,7 +202,7 @@ function icon(n,s){return '<svg width="'+(s||20)+'" height="'+(s||20)+'" viewBox
 var CATS=[
 {id:"gambar",name:"Alat Gambar",icon:"image",desc:"Kompres, ubah ukuran, potong, dan olah foto langsung di browser."},
 {id:"video",name:"Alat Video",icon:"video",desc:"Subtitle, rasio, dan hitungan teknis sebelum render atau unggah."},
-{id:"pdf",name:"Alat PDF",icon:"file",desc:"Buat PDF dari gambar dan teks tanpa aplikasi tambahan."},
+{id:"pdf",name:"Alat PDF",icon:"file",desc:"Buat, gabung, pisah, kompres, dan ubah PDF tanpa aplikasi tambahan."},
 {id:"sekolah",name:"Alat Sekolah",icon:"book",desc:"Bantu tugas: kata, angka, satuan, dan nilai."},
 {id:"guru",name:"Bantu Guru",icon:"users",desc:"Nilai akhir, acak kelompok, dan timer kelas."},
 {id:"konten",name:"Alat Konten",icon:"play",desc:"Thumbnail, estimasi penghasilan, caption, dan ide judul."},
@@ -226,7 +226,7 @@ var TOOLS=[
 {id:"favicon",cat:"gambar",icon:"grid",name:"Favicon Generator",desc:"Gambar jadi ikon situs 16–512 px.",kw:"ikon situs ico png"},
 {id:"hapus-background",cat:"gambar",icon:"wand",name:"Hapus Background",desc:"Pisahkan subjek dari latarnya.",kw:"remove bg transparan latar belakang hapus latar",soon:1},
 {id:"upscale",cat:"gambar",icon:"wand",name:"Upscale Gambar",desc:"Perbesar resolusi dengan AI.",kw:"ai resolusi",soon:1},
-{id:"ocr-gambar",cat:"gambar",icon:"type",name:"Gambar ke Teks (OCR)",desc:"Salin tulisan dari foto.",kw:"ocr scan teks tulisan foto",soon:1},
+{id:"ocr-gambar",cat:"gambar",icon:"type",name:"Gambar ke Teks (OCR)",desc:"Salin tulisan dari foto, bahasa Indonesia & Inggris.",kw:"ocr scan teks tulisan foto dokumen"},
 
 {id:"srt-vtt",cat:"video",icon:"type",name:"SRT ↔ VTT & Geser Waktu",desc:"Ubah format subtitle dan geser timing-nya.",kw:"subtitle caption timing"},
 {id:"rasio-video",cat:"video",icon:"video",name:"Kalkulator Rasio Video",desc:"Hitung resolusi 9:16, 16:9, 1:1, 4:5.",kw:"aspect ratio resolusi shorts reels"},
@@ -238,11 +238,11 @@ var TOOLS=[
 
 {id:"jpg-pdf",cat:"pdf",icon:"file",name:"Gambar ke PDF",desc:"Gabungkan beberapa foto jadi satu PDF.",kw:"jpg png pdf gabung foto"},
 {id:"teks-pdf",cat:"pdf",icon:"file",name:"Teks ke PDF",desc:"Tulis teks, unduh jadi PDF rapi.",kw:"tulis dokumen pdf"},
-{id:"gabung-pdf",cat:"pdf",icon:"file",name:"Gabungkan PDF",desc:"Satukan beberapa PDF jadi satu.",kw:"merge",soon:1},
-{id:"pisah-pdf",cat:"pdf",icon:"file",name:"Pisahkan PDF",desc:"Pecah PDF per halaman atau rentang.",kw:"split",soon:1},
-{id:"kompres-pdf",cat:"pdf",icon:"file",name:"Kompres PDF",desc:"Perkecil PDF, teks tetap tajam.",kw:"compress",soon:1},
-{id:"pdf-jpg",cat:"pdf",icon:"image",name:"PDF ke JPG",desc:"Ubah tiap halaman jadi gambar.",kw:"convert halaman",soon:1},
-{id:"pdf-word",cat:"pdf",icon:"file",name:"PDF ke Word",desc:"Ubah PDF jadi DOCX yang bisa diedit.",kw:"docx",soon:1},
+{id:"gabung-pdf",cat:"pdf",icon:"file",name:"Gabungkan PDF",desc:"Satukan beberapa PDF, urutan bisa diatur.",kw:"merge gabung satukan"},
+{id:"pisah-pdf",cat:"pdf",icon:"file",name:"Pisahkan PDF",desc:"Ambil rentang halaman atau pecah per halaman (ZIP).",kw:"split pisah pecah halaman"},
+{id:"kompres-pdf",cat:"pdf",icon:"file",name:"Kompres PDF",desc:"Perkecil PDF: mode kuat atau mode aman jaga teks.",kw:"compress kecilkan ukuran"},
+{id:"pdf-jpg",cat:"pdf",icon:"image",name:"PDF ke JPG",desc:"Ubah halaman PDF jadi gambar JPG.",kw:"convert halaman gambar jpg"},
+{id:"pdf-word",cat:"pdf",icon:"file",name:"PDF ke Word",desc:"Ambil teks PDF jadi DOCX yang bisa diedit.",kw:"docx word edit teks"},
 
 {id:"hitung-kata",cat:"sekolah",icon:"type",name:"Penghitung Kata",desc:"Kata, karakter, kalimat, waktu baca.",kw:"word counter esai"},
 {id:"ubah-huruf",cat:"sekolah",icon:"type",name:"Ubah Huruf",desc:"BESAR, kecil, Judul, kalimat, dan lainnya.",kw:"kapital case"},
@@ -785,6 +785,446 @@ RENDER["teks-pdf"]=function(body){
    b.arrayBuffer().then(function(buf){r({w:595,h:842,img:new Uint8Array(buf),iw:W,ih:H})})},"image/jpeg",0.92)})}
   downloadBlob(makePdf(pages2),"hamgz-teks.pdf");
   res.textContent="PDF dibuat ("+pages2.length+" halaman) dengan aksen & emoji utuh.";
+ };
+};
+
+
+/* ===== OCR + PDF (library dimuat lazy dari CDN, file tetap lokal) ===== */
+var LIB_URLS={
+ pdflib:"https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js",
+ pdfjs:"https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs",
+ pdfworker:"https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs",
+ tesseract:"https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js",
+ jszip:"https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"};
+var libCache={};
+function loadLib(key,globalName){
+ if(window[globalName])return Promise.resolve(window[globalName]);
+ if(libCache[key])return libCache[key];
+ libCache[key]=new Promise(function(resolve,reject){
+  var s=document.createElement("script");s.src=LIB_URLS[key];s.async=true;
+  s.onload=function(){if(window[globalName])resolve(window[globalName]);
+   else{delete libCache[key];reject(new Error("Library "+key+" termuat tapi tidak siap. Coba muat ulang halaman."))}};
+  s.onerror=function(){delete libCache[key];
+   reject(new Error("Gagal memuat library dari CDN ("+key+"). Periksa koneksi internetmu lalu coba lagi — filemu tidak diunggah, yang diunduh hanya library-nya."))};
+  document.head.appendChild(s)});
+ return libCache[key];
+}
+function fmtBytes(b){if(b<1024)return b+" B";if(b<1048576)return num(b/1024,1)+" KB";return num(b/1048576,2)+" MB"}
+function baseName(name){return String(name||"dokumen").replace(/\.[^.]+$/,"").replace(/[^\w\- ]+/g,"").trim()||"dokumen"}
+function parseRange(str,total){
+ str=String(str||"").trim();
+ if(!str||/^semua$/i.test(str)){var all=[];for(var i=1;i<=total;i++)all.push(i);return all}
+ var out=[],seen={};
+ var parts=str.split(",");
+ for(var p=0;p<parts.length;p++){
+  var t=parts[p].trim();if(!t)continue;
+  var m=t.match(/^(\d+)\s*[-–]\s*(\d+)$/),single=t.match(/^(\d+)$/);
+  if(m){var a=+m[1],b=+m[2];
+   if(a>b)throw new Error("Rentang “"+t+"” terbalik. Tulis dari kecil ke besar, mis. 1-3.");
+   if(a<1||b>total)throw new Error("Rentang “"+t+"” di luar jumlah halaman (1–"+total+").");
+   for(var k=a;k<=b;k++)if(!seen[k]){seen[k]=1;out.push(k)}}
+  else if(single){var v=+single[1];
+   if(v<1||v>total)throw new Error("Halaman "+v+" di luar jumlah halaman (1–"+total+").");
+   if(!seen[v]){seen[v]=1;out.push(v)}}
+  else throw new Error("Format halaman “"+t+"” tidak dikenali. Contoh yang benar: 1-3,5");
+ }
+ if(!out.length)throw new Error("Belum ada halaman yang dipilih. Contoh: 1-3,5 atau kosongkan untuk semua.");
+ return out;
+}
+function pdfFileInput(label,multiple){
+ return '<label class="f"><span>'+label+'</span><input type="file" id="file" accept="application/pdf,.pdf"'+(multiple?" multiple":"")+'></label>'
+ +'<div class="result" id="res" aria-live="polite">Belum ada file dipilih. File diproses di perangkatmu, tidak diunggah.</div>';
+}
+function busyBtn(btn,on,label){btn.disabled=on;btn.style.opacity=on?.55:1;if(label)btn.textContent=label}
+async function loadPdfLibDoc(file){
+ var PDFLib=await loadLib("pdflib","PDFLib");
+ var bytes=await file.arrayBuffer();
+ try{return await PDFLib.PDFDocument.load(bytes,{ignoreEncryption:false})}
+ catch(e){throw new Error("PDF ini tidak bisa dibaca (mungkin rusak atau terkunci kata sandi). Coba file lain.")}
+}
+var pdfjsCache=null;
+async function loadPdfJsDoc(file){
+ if(!pdfjsCache){try{pdfjsCache=await import(LIB_URLS.pdfjs)}
+  catch(e){throw new Error("Gagal memuat library PDF dari CDN. Periksa koneksi internetmu lalu coba lagi — filemu tidak diunggah, yang diunduh hanya library-nya.")}}
+ var pdfjsLib=pdfjsCache;
+ pdfjsLib.GlobalWorkerOptions.workerSrc=LIB_URLS.pdfworker;
+ var bytes=await file.arrayBuffer();
+ try{return await pdfjsLib.getDocument({data:bytes}).promise}
+ catch(e){throw new Error("PDF ini tidak bisa dibaca (mungkin rusak atau terkunci kata sandi). Coba file lain.")}
+}
+async function renderPdfPageJpeg(doc,pageNum,scale,quality){
+ var page=await doc.getPage(pageNum);
+ var vp=page.getViewport({scale:scale});
+ var cv=document.createElement("canvas");
+ cv.width=Math.max(1,Math.round(vp.width));cv.height=Math.max(1,Math.round(vp.height));
+ var ctx=cv.getContext("2d");ctx.fillStyle="#fff";ctx.fillRect(0,0,cv.width,cv.height);
+ await page.render({canvasContext:ctx,viewport:vp}).promise;
+ var blob=await new Promise(function(r){cv.toBlob(r,"image/jpeg",quality)});
+ return {blob:blob,width:cv.width,height:cv.height,pageW:vp.width/scale,pageH:vp.height/scale};
+}
+
+/* --- OCR Gambar --- */
+RENDER["ocr-gambar"]=function(body){
+ body.innerHTML='<label class="f"><span>Pilih gambar berisi tulisan (foto/screenshot/scan)</span><input type="file" id="file" accept="image/*"></label>'
+ +'<div class="frow" style="margin-top:14px">'
+ +S("Bahasa tulisan","lang",[["ind+eng","Indonesia + Inggris (disarankan)"],["ind","Indonesia saja"],["eng","Inggris saja"]],"ind+eng")
+ +S("Putar gambar","rot",[["0","Tidak diputar"],["90","90° searah jarum jam"],["180","180°"],["270","90° berlawanan jarum jam"]],"0")
+ +'</div><img class="preview" id="prev" alt="Pratinjau gambar OCR" hidden>'
+ +'<div class="result" id="res" aria-live="polite">Belum ada gambar. Hasil OCR paling bagus bila tulisan tegak, terang, dan tidak buram. Pertama kali dipakai, mesin OCR (beberapa MB) diunduh dari CDN; gambarmu tetap di perangkatmu.</div>'
+ +TA("Hasil teks (bisa diedit)","out","","Hasil OCR muncul di sini…")
+ +'<div class="btnrow"><button class="btn lime" id="go" disabled style="opacity:.5">Baca tulisan (OCR)</button>'
+ +'<button class="btn ghost" id="cp" disabled>Salin teks</button><button class="btn ghost" id="dl" disabled>Unduh TXT</button></div>';
+ var file=null,img=null;
+ $("#file",body).addEventListener("change",function(){
+  file=this.files[0]||null;img=null;
+  var go=$("#go",body);go.disabled=!file;go.style.opacity=file?1:.5;
+  if(!file)return;
+  loadImg(file,function(i){img=i;var p=$("#prev",body);p.src=i.src;p.hidden=false;
+   $("#res",body).textContent="Gambar siap: "+file.name+" ("+i.naturalWidth+"×"+i.naturalHeight+" px, "+fmtBytes(file.size)+"). Tekan “Baca tulisan”.";
+  });
+ });
+ $("#go",body).onclick=async function(){
+  var res=$("#res",body),go=this,v=vals(body);
+  if(!file||!img){res.innerHTML='<span class="err">Pilih gambar dulu.</span>';return}
+  busyBtn(go,true,"Menyiapkan mesin OCR…");
+  try{
+   var Tesseract=await loadLib("tesseract","Tesseract");
+   /* siapkan canvas: putar + skala wajar agar OCR akurat & tidak kehabisan memori */
+   var rot=+v.rot||0,swap=rot===90||rot===270;
+   var scale=1,maxSide=2600,minSide=1400;
+   var longest=Math.max(img.naturalWidth,img.naturalHeight);
+   if(longest>maxSide)scale=maxSide/longest;
+   else if(longest<minSide)scale=Math.min(2,minSide/Math.max(1,longest));
+   var w=Math.round(img.naturalWidth*scale),h=Math.round(img.naturalHeight*scale);
+   var cv=document.createElement("canvas");cv.width=swap?h:w;cv.height=swap?w:h;
+   var ctx=cv.getContext("2d");ctx.fillStyle="#fff";ctx.fillRect(0,0,cv.width,cv.height);
+   ctx.translate(cv.width/2,cv.height/2);ctx.rotate(rot*Math.PI/180);
+   ctx.drawImage(img,-w/2,-h/2,w,h);
+   res.textContent="Mesin OCR dimuat. Membaca tulisan… 0%";
+   var worker=await Tesseract.createWorker(v.lang,1,{logger:function(m){
+     if(m&&m.status==="recognizing text")res.textContent="Membaca tulisan… "+Math.round((m.progress||0)*100)+"%";
+     else if(m&&m.status)res.textContent="Menyiapkan OCR: "+m.status+"…";
+   }});
+   try{
+    var out=await worker.recognize(cv);
+    var text=(out&&out.data&&out.data.text||"").trim();
+    $("#out",body).value=text;
+    $("#cp",body).disabled=!text;$("#dl",body).disabled=!text;
+    if(text)res.innerHTML="<b>Selesai.</b> Terbaca "+num(text.split(/\s+/).length,0)+" kata"
+     +(out.data.confidence!=null?" (keyakinan mesin ±"+Math.round(out.data.confidence)+"%)":"")
+     +". Periksa lagi hasilnya — OCR bisa salah baca huruf mirip.";
+    else res.innerHTML='<span class="err">Tidak ada tulisan yang terbaca.</span> Coba gambar lebih terang/tegak, atau atur putaran gambar di atas.';
+   }finally{try{await worker.terminate()}catch(e){}}
+  }catch(e){res.innerHTML='<span class="err">'+esc(e.message||"OCR gagal.")+"</span>"}
+  busyBtn(go,false,"Baca tulisan (OCR)");
+ };
+ $("#cp",body).onclick=function(){copyText($("#out",body).value,this)};
+ $("#dl",body).onclick=function(){downloadText($("#out",body).value,baseName(file&&file.name)+"-ocr.txt")};
+};
+
+/* --- Gabung PDF --- */
+RENDER["gabung-pdf"]=function(body){
+ body.innerHTML=pdfFileInput("Pilih beberapa PDF (bisa tambah lagi, urutan bisa diatur)",true)
+ +'<div id="list"></div>'
+ +'<div class="btnrow"><button class="btn lime" id="go" disabled style="opacity:.5">Gabungkan &amp; unduh PDF</button></div>'
+ +'<p class="hint">Urutan daftar = urutan halaman hasil. Pakai tombol ↑ ↓ untuk menggeser, ✕ untuk menghapus dari daftar.</p>';
+ var items=[]; /* {file,pages} */
+ function draw(){
+  var list=$("#list",body);
+  list.innerHTML=items.length?'<div class="result">'+items.map(function(it,i){
+   return '<div style="display:flex;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)">'
+   +'<span style="flex:1;min-width:0;overflow-wrap:anywhere"><b>'+(i+1)+'.</b> '+esc(it.file.name)
+   +' <span class="hint">('+(it.pages==null?"menghitung halaman…":it.pages+" halaman")+", "+fmtBytes(it.file.size)+")</span></span>"
+   +'<button class="btn ghost" data-up="'+i+'" style="padding:8px 12px;min-height:40px" aria-label="Naikkan">↑</button>'
+   +'<button class="btn ghost" data-down="'+i+'" style="padding:8px 12px;min-height:40px" aria-label="Turunkan">↓</button>'
+   +'<button class="btn ghost" data-del="'+i+'" style="padding:8px 12px;min-height:40px" aria-label="Hapus">✕</button></div>';
+  }).join("")+"</div>":"";
+  $$("[data-up]",list).forEach(function(b){b.onclick=function(){var i=+b.dataset.up;if(i>0){var t=items[i-1];items[i-1]=items[i];items[i]=t;draw()}}});
+  $$("[data-down]",list).forEach(function(b){b.onclick=function(){var i=+b.dataset.down;if(i<items.length-1){var t=items[i+1];items[i+1]=items[i];items[i]=t;draw()}}});
+  $$("[data-del]",list).forEach(function(b){b.onclick=function(){items.splice(+b.dataset.del,1);draw()}});
+  var total=items.reduce(function(s,it){return s+(it.pages||0)},0);
+  var go=$("#go",body);go.disabled=items.length<2;go.style.opacity=items.length<2?.5:1;
+  if(items.length)$("#res",body).textContent=items.length+" PDF dalam daftar, total "+total+" halaman."+(items.length<2?" Tambahkan minimal 1 PDF lagi untuk menggabungkan.":" Siap digabungkan.");
+ }
+ $("#file",body).addEventListener("change",async function(){
+  var chosen=Array.prototype.slice.call(this.files);this.value="";
+  for(var i=0;i<chosen.length;i++){
+   var it={file:chosen[i],pages:null};items.push(it);draw();
+   try{var d=await loadPdfLibDoc(chosen[i]);it.pages=d.getPageCount()}
+   catch(e){it.pages=0;$("#res",body).innerHTML='<span class="err">'+esc(chosen[i].name)+": "+esc(e.message)+"</span>"}
+   draw();
+  }
+ });
+ $("#go",body).onclick=async function(){
+  var res=$("#res",body),go=this;
+  if(items.length<2){res.innerHTML='<span class="err">Pilih minimal 2 PDF dulu.</span>';return}
+  busyBtn(go,true,"Menggabungkan…");
+  try{
+   var PDFLib=await loadLib("pdflib","PDFLib");
+   var out=await PDFLib.PDFDocument.create();var total=0;
+   for(var i=0;i<items.length;i++){
+    res.textContent="Menggabungkan "+(i+1)+" dari "+items.length+": "+items[i].file.name+"…";
+    var src=await loadPdfLibDoc(items[i].file);
+    var copied=await out.copyPages(src,src.getPageIndices());
+    copied.forEach(function(p){out.addPage(p)});total+=copied.length;
+   }
+   var bytes=await out.save();
+   downloadBlob(new Blob([bytes],{type:"application/pdf"}),"hamgz-gabungan.pdf");
+   res.innerHTML="<b>Berhasil.</b> "+items.length+" PDF digabung jadi <b>"+total+" halaman</b> ("+fmtBytes(bytes.length)+").";
+  }catch(e){res.innerHTML='<span class="err">'+esc(e.message||"Gagal menggabungkan PDF.")+"</span>"}
+  busyBtn(go,false,"Gabungkan & unduh PDF");
+ };
+};
+
+/* --- Pisah PDF --- */
+RENDER["pisah-pdf"]=function(body){
+ body.innerHTML=pdfFileInput("Pilih satu PDF",false)
+ +'<div class="frow" style="margin-top:14px">'
+ +S("Cara pisah","mode",[["rentang","Ambil rentang halaman → satu PDF"],["perhalaman","Pecah per halaman → ZIP"]],"rentang")
+ +F("Halaman (mis. 1-3,5 — kosong = semua)","range","text","","placeholder=\"1-3,5\"")
+ +'</div><div class="btnrow"><button class="btn lime" id="go" disabled style="opacity:.5">Pisahkan &amp; unduh</button></div>'
+ +'<p class="hint">Mode rentang menghasilkan satu PDF berisi halaman pilihanmu. Mode per halaman menghasilkan ZIP berisi satu PDF untuk tiap halaman pilihan.</p>';
+ var file=null,pages=0;
+ $("#file",body).addEventListener("change",async function(){
+  file=this.files[0]||null;pages=0;
+  var go=$("#go",body);go.disabled=true;go.style.opacity=.5;
+  if(!file)return;
+  $("#res",body).textContent="Membaca "+file.name+"…";
+  try{var d=await loadPdfLibDoc(file);pages=d.getPageCount();
+   $("#res",body).textContent=file.name+": "+pages+" halaman, "+fmtBytes(file.size)+". Pilih cara pisah lalu tekan tombol.";
+   go.disabled=false;go.style.opacity=1;
+  }catch(e){$("#res",body).innerHTML='<span class="err">'+esc(e.message)+"</span>"}
+ });
+ $("#go",body).onclick=async function(){
+  var res=$("#res",body),go=this,v=vals(body);
+  if(!file){res.innerHTML='<span class="err">Pilih PDF dulu.</span>';return}
+  busyBtn(go,true,"Memproses…");
+  try{
+   var PDFLib=await loadLib("pdflib","PDFLib");
+   var src=await loadPdfLibDoc(file);pages=src.getPageCount();
+   var chosen=parseRange(v.range,pages);
+   if(v.mode==="rentang"){
+    var out=await PDFLib.PDFDocument.create();
+    var copied=await out.copyPages(src,chosen.map(function(p){return p-1}));
+    copied.forEach(function(p){out.addPage(p)});
+    var bytes=await out.save();
+    downloadBlob(new Blob([bytes],{type:"application/pdf"}),baseName(file.name)+"-halaman-"+chosen.join("-")+".pdf");
+    res.innerHTML="<b>Berhasil.</b> Halaman "+chosen.join(", ")+" disimpan jadi satu PDF ("+chosen.length+" halaman, "+fmtBytes(bytes.length)+").";
+   }else{
+    var JSZip=await loadLib("jszip","JSZip");
+    var zip=new JSZip();
+    for(var i=0;i<chosen.length;i++){
+     res.textContent="Memecah halaman "+chosen[i]+" dari "+pages+"…";
+     var one=await PDFLib.PDFDocument.create();
+     var cp=await one.copyPages(src,[chosen[i]-1]);one.addPage(cp[0]);
+     zip.file(baseName(file.name)+"-halaman-"+chosen[i]+".pdf",await one.save());
+    }
+    var blob=await zip.generateAsync({type:"blob"});
+    downloadBlob(blob,baseName(file.name)+"-per-halaman.zip");
+    res.innerHTML="<b>Berhasil.</b> "+chosen.length+" PDF per halaman dibungkus dalam ZIP ("+fmtBytes(blob.size)+").";
+   }
+  }catch(e){res.innerHTML='<span class="err">'+esc(e.message||"Gagal memisahkan PDF.")+"</span>"}
+  busyBtn(go,false,"Pisahkan & unduh");
+ };
+};
+
+/* --- Kompres PDF --- */
+RENDER["kompres-pdf"]=function(body){
+ body.innerHTML=pdfFileInput("Pilih satu PDF",false)
+ +'<div class="frow" style="margin-top:14px">'
+ +S("Mode kompres","mode",[["kuat","Kuat: halaman jadi gambar JPEG (paling kecil)"],["aman","Aman: optimasi struktur saja (teks tetap teks)"]],"kuat")
+ +S("Kualitas mode kuat","q",[["0.55","Kecil — kualitas 55%, skala 1.2×"],["0.72","Seimbang — kualitas 72%, skala 1.6×"],["0.85","Jernih — kualitas 85%, skala 2×"]],"0.72")
+ +'</div><div class="btnrow"><button class="btn lime" id="go" disabled style="opacity:.5">Kompres &amp; unduh</button></div>'
+ +'<p class="hint"><b>Mode kuat</b> mengubah tiap halaman jadi gambar JPEG: ukuran turun banyak, tetapi teks tidak bisa diseleksi/dicari lagi dan zoom besar bisa terlihat pecah. <b>Mode aman</b> hanya merapikan struktur PDF: teks tetap tajam dan bisa diseleksi, tetapi penurunan ukuran biasanya kecil (kadang malah membesar — akan kami beri tahu).</p>';
+ var file=null,pages=0;
+ $("#file",body).addEventListener("change",async function(){
+  file=this.files[0]||null;pages=0;
+  var go=$("#go",body);go.disabled=true;go.style.opacity=.5;
+  if(!file)return;
+  $("#res",body).textContent="Membaca "+file.name+"…";
+  try{var d=await loadPdfLibDoc(file);pages=d.getPageCount();
+   $("#res",body).textContent=file.name+": "+pages+" halaman, ukuran awal "+fmtBytes(file.size)+".";
+   go.disabled=false;go.style.opacity=1;
+  }catch(e){$("#res",body).innerHTML='<span class="err">'+esc(e.message)+"</span>"}
+ });
+ $("#go",body).onclick=async function(){
+  var res=$("#res",body),go=this,v=vals(body);
+  if(!file){res.innerHTML='<span class="err">Pilih PDF dulu.</span>';return}
+  busyBtn(go,true,"Mengompres…");
+  try{
+   var PDFLib=await loadLib("pdflib","PDFLib");var bytes;
+   if(v.mode==="aman"){
+    var doc=await loadPdfLibDoc(file);
+    bytes=await doc.save({useObjectStreams:true});
+   }else{
+    var q=parseFloat(v.q)||0.72;
+    var scale=q<=0.55?1.2:(q<=0.72?1.6:2);
+    var js=await loadPdfJsDoc(file);pages=js.numPages;
+    var out=await PDFLib.PDFDocument.create();
+    for(var i=1;i<=pages;i++){
+     res.textContent="Mengompres halaman "+i+" dari "+pages+"…";
+     var r=await renderPdfPageJpeg(js,i,scale,q);
+     var img=await out.embedJpg(await r.blob.arrayBuffer());
+     var page=out.addPage([r.pageW,r.pageH]);
+     page.drawImage(img,{x:0,y:0,width:r.pageW,height:r.pageH});
+    }
+    bytes=await out.save({useObjectStreams:true});
+   }
+   downloadBlob(new Blob([bytes],{type:"application/pdf"}),baseName(file.name)+"-kompres.pdf");
+   var diff=file.size-bytes.length,pct=file.size?Math.round(diff/file.size*100):0;
+   res.innerHTML="<b>Selesai.</b> Ukuran: "+fmtBytes(file.size)+" → <b>"+fmtBytes(bytes.length)+"</b> ("+pages+" halaman)."
+    +(diff>0?" Hemat "+pct+"%."
+      :' <span class="err">Hasilnya lebih besar dari aslinya</span> — PDF ini sudah terkompres baik; sebaiknya pakai file aslinya'
+       +(v.mode==="aman"?' atau coba mode kuat.':"."));
+  }catch(e){res.innerHTML='<span class="err">'+esc(e.message||"Gagal mengompres PDF.")+"</span>"}
+  busyBtn(go,false,"Kompres & unduh");
+ };
+};
+
+/* --- PDF ke JPG --- */
+RENDER["pdf-jpg"]=function(body){
+ body.innerHTML=pdfFileInput("Pilih satu PDF",false)
+ +'<div class="frow" style="margin-top:14px">'
+ +F("Halaman (mis. 1-3,5 — kosong = semua)","range","text","","placeholder=\"1-3,5\"")
+ +S("Ukuran gambar","scale",[["1.5","Sedang — skala 1.5×"],["2","Besar — skala 2×"],["3","Sangat besar — skala 3×"]],"2")
+ +S("Kualitas JPG","q",[["0.85","85% (disarankan)"],["0.95","95% (paling jernih)"],["0.7","70% (file kecil)"]],"0.85")
+ +'</div><div id="thumbs" class="thumbs"></div>'
+ +'<div class="btnrow"><button class="btn lime" id="go" disabled style="opacity:.5">Ubah jadi JPG</button>'
+ +'<button class="btn ghost" id="zip" disabled>Unduh semua (ZIP)</button></div>'
+ +'<p class="hint">Hasil tampil sebagai pratinjau; unduh per halaman lewat tombol di bawah gambar, atau semuanya sekaligus sebagai ZIP.</p>';
+ var file=null,pages=0,results=[];
+ $("#file",body).addEventListener("change",async function(){
+  file=this.files[0]||null;pages=0;results=[];$("#thumbs",body).innerHTML="";
+  var go=$("#go",body);go.disabled=true;go.style.opacity=.5;$("#zip",body).disabled=true;
+  if(!file)return;
+  $("#res",body).textContent="Membaca "+file.name+"…";
+  try{var d=await loadPdfJsDoc(file);pages=d.numPages;
+   $("#res",body).textContent=file.name+": "+pages+" halaman, "+fmtBytes(file.size)+". Kosongkan kolom halaman untuk mengubah semuanya.";
+   go.disabled=false;go.style.opacity=1;
+  }catch(e){$("#res",body).innerHTML='<span class="err">'+esc(e.message)+"</span>"}
+ });
+ $("#go",body).onclick=async function(){
+  var res=$("#res",body),go=this,v=vals(body);
+  if(!file){res.innerHTML='<span class="err">Pilih PDF dulu.</span>';return}
+  busyBtn(go,true,"Mengubah…");
+  try{
+   var doc=await loadPdfJsDoc(file);pages=doc.numPages;
+   var chosen=parseRange(v.range,pages);
+   results=[];$("#thumbs",body).innerHTML="";
+   for(var i=0;i<chosen.length;i++){
+    res.textContent="Mengubah halaman "+chosen[i]+" dari "+pages+"…";
+    var r=await renderPdfPageJpeg(doc,chosen[i],parseFloat(v.scale)||2,parseFloat(v.q)||0.85);
+    results.push({page:chosen[i],blob:r.blob,w:r.width,h:r.height});
+   }
+   var thumbs=$("#thumbs",body);
+   thumbs.innerHTML=results.map(function(r,i){
+    return '<figure><img alt="Halaman '+r.page+'" src="'+URL.createObjectURL(r.blob)+'">'
+    +'<figcaption>Halaman '+r.page+" · "+r.w+"×"+r.h+" px · "+fmtBytes(r.blob.size)+'</figcaption>'
+    +'<button class="btn ghost" data-dl="'+i+'" style="padding:9px 14px;min-height:42px">Unduh JPG halaman '+r.page+"</button></figure>";
+   }).join("");
+   $$("[data-dl]",thumbs).forEach(function(b){b.onclick=function(){
+    var r=results[+b.dataset.dl];
+    downloadBlob(r.blob,baseName(file.name)+"-halaman-"+r.page+".jpg")}});
+   $("#zip",body).disabled=!results.length;
+   res.innerHTML="<b>Berhasil.</b> "+results.length+" halaman diubah jadi JPG.";
+  }catch(e){res.innerHTML='<span class="err">'+esc(e.message||"Gagal mengubah PDF jadi JPG.")+"</span>"}
+  busyBtn(go,false,"Ubah jadi JPG");
+ };
+ $("#zip",body).onclick=async function(){
+  if(!results.length)return;var btn=this;busyBtn(btn,true,"Membungkus ZIP…");
+  try{
+   var JSZip=await loadLib("jszip","JSZip");var zip=new JSZip();
+   results.forEach(function(r){zip.file(baseName(file.name)+"-halaman-"+r.page+".jpg",r.blob)});
+   downloadBlob(await zip.generateAsync({type:"blob"}),baseName(file.name)+"-jpg.zip");
+  }catch(e){$("#res",body).innerHTML='<span class="err">'+esc(e.message)+"</span>"}
+  busyBtn(btn,false,"Unduh semua (ZIP)");
+ };
+};
+
+/* --- PDF ke Word --- */
+function xmlEsc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+async function makeDocx(pagesText,title){
+ var JSZip=await loadLib("jszip","JSZip");
+ function para(text,bold,size){
+  return '<w:p><w:pPr><w:spacing w:after="120"/></w:pPr><w:r>'
+  +(bold||size?'<w:rPr>'+(bold?"<w:b/>":"")+(size?'<w:sz w:val="'+size+'"/>':"")+"</w:rPr>":"")
+  +'<w:t xml:space="preserve">'+xmlEsc(text)+"</w:t></w:r></w:p>";
+ }
+ var bodyXml=para(title||"Dokumen HamGZ",true,32);
+ pagesText.forEach(function(lines,i){
+  if(i>0)bodyXml+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+  bodyXml+=para("— Halaman "+(i+1)+" —",true,20);
+  lines.forEach(function(l){bodyXml+=para(l,false,22)});
+ });
+ var documentXml='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+ +'<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'
+ +bodyXml+'<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134"/></w:sectPr>'
+ +"</w:body></w:document>";
+ var contentTypes='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+ +'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
+ +'<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>'
+ +'<Default Extension="xml" ContentType="application/xml"/>'
+ +'<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>';
+ var rels='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+ +'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+ +'<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>';
+ var zip=new JSZip();
+ zip.file("[Content_Types].xml",contentTypes);
+ zip.folder("_rels").file(".rels",rels);
+ zip.folder("word").file("document.xml",documentXml);
+ return zip.generateAsync({type:"blob",mimeType:"application/vnd.openxmlformats-officedocument.wordprocessingml.document"});
+}
+RENDER["pdf-word"]=function(body){
+ body.innerHTML=pdfFileInput("Pilih satu PDF",false)
+ +'<div class="btnrow"><button class="btn lime" id="go" disabled style="opacity:.5">Ubah jadi Word (DOCX)</button></div>'
+ +'<p class="hint">Teks tiap halaman diambil lalu disusun jadi dokumen Word yang bisa diedit, dengan pemisah halaman. Tata letak rumit, tabel, dan gambar <b>tidak</b> disalin persis. PDF hasil scan (tidak ada teksnya) tidak akan menghasilkan teks — untuk itu pakai alat <b>Gambar ke Teks (OCR)</b>: ubah halamannya jadi JPG dulu lewat alat PDF ke JPG, lalu OCR gambarnya.</p>';
+ var file=null,pages=0;
+ $("#file",body).addEventListener("change",async function(){
+  file=this.files[0]||null;pages=0;
+  var go=$("#go",body);go.disabled=true;go.style.opacity=.5;
+  if(!file)return;
+  $("#res",body).textContent="Membaca "+file.name+"…";
+  try{var d=await loadPdfJsDoc(file);pages=d.numPages;
+   $("#res",body).textContent=file.name+": "+pages+" halaman, "+fmtBytes(file.size)+".";
+   go.disabled=false;go.style.opacity=1;
+  }catch(e){$("#res",body).innerHTML='<span class="err">'+esc(e.message)+"</span>"}
+ });
+ $("#go",body).onclick=async function(){
+  var res=$("#res",body),go=this;
+  if(!file){res.innerHTML='<span class="err">Pilih PDF dulu.</span>';return}
+  busyBtn(go,true,"Mengambil teks…");
+  try{
+   var doc=await loadPdfJsDoc(file);pages=doc.numPages;
+   var pagesText=[],totalChars=0;
+   for(var i=1;i<=pages;i++){
+    res.textContent="Mengambil teks halaman "+i+" dari "+pages+"…";
+    var page=await doc.getPage(i);
+    var tc=await page.getTextContent();
+    var lines=[],cur="",lastY=null;
+    tc.items.forEach(function(it){
+     var y=it.transform?Math.round(it.transform[5]):null;
+     if(lastY!==null&&y!==null&&Math.abs(y-lastY)>2){if(cur.trim())lines.push(cur.trim());cur=""}
+     cur+=it.str+(it.hasEOL?"\n":" ");
+     lastY=y;
+     if(it.hasEOL){if(cur.trim())lines.push(cur.trim());cur="";lastY=null}
+    });
+    if(cur.trim())lines.push(cur.trim());
+    lines=lines.map(function(l){return l.replace(/\s+/g," ").trim()}).filter(Boolean);
+    totalChars+=lines.join("").length;
+    pagesText.push(lines);
+   }
+   if(!totalChars){
+    res.innerHTML='<span class="err">PDF ini tidak punya teks yang bisa diambil</span> (kemungkinan hasil scan/foto). '
+    +'Ubah halamannya jadi gambar lewat alat <b>PDF ke JPG</b>, lalu baca tulisannya dengan <b>Gambar ke Teks (OCR)</b>.';
+    busyBtn(go,false,"Ubah jadi Word (DOCX)");return;
+   }
+   var blob=await makeDocx(pagesText,baseName(file.name));
+   downloadBlob(blob,baseName(file.name)+".docx");
+   var empty=pagesText.filter(function(l){return !l.length}).length;
+   res.innerHTML="<b>Berhasil.</b> "+pages+" halaman, ±"+num(totalChars,0)+" karakter teks jadi DOCX ("+fmtBytes(blob.size)+") yang bisa diedit di Word/Google Docs."
+    +(empty?" "+empty+" halaman tidak punya teks (mungkin gambar/scan).":"");
+  }catch(e){res.innerHTML='<span class="err">'+esc(e.message||"Gagal mengubah PDF jadi Word.")+"</span>"}
+  busyBtn(go,false,"Ubah jadi Word (DOCX)");
  };
 };
 
@@ -1546,10 +1986,9 @@ RENDER["mockup-hp"]=function(body){
 var activeCat="semua",query="";
 var currentTool=null,hubScroll=0;
 var SOON_ALT={
- "hapus-background":"blur-sensor","upscale":"ubah-ukuran","ocr-gambar":"teks-pdf",
+ "hapus-background":"blur-sensor","upscale":"ubah-ukuran",
  "kompres-video":"estimasi-file","video-mp3":"durasi-voiceover","video-clipper":"rasio-video",
- "subtitle-otomatis":"srt-vtt","gabung-pdf":"jpg-pdf","pisah-pdf":"teks-pdf",
- "kompres-pdf":"jpg-pdf","pdf-jpg":"jpg-pdf","pdf-word":"teks-pdf",
+ "subtitle-otomatis":"srt-vtt",
  "rute-perjalanan":"easing","transisi-transparan":"lower-third","mockup-kemasan":"mockup-hp"};
 var SYNONYMS={
  latar:["background","latar"],background:["latar","background"],
