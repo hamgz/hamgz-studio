@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
-<meta name="description" content="HamGZ Studio: 56 alat online gratis untuk kreator, pelajar, dan guru Indonesia — kompres gambar, OCR, gabung/kompres PDF, subtitle, thumbnail YouTube, estimasi CPM, terbilang, nilai, QR code, CV, dan mockup. File diproses di perangkatmu, tidak diunggah.">
+<meta name="description" content="HamGZ Studio: 59 alat online gratis untuk kreator, pelajar, dan guru Indonesia — kompres gambar, OCR, gabung/kompres PDF, video ke MP3, kompres & potong video, subtitle, thumbnail YouTube, estimasi CPM, terbilang, nilai, QR code, CV, dan mockup. File diproses di perangkatmu, tidak diunggah.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HamGZ Studio">
 <meta property="og:locale" content="id_ID">
 <meta property="og:title" content="HamGZ Studio — Alat Online Gratis">
-<meta property="og:description" content="56 alat gratis untuk kreator, pelajar, dan guru: gambar, video, PDF, sekolah, konten, motion graphic, CV & mockup. Tanpa daftar, file tidak diunggah.">
+<meta property="og:description" content="59 alat gratis untuk kreator, pelajar, dan guru: gambar, video, PDF, sekolah, konten, motion graphic, CV & mockup. Tanpa daftar, file tidak diunggah.">
 <meta name="twitter:card" content="summary">
 <title>HamGZ Studio — Alat Online Gratis</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -95,7 +95,7 @@ input[type=file]{width:100%;background:#0b1120;border:1.5px dashed var(--line);b
 .result td,.result th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
 .result td:last-child,.result th:last-child{text-align:right;font-weight:700}
 .mono{font-family:"JetBrains Mono",monospace;font-size:13.5px}
-canvas.preview,img.preview{max-width:100%;max-height:460px;border-radius:12px;border:1px solid var(--line);display:block;margin:14px auto;background:repeating-conic-gradient(#1a2438 0 25%,#121a2b 0 50%) 0 0/22px 22px}
+canvas.preview,img.preview,video.preview{max-width:100%;max-height:460px;border-radius:12px;border:1px solid var(--line);display:block;margin:14px auto;background:repeating-conic-gradient(#1a2438 0 25%,#121a2b 0 50%) 0 0/22px 22px}
 .hint{color:var(--mut);font-size:13.5px;line-height:1.6}
 .swatches{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .swatch{width:86px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0b1120;cursor:pointer;padding:0;color:var(--ink)}
@@ -135,7 +135,7 @@ canvas.preview,img.preview{max-width:100%;max-height:460px;border-radius:12px;bo
 <div class="hero">
 <span class="kicker"><i></i> Gratis · tanpa daftar · filemu tidak diunggah</span>
 <h1>Semua alat konten &amp; tugas, <span class="grad">satu studio.</span></h1>
-<p class="sub">Kompres gambar, urus subtitle, hitung CPM YouTube, sampai bantu tugas sekolah dan guru. Pilih alatnya, langsung pakai. File yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman ini memuat font dari Google; alat OCR/PDF memuat library dari CDN saat dibuka; alat Thumbnail mengambil gambar dari YouTube.</p>
+<p class="sub">Kompres gambar, urus subtitle, hitung CPM YouTube, sampai bantu tugas sekolah dan guru. Pilih alatnya, langsung pakai. File yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman ini memuat font dari Google; alat OCR/PDF/video memuat library/mesin dari CDN saat dibuka; alat Thumbnail mengambil gambar dari YouTube.</p>
 <div class="search"><div class="box">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
 <input id="q" type="text" placeholder="Cari alat… mis. kompres, terbilang, thumbnail" aria-label="Cari alat">
@@ -151,10 +151,10 @@ canvas.preview,img.preview{max-width:100%;max-height:460px;border-radius:12px;bo
 <button class="back" id="backBtn">← Semua alat</button>
 <div class="toolhead"><span class="badge" id="toolBadge"></span><h1 id="toolTitle"></h1><p class="sub" id="toolDesc" style="font-size:15.5px"></p></div>
 <div class="panel" id="toolBody"></div>
-<p class="hint">File yang kamu pilih diproses di browser kamu dan tidak diunggah ke server kami. Pengecualian yang perlu kamu tahu: halaman ini memuat font dari Google, alat OCR/PDF memuat library dari CDN saat dibuka, dan alat Thumbnail YouTube meminta gambar thumbnail ke server YouTube. Filemu sendiri tidak dikirim ke mana pun.</p>
+<p class="hint">File yang kamu pilih diproses di browser kamu dan tidak diunggah ke server kami. Pengecualian yang perlu kamu tahu: halaman ini memuat font dari Google, alat OCR/PDF/video memuat library/mesin dari CDN saat dibuka, dan alat Thumbnail YouTube meminta gambar thumbnail ke server YouTube. Filemu sendiri tidak dikirim ke mana pun.</p>
 </main>
 
-<footer><div class="wrap"><b>HamGZ Studio</b> — studio alat online untuk kreator, pelajar, dan guru Indonesia.<br>Animasi &amp; klip: YouTube <b>HamGZ</b> · TikTok <b>@hamgzclip</b><br>Privasi: file yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman memuat font dari Google, alat OCR/PDF memuat library dari CDN saat dibuka, dan alat Thumbnail mengambil gambar dari YouTube.</div></footer>
+<footer><div class="wrap"><b>HamGZ Studio</b> — studio alat online untuk kreator, pelajar, dan guru Indonesia.<br>Animasi &amp; klip: YouTube <b>HamGZ</b> · TikTok <b>@hamgzclip</b><br>Privasi: file yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman memuat font dari Google, alat OCR/PDF/video memuat library/mesin dari CDN saat dibuka, dan alat Thumbnail mengambil gambar dari YouTube.</div></footer>
 
 <script>
 "use strict";
@@ -201,7 +201,7 @@ function icon(n,s){return '<svg width="'+(s||20)+'" height="'+(s||20)+'" viewBox
 
 var CATS=[
 {id:"gambar",name:"Alat Gambar",icon:"image",desc:"Kompres, ubah ukuran, potong, dan olah foto langsung di browser."},
-{id:"video",name:"Alat Video",icon:"video",desc:"Subtitle, rasio, dan hitungan teknis sebelum render atau unggah."},
+{id:"video",name:"Alat Video",icon:"video",desc:"Ambil MP3, kompres, potong klip, urus subtitle, dan hitungan teknis video."},
 {id:"pdf",name:"Alat PDF",icon:"file",desc:"Buat, gabung, pisah, kompres, dan ubah PDF tanpa aplikasi tambahan."},
 {id:"sekolah",name:"Alat Sekolah",icon:"book",desc:"Bantu tugas: kata, angka, satuan, dan nilai."},
 {id:"guru",name:"Bantu Guru",icon:"users",desc:"Nilai akhir, acak kelompok, dan timer kelas."},
@@ -231,9 +231,9 @@ var TOOLS=[
 {id:"srt-vtt",cat:"video",icon:"type",name:"SRT ↔ VTT & Geser Waktu",desc:"Ubah format subtitle dan geser timing-nya.",kw:"subtitle caption timing"},
 {id:"rasio-video",cat:"video",icon:"video",name:"Kalkulator Rasio Video",desc:"Hitung resolusi 9:16, 16:9, 1:1, 4:5.",kw:"aspect ratio resolusi shorts reels"},
 {id:"estimasi-file",cat:"video",icon:"calc",name:"Estimasi Ukuran File Video",desc:"Perkirakan MB dari bitrate & durasi.",kw:"bitrate mb render"},
-{id:"kompres-video",cat:"video",icon:"video",name:"Kompres Video",desc:"Ukuran kecil, gambar tetap jernih.",kw:"compress mp4 kecilkan ukuran",soon:1},
-{id:"video-mp3",cat:"video",icon:"play",name:"Video ke MP3",desc:"Ambil suaranya saja.",kw:"audio ekstrak suara mp3",soon:1},
-{id:"video-clipper",cat:"video",icon:"video",name:"Video Clipper",desc:"Video panjang jadi klip pendek.",kw:"potong klip",soon:1},
+{id:"kompres-video",cat:"video",icon:"video",name:"Kompres Video",desc:"Kecilkan ukuran MP4, atur tingkat kualitas.",kw:"compress mp4 kecilkan ukuran perkecil"},
+{id:"video-mp3",cat:"video",icon:"play",name:"Video ke MP3",desc:"Ambil suaranya saja jadi MP3.",kw:"audio ekstrak suara mp3 convert"},
+{id:"video-clipper",cat:"video",icon:"video",name:"Video Clipper",desc:"Potong rentang waktu, rasio 9:16/1:1/16:9.",kw:"potong klip trim crop vertikal tiktok"},
 {id:"subtitle-otomatis",cat:"video",icon:"wand",name:"Subtitle Otomatis",desc:"Subtitle dari suara, gaya kreator.",kw:"auto caption ai",soon:1},
 
 {id:"jpg-pdf",cat:"pdf",icon:"file",name:"Gambar ke PDF",desc:"Gabungkan beberapa foto jadi satu PDF.",kw:"jpg png pdf gabung foto"},
@@ -1982,12 +1982,367 @@ RENDER["mockup-hp"]=function(body){
  $("#dl",body).onclick=function(){$("#cv",body).toBlob(function(b){downloadBlob(b,"hamgz-mockup-hp.png")},"image/png")};
 };
 
+
+/* ===== VIDEO: MP3 / KOMPRES / CLIPPER (ffmpeg.wasm lokal, lazy dari CDN) ===== */
+var FF_CORE_JS="https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd/ffmpeg-core.js";
+var FF_CORE_WASM="https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd/ffmpeg-core.wasm";
+var FF_WORKER="https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.12.15/dist/umd/814.ffmpeg.js";
+async function ffBlobURL(url,mime){
+ var r=await fetch(url);
+ if(!r.ok)throw new Error("CDN "+r.status);
+ return URL.createObjectURL(new Blob([await r.arrayBuffer()],{type:mime}));
+}
+/* Klien minimal untuk worker ffmpeg.wasm (protokol LOAD/EXEC/WRITE_FILE/...).
+   Kelas resmi @ffmpeg/ffmpeg membuat worker type:module sehingga importScripts
+   core gagal di Chrome; worker klasik dari blob terbukti jalan. */
+function FFClient(worker){
+ this.worker=worker;this.seq=0;this.pending={};this.logFn=null;this.progFn=null;
+ var self=this;
+ worker.onmessage=function(e){
+  var d=e.data||{};
+  if(d.type==="LOG"){if(self.logFn)self.logFn(d.data);return}
+  if(d.type==="PROGRESS"){if(self.progFn)self.progFn(d.data);return}
+  var p=self.pending[d.id];if(!p)return;delete self.pending[d.id];
+  if(d.type==="ERROR")p.reject(new Error(String(d.data)));
+  else p.resolve(d.data);
+ };
+ worker.onerror=function(e){
+  var err=new Error("Worker video error: "+(e.message||"tidak diketahui"));
+  Object.keys(self.pending).forEach(function(k){self.pending[k].reject(err);delete self.pending[k]});
+ };
+}
+FFClient.prototype.send=function(type,data,transfer){
+ var id=++this.seq,self=this;
+ return new Promise(function(resolve,reject){
+  self.pending[id]={resolve:resolve,reject:reject};
+  try{self.worker.postMessage({id:id,type:type,data:data},transfer||[])}
+  catch(e){delete self.pending[id];reject(e)}
+ });
+};
+FFClient.prototype.on=function(ev,fn){if(ev==="log")this.logFn=fn;else if(ev==="progress")this.progFn=fn};
+FFClient.prototype.off=function(ev,fn){
+ if(ev==="log"&&this.logFn===fn)this.logFn=null;
+ if(ev==="progress"&&this.progFn===fn)this.progFn=null;
+};
+FFClient.prototype.load=function(o){return this.send("LOAD",o)};
+FFClient.prototype.exec=function(args){return this.send("EXEC",{args:args,timeout:-1})};
+FFClient.prototype.writeFile=function(path,data){return this.send("WRITE_FILE",{path:path,data:data},[data.buffer])};
+FFClient.prototype.readFile=function(path){return this.send("READ_FILE",{path:path,encoding:"binary"})};
+FFClient.prototype.deleteFile=function(path){return this.send("DELETE_FILE",{path:path})};
+FFClient.prototype.terminate=function(){
+ var self=this;
+ Object.keys(this.pending).forEach(function(k){self.pending[k].reject(new Error("__batal__"));delete self.pending[k]});
+ try{this.worker.terminate()}catch(e){}
+};
+var ffInstance=null,ffLoadPromise=null,ffBusy=false;
+function ffReset(){ffInstance=null;ffLoadPromise=null;ffBusy=false}
+async function getFFmpeg(onStatus){
+ if(ffInstance)return ffInstance;
+ if(ffLoadPromise)return ffLoadPromise;
+ ffLoadPromise=(async function(){
+  if(onStatus)onStatus("Memuat mesin video dari CDN (pertama kali ±7–10 MB, lalu tersimpan di cache browser)…");
+  try{
+   var workerURL=await ffBlobURL(FF_WORKER,"text/javascript");
+   var coreURL=await ffBlobURL(FF_CORE_JS,"text/javascript");
+   var wasmURL=await ffBlobURL(FF_CORE_WASM,"application/wasm");
+   var ff=new FFClient(new Worker(workerURL));
+   await ff.load({coreURL:coreURL,wasmURL:wasmURL});
+   ffInstance=ff;return ff;
+  }catch(e){ffLoadPromise=null;
+   throw new Error("Mesin video gagal dimuat (koneksi terputus atau browser tidak mendukung). Periksa internetmu lalu tekan proses lagi — filemu tidak diunggah.")}
+ })();
+ return ffLoadPromise;
+}
+/* Jalankan satu pekerjaan ffmpeg. state={cancelled:false,alive:true} untuk batal/pindah alat. */
+async function runFFmpeg(file,args,outName,state,onStatus,onProgress){
+ if(ffBusy)throw new Error("Proses video lain masih berjalan. Tunggu selesai atau batalkan dulu.");
+ var ff=await getFFmpeg(onStatus);
+ if(state.cancelled)throw new Error("__batal__");
+ ffBusy=true;
+ var logs=[];
+ var logFn=function(e){if(e&&e.message)logs.push(e.message);if(logs.length>400)logs.shift()};
+ var progFn=function(e){if(onProgress&&e&&isFinite(e.progress))onProgress(Math.max(0,Math.min(1,e.progress)))};
+ ff.on("log",logFn);ff.on("progress",progFn);
+ var ext=(String(file.name||"").match(/\.([a-z0-9]{2,5})$/i)||[])[1]||"mp4";
+ var inName="masukan."+ext.toLowerCase();
+ try{
+  if(onStatus)onStatus("Menyiapkan file di perangkatmu…");
+  await ff.writeFile(inName,new Uint8Array(await file.arrayBuffer()));
+  if(state.cancelled)throw new Error("__batal__");
+  var fullArgs=["-hide_banner","-i",inName].concat(args).concat(["-y",outName]);
+  var cancelPromise=new Promise(function(_,reject){state._rejectCancel=function(){reject(new Error("__batal__"))}});
+  var code=await Promise.race([ff.exec(fullArgs),cancelPromise]);
+  if(state.cancelled)throw new Error("__batal__");
+  if(code!==0){
+   var logText=logs.join("\n");
+   if(/matches no streams|does not contain any stream|Stream map .* matches no/i.test(logText))
+    throw new Error("Video ini tidak punya suara (tidak ada trek audio), jadi tidak ada yang bisa diambil jadi MP3.");
+   if(/Invalid data found|moov atom not found|Unknown format|Error opening input/i.test(logText))
+    throw new Error("File ini tidak bisa dibaca sebagai video (mungkin rusak atau formatnya tidak didukung). Coba file MP4/WebM/MOV lain.");
+   throw new Error("Proses video gagal. Coba file lain atau pilihan kualitas yang lebih ringan.");
+  }
+  var data=await ff.readFile(outName);
+  return new Blob([data.buffer],{type:outName.slice(-4)===".mp3"?"audio/mpeg":"video/mp4"});
+ }finally{
+  try{ff.off("log",logFn)}catch(e){}
+  try{ff.off("progress",progFn)}catch(e){}
+  try{await ff.deleteFile(inName)}catch(e){}
+  try{await ff.deleteFile(outName)}catch(e){}
+  ffBusy=false;
+ }
+}
+function ffCancel(state){
+ state.cancelled=true;
+ if(state._rejectCancel)state._rejectCancel();
+ if(ffInstance){try{ffInstance.terminate()}catch(e){}}
+ ffReset();
+}
+function fmtDur(s){if(!isFinite(s)||s<0)return "—";s=Math.round(s);
+ var h=Math.floor(s/3600),m=Math.floor(s%3600/60),d=s%60;
+ return (h?h+":":"")+(h?String(m).padStart(2,"0"):m)+":"+String(d).padStart(2,"0")}
+function parseTime(str){
+ str=String(str||"").trim().replace(",",".");
+ if(!str)return NaN;
+ if(/^\d+(\.\d+)?$/.test(str))return parseFloat(str);
+ var p=str.split(":");
+ if(p.length<2||p.length>3)return NaN;
+ var v=0;
+ for(var i=0;i<p.length;i++){if(!/^\d+(\.\d+)?$/.test(p[i].trim()))return NaN;v=v*60+parseFloat(p[i])}
+ return v;
+}
+/* Kerangka bersama alat video: pilih file, pratinjau, info, progress, batal. */
+function videoTool(body,opts){
+ body.innerHTML='<label class="f"><span>'+opts.fileLabel+'</span>'
+ +'<input type="file" id="file" accept="video/*,.mkv,.avi,.mov,.webm,.mp4,.m4v,.3gp,.ts,.flv,.wmv"></label>'
+ +'<video class="preview" id="prev" controls playsinline preload="metadata" hidden></video>'
+ +'<div class="result" id="res" aria-live="polite">'+opts.intro+'</div>'
+ +(opts.controls||"")
+ +'<div id="progWrap" hidden style="margin-top:14px"><div style="background:#0b1120;border:1px solid var(--line);border-radius:999px;height:16px;overflow:hidden">'
+ +'<div id="progBar" style="height:100%;width:0%;background:linear-gradient(90deg,var(--vio),var(--cyan));transition:width .25s"></div></div>'
+ +'<p class="hint" id="progText" style="margin:7px 0 0"></p></div>'
+ +'<div class="btnrow"><button class="btn lime" id="go" disabled style="opacity:.5">'+opts.goLabel+'</button>'
+ +'<button class="btn ghost" id="cancel" hidden>Batalkan proses</button>'
+ +'<button class="btn ghost" id="dlAgain" hidden>Unduh hasil lagi</button></div>'
+ +'<p class="hint">'+opts.hint+'</p>';
+ var st={file:null,meta:null,url:null,resultBlob:null,resultName:"",state:null,alive:true};
+ var res=$("#res",body),go=$("#go",body),cancelBtn=$("#cancel",body);
+ function setProgress(ratio,text){
+  $("#progWrap",body).hidden=false;
+  $("#progBar",body).style.width=Math.round(ratio*100)+"%";
+  $("#progText",body).textContent=text||("Memproses… "+Math.round(ratio*100)+"%");
+ }
+ function hideProgress(){$("#progWrap",body).hidden=true}
+ $("#file",body).addEventListener("change",function(){
+  st.file=this.files[0]||null;st.meta=null;st.resultBlob=null;
+  $("#dlAgain",body).hidden=true;hideProgress();
+  if(st.url){URL.revokeObjectURL(st.url);st.url=null}
+  var prev=$("#prev",body);prev.removeAttribute("src");prev.hidden=true;
+  go.disabled=!st.file;go.style.opacity=st.file?1:.5;
+  if(!st.file){res.textContent=opts.intro;return}
+  if(st.file.size>400*1048576){
+   res.innerHTML='<span class="err">File terlalu besar ('+fmtBytes(st.file.size)+').</span> Mesin video di browser aman untuk file sampai ±200 MB. Potong dulu videonya atau pakai file yang lebih kecil.';
+   go.disabled=true;go.style.opacity=.5;return;
+  }
+  var warn=st.file.size>200*1048576?' <span class="err">File di atas 200 MB bisa lambat atau gagal di HP.</span>':"";
+  res.textContent="Membaca info video…";
+  st.url=URL.createObjectURL(st.file);
+  prev.src=st.url;
+  prev.onloadedmetadata=function(){
+   st.meta={dur:prev.duration,w:prev.videoWidth,h:prev.videoHeight};
+   prev.hidden=false;
+   res.innerHTML="<b>"+esc(st.file.name)+"</b> · "+fmtBytes(st.file.size)
+    +(isFinite(prev.duration)?" · durasi "+fmtDur(prev.duration):"")
+    +(prev.videoWidth?" · "+prev.videoWidth+"×"+prev.videoHeight+" px":"")+warn
+    +"<br>Siap diproses di perangkatmu, tidak diunggah.";
+   if(opts.onMeta)opts.onMeta(st,body);
+  };
+  prev.onerror=function(){
+   prev.hidden=true;
+   res.innerHTML="<b>"+esc(st.file.name)+"</b> · "+fmtBytes(st.file.size)+warn
+    +"<br>Browser tidak bisa mempratinjau format ini, tapi mesin video tetap bisa mencoba memprosesnya.";
+   if(opts.onMeta)opts.onMeta(st,body);
+  };
+ });
+ cancelBtn.onclick=function(){
+  if(st.state)ffCancel(st.state);
+  cancelBtn.hidden=true;hideProgress();
+  busyBtn(go,false,opts.goLabel);
+  res.innerHTML="Proses dibatalkan. Kamu bisa mengubah pilihan lalu memproses lagi.";
+ };
+ $("#dlAgain",body).onclick=function(){if(st.resultBlob)downloadBlob(st.resultBlob,st.resultName)};
+ go.onclick=async function(){
+  if(!st.file)return;
+  var plan;
+  try{plan=opts.plan(st,vals(body))}catch(e){res.innerHTML='<span class="err">'+esc(e.message)+"</span>";return}
+  st.state={cancelled:false};
+  busyBtn(go,true,"Memproses…");cancelBtn.hidden=false;$("#dlAgain",body).hidden=true;
+  setProgress(0,"Menyiapkan…");
+  var t0=Date.now();
+  try{
+   var blob=await runFFmpeg(st.file,plan.args,plan.outName,st.state,
+    function(msg){if(st.alive)setProgress(0,msg)},
+    function(r){if(st.alive)setProgress(r,"Memproses di perangkatmu… "+Math.round(r*100)+"%")});
+   if(!st.alive)return;
+   st.resultBlob=blob;st.resultName=plan.downloadName;
+   downloadBlob(blob,plan.downloadName);
+   $("#dlAgain",body).hidden=false;
+   setProgress(1,"Selesai dalam "+num((Date.now()-t0)/1000,1)+" detik.");
+   res.innerHTML=plan.doneHtml(blob,st);
+  }catch(e){
+   if(!st.alive)return;
+   hideProgress();
+   if(e.message==="__batal__")res.innerHTML="Proses dibatalkan. Kamu bisa mengubah pilihan lalu memproses lagi.";
+   else res.innerHTML='<span class="err">'+esc(e.message||"Proses gagal.")+"</span>";
+  }
+  if(st.alive){busyBtn(go,false,opts.goLabel);cancelBtn.hidden=true}
+ };
+ registerCleanup(function(){
+  st.alive=false;
+  if(st.state&&ffBusy)ffCancel(st.state);
+  var prev=$("#prev",body);if(prev){try{prev.pause()}catch(e){}prev.removeAttribute("src")}
+  if(st.url)URL.revokeObjectURL(st.url);
+ });
+ return st;
+}
+
+/* --- Video ke MP3 --- */
+RENDER["video-mp3"]=function(body){
+ videoTool(body,{
+  fileLabel:"Pilih video yang mau diambil suaranya",
+  intro:"Belum ada video. Pilih file di atas, lalu tekan “Ambil MP3”. Pertama kali dipakai, mesin video diunduh dari CDN; videomu tetap di perangkatmu.",
+  goLabel:"Ambil MP3 & unduh",
+  hint:"Bitrate 192 kbps cukup untuk kebanyakan kebutuhan. 320 kbps paling jernih tapi file lebih besar; sumber suara yang sudah jelek tidak jadi lebih bagus. Disarankan file sampai ±200 MB.",
+  controls:'<div class="frow" style="margin-top:14px">'
+   +S("Kualitas MP3","bitrate",[["128","128 kbps — kecil"],["192","192 kbps — seimbang (disarankan)"],["320","320 kbps — paling jernih"]],"192")
+   +"</div>",
+  plan:function(st,v){
+   return {args:["-vn","-map","0:a:0","-codec:a","libmp3lame","-b:a",v.bitrate+"k"],
+    outName:"hasil.mp3",downloadName:baseName(st.file.name)+".mp3",
+    doneHtml:function(blob){return "<b>MP3 selesai & terunduh.</b> Ukuran "+fmtBytes(blob.size)+" · "+v.bitrate+" kbps. Kalau unduhan tidak muncul, tekan “Unduh hasil lagi”."}};
+  }});
+};
+
+/* --- Kompres Video --- */
+RENDER["kompres-video"]=function(body){
+ videoTool(body,{
+  fileLabel:"Pilih video yang mau dikecilkan",
+  intro:"Belum ada video. Pilih file di atas, pilih tingkat kompres, lalu tekan “Kompres”. Pertama kali dipakai, mesin video diunduh dari CDN; videomu tetap di perangkatmu.",
+  goLabel:"Kompres & unduh MP4",
+  hint:"Proses berjalan di perangkatmu: video 1 menit bisa butuh belasan detik sampai beberapa menit, lebih lama di HP. Disarankan file sampai ±200 MB. Hasil selalu MP4 (H.264 + AAC) yang bisa diputar di mana saja.",
+  controls:'<div class="frow" style="margin-top:14px">'
+   +S("Tingkat kompres","preset",[
+     ["ringan","Ringan — maks 480p, ukuran paling kecil"],
+     ["seimbang","Seimbang — maks 720p (disarankan)"],
+     ["jernih","Jernih — maks 1080p, kualitas dijaga"]],"seimbang")
+   +"</div>",
+  plan:function(st,v){
+   var p={ringan:{h:480,crf:30,ab:"64k"},seimbang:{h:720,crf:26,ab:"96k"},jernih:{h:1080,crf:22,ab:"128k"}}[v.preset];
+   return {args:["-vf","scale=-2:'min("+p.h+",ih)'","-c:v","libx264","-preset","veryfast",
+     "-crf",String(p.crf),"-pix_fmt","yuv420p","-c:a","aac","-b:a",p.ab,"-movflags","+faststart"],
+    outName:"hasil.mp4",downloadName:baseName(st.file.name)+"-kompres.mp4",
+    doneHtml:function(blob,st2){
+     var before=st2.file.size,after=blob.size;
+     var pct=before?Math.round((1-after/before)*100):0;
+     var head=after<before
+      ?"<b>Kompres selesai & terunduh.</b> "+fmtBytes(before)+" → <b>"+fmtBytes(after)+"</b> (hemat "+pct+"%)."
+      :'<b>Selesai, tapi hasilnya tidak lebih kecil:</b> '+fmtBytes(before)+" → "+fmtBytes(after)+". Video aslinya sudah hemat. Coba tingkat “Ringan” bila ukuran lebih penting daripada ketajaman.";
+     return head+" Kalau unduhan tidak muncul, tekan “Unduh hasil lagi”.";
+    }};
+  }});
+};
+
+/* --- Video Clipper --- */
+RENDER["video-clipper"]=function(body){
+ var st=videoTool(body,{
+  fileLabel:"Pilih video yang mau dipotong jadi klip",
+  intro:"Belum ada video. Pilih file, atur mulai–selesai, pilih rasio, lalu tekan “Potong klip”. Ini pemotong manual berdasarkan rentang waktu — bukan AI yang memilih momen otomatis.",
+  goLabel:"Potong klip & unduh MP4",
+  hint:"Crop rasio mengambil bagian tengah gambar. Proses berjalan di perangkatmu dan mengkode ulang video, jadi titik potongnya akurat. Disarankan file sampai ±200 MB dan klip tidak terlalu panjang agar cepat.",
+  controls:'<div class="frow" style="margin-top:14px">'
+   +F("Mulai (detik atau mm:ss)","mulai","text","0:00")
+   +F("Selesai (detik atau mm:ss)","selesai","text","0:15")
+   +S("Rasio keluaran","rasio",[["asli","Asli (tanpa crop)"],["9:16","9:16 tegak — TikTok/Reels/Shorts"],["1:1","1:1 persegi"],["16:9","16:9 mendatar — YouTube"]],"9:16")
+   +"</div>"
+   +'<label class="f"><span>Geser titik mulai</span><input type="range" id="mulaiRange" min="0" max="100" step="0.1" value="0"></label>'
+   +'<label class="f"><span>Geser titik selesai</span><input type="range" id="selesaiRange" min="0" max="100" step="0.1" value="100"></label>'
+   +'<div class="btnrow"><button class="btn ghost" id="pakaiMulai">Pakai posisi video sebagai mulai</button>'
+   +'<button class="btn ghost" id="pakaiSelesai">Pakai posisi video sebagai selesai</button>'
+   +'<button class="btn ghost" id="putarSegmen">▶ Putar segmen terpilih</button></div>'
+   +'<p class="hint" id="segInfo"></p>',
+  onMeta:function(st2){
+   var dur=st2.meta&&isFinite(st2.meta.dur)?st2.meta.dur:0;
+   if(dur>0){
+    $("#mulaiRange",body).max=dur;$("#selesaiRange",body).max=dur;
+    $("#selesaiRange",body).value=Math.min(dur,15);
+    $("#selesai",body).value=fmtDur(Math.min(dur,15));
+   }
+   segInfo();
+  },
+  plan:function(st2,v){
+   var a=parseTime(v.mulai),b=parseTime(v.selesai);
+   if(!isFinite(a)||!isFinite(b))throw new Error("Waktu tidak dikenali. Tulis detik (mis. 12) atau mm:ss (mis. 1:30).");
+   if(a<0)throw new Error("Waktu mulai tidak boleh negatif.");
+   if(b<=a)throw new Error("Waktu selesai ("+fmtDur(b)+") harus lebih besar dari mulai ("+fmtDur(a)+").");
+   var dur=st2.meta&&isFinite(st2.meta.dur)?st2.meta.dur:0;
+   if(dur>0&&a>=dur)throw new Error("Waktu mulai melewati durasi video ("+fmtDur(dur)+").");
+   if(dur>0&&b>dur+0.5)throw new Error("Waktu selesai melewati durasi video ("+fmtDur(dur)+").");
+   var vf=null;
+   if(v.rasio==="9:16")vf="crop='min(iw,ih*9/16)':'min(ih,iw*16/9)',scale=trunc(iw/2)*2:trunc(ih/2)*2";
+   else if(v.rasio==="1:1")vf="crop='min(iw,ih)':'min(iw,ih)',scale=trunc(iw/2)*2:trunc(ih/2)*2";
+   else if(v.rasio==="16:9")vf="crop='min(iw,ih*16/9)':'min(ih,iw*9/16)',scale=trunc(iw/2)*2:trunc(ih/2)*2";
+   else vf="scale=trunc(iw/2)*2:trunc(ih/2)*2";
+   var args=["-ss",String(a),"-t",String(b-a),"-vf",vf,"-c:v","libx264","-preset","veryfast",
+    "-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","128k","-movflags","+faststart"];
+   /* -ss/-t harus sebelum output tapi sesudah -i agar akurat; runFFmpeg menaruh -i di depan */
+   return {args:args,outName:"klip.mp4",
+    downloadName:baseName(st2.file.name)+"-klip.mp4",
+    doneHtml:function(blob){return "<b>Klip selesai & terunduh.</b> "+fmtDur(a)+"–"+fmtDur(b)+" ("+num(b-a,1)+" detik) · rasio "+esc(v.rasio)+" · "+fmtBytes(blob.size)+". Kalau unduhan tidak muncul, tekan “Unduh hasil lagi”."}};
+  }});
+ function segInfo(){
+  var a=parseTime($("#mulai",body).value),b=parseTime($("#selesai",body).value);
+  var el=$("#segInfo",body);
+  if(isFinite(a)&&isFinite(b)&&b>a)el.textContent="Segmen terpilih: "+fmtDur(a)+" – "+fmtDur(b)+" ("+num(b-a,1)+" detik).";
+  else el.textContent="Periksa rentang: selesai harus lebih besar dari mulai.";
+ }
+ function syncFromRange(){
+  $("#mulai",body).value=fmtDur(+$("#mulaiRange",body).value);
+  $("#selesai",body).value=fmtDur(+$("#selesaiRange",body).value);
+  segInfo();
+ }
+ $("#mulaiRange",body).addEventListener("input",syncFromRange);
+ $("#selesaiRange",body).addEventListener("input",syncFromRange);
+ ["mulai","selesai"].forEach(function(id){
+  $("#"+id,body).addEventListener("input",function(){
+   var t=parseTime(this.value);
+   if(isFinite(t))$("#"+id+"Range",body).value=t;
+   segInfo();
+  });
+ });
+ $("#pakaiMulai",body).onclick=function(){
+  var prev=$("#prev",body);if(!prev||prev.hidden)return;
+  $("#mulai",body).value=fmtDur(prev.currentTime);$("#mulaiRange",body).value=prev.currentTime;segInfo();
+ };
+ $("#pakaiSelesai",body).onclick=function(){
+  var prev=$("#prev",body);if(!prev||prev.hidden)return;
+  $("#selesai",body).value=fmtDur(prev.currentTime);$("#selesaiRange",body).value=prev.currentTime;segInfo();
+ };
+ $("#putarSegmen",body).onclick=function(){
+  var prev=$("#prev",body);if(!prev||prev.hidden)return;
+  var a=parseTime($("#mulai",body).value),b=parseTime($("#selesai",body).value);
+  if(!isFinite(a)||!isFinite(b)||b<=a){segInfo();return}
+  prev.currentTime=a;prev.play();
+  var stop=function(){if(prev.currentTime>=b){prev.pause();prev.removeEventListener("timeupdate",stop)}};
+  prev.addEventListener("timeupdate",stop);
+ };
+ segInfo();
+};
+
+
 /* ===== HUB ===== */
 var activeCat="semua",query="";
 var currentTool=null,hubScroll=0;
 var SOON_ALT={
  "hapus-background":"blur-sensor","upscale":"ubah-ukuran",
- "kompres-video":"estimasi-file","video-mp3":"durasi-voiceover","video-clipper":"rasio-video",
  "subtitle-otomatis":"srt-vtt",
  "rute-perjalanan":"easing","transisi-transparan":"lower-third","mockup-kemasan":"mockup-hp"};
 var SYNONYMS={
