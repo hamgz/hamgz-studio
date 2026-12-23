@@ -5,12 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
+<meta name="description" content="HamGZ Studio: 50 alat online gratis untuk kreator, pelajar, dan guru Indonesia — kompres gambar, subtitle, thumbnail YouTube, estimasi CPM, terbilang, nilai, QR code, CV, dan mockup. File diproses di perangkatmu, tidak diunggah.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HamGZ Studio">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="HamGZ Studio — Alat Online Gratis">
+<meta property="og:description" content="50 alat gratis untuk kreator, pelajar, dan guru: gambar, video, PDF, sekolah, konten, motion graphic, CV & mockup. Tanpa daftar, file tidak diunggah.">
+<meta name="twitter:card" content="summary">
 <title>HamGZ Studio — Alat Online Gratis</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <style>
-:root{--bg:#0a0e17;--bg2:#0e1422;--card:#121a2b;--card2:#162034;--line:#22304d;--ink:#eef2fb;--mut:#93a3bd;--vio:#7c5cff;--lime:#c6f16d;--cyan:#4fd8e8;--pink:#ff7ab0;--amber:#ffc46b;--r:16px}
+:root{--bg:#0a0e17;--bg2:#0e1422;--card:#121a2b;--card2:#162034;--line:#22304d;--ink:#eef2fb;--mut:#aabadd;--vio:#7c5cff;--lime:#c6f16d;--cyan:#4fd8e8;--pink:#ff7ab0;--amber:#ffc46b;--r:16px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:radial-gradient(900px 480px at 85% -120px,rgba(124,92,255,.28),transparent 60%),radial-gradient(700px 420px at -10% 240px,rgba(79,216,232,.14),transparent 60%),var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
@@ -44,8 +50,8 @@ h1 .grad{background:linear-gradient(90deg,var(--lime),var(--cyan));-webkit-backg
 .pill{border:1.5px solid var(--line);background:var(--card);color:var(--mut);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;min-height:40px}
 .pill:hover{color:var(--ink);border-color:var(--vio)}
 .pill.on{background:var(--lime);border-color:var(--lime);color:#16210a}
-.pill .n{opacity:.65;font-weight:600;margin-left:5px}
-section.cat{padding:34px 0 2px}
+.pill .n{opacity:.9;font-weight:600;margin-left:5px}
+section.cat{padding:34px 0 2px;scroll-margin-top:82px}
 .cat h2{font-size:25px;letter-spacing:-.02em;margin:0 0 5px;display:flex;align-items:center;gap:11px}
 .cat h2 .ic{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--card2);border:1px solid var(--line)}
 .cat p{color:var(--mut);margin:0 0 17px;font-size:15px}
@@ -58,7 +64,7 @@ section.cat{padding:34px 0 2px}
 .card p{margin:0;color:var(--mut);font-size:13.5px;line-height:1.5}
 .badge{font-size:11px;font-weight:800;letter-spacing:.04em;padding:4px 9px;border-radius:999px;background:rgba(198,241,109,.14);color:var(--lime)}
 .badge.soon{background:rgba(255,196,107,.13);color:var(--amber)}
-.card.soon{opacity:.72}
+.card.soon{opacity:.9}
 .empty{border:1.5px dashed var(--line);border-radius:var(--r);padding:44px 20px;text-align:center;color:var(--mut);margin:30px 0}
 footer{margin-top:64px;border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:14px;line-height:1.7}
 footer b{color:var(--ink)}
@@ -77,7 +83,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--vio)}
 textarea{min-height:130px;resize:vertical;line-height:1.55}
 input[type=range]{width:100%;accent-color:var(--vio);min-height:36px}
 input[type=file]{width:100%;background:#0b1120;border:1.5px dashed var(--line);border-radius:12px;padding:16px;min-height:54px}
-.btn{background:linear-gradient(135deg,var(--vio),#4f8cff);border:0;color:#fff;font-weight:800;border-radius:12px;padding:13px 22px;min-height:48px;font-size:15px}
+.btn{background:linear-gradient(135deg,#5b3df0,#2f63c8);border:0;color:#fff;font-weight:800;border-radius:12px;padding:13px 22px;min-height:48px;font-size:15px}
 .btn:hover{filter:brightness(1.12)}
 .btn.lime{background:var(--lime);color:#16210a}
 .btn.ghost{background:var(--card2);border:1.5px solid var(--line);color:var(--ink)}
@@ -101,8 +107,15 @@ canvas.preview,img.preview{max-width:100%;max-height:460px;border-radius:12px;bo
 .thumbs figcaption{color:var(--mut);font-size:13px;margin:7px 0}
 .stage{background:#0b1120;border:1px solid var(--line);border-radius:14px;min-height:190px;display:grid;place-items:center;overflow:hidden;padding:24px;margin-top:14px;text-align:center}
 .marquee{white-space:nowrap;font-weight:800;font-size:34px;animation:mq 8s linear infinite}
-@keyframes mq{from{transform:translateX(60%)}to{transform:translateX(-60%)}}
-@media (prefers-reduced-motion:reduce){.marquee{animation:none}html{scroll-behavior:auto}}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px;border-radius:6px}
+.btn:disabled{opacity:.45;cursor:not-allowed;filter:none}
+.err{color:#ffa8c8;font-weight:700}
+.stage-marquee{display:block;text-align:left;padding-left:0;padding-right:0}
+.marquee{display:inline-block;padding-left:100%;animation-name:mq}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.marquee{animation:none;padding-left:0;white-space:normal}html{scroll-behavior:auto}.card{transition:none}.card:hover{transform:none}*{animation-duration:.001s!important;transition-duration:.001s!important}}
 @media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:640px){.grid{grid-template-columns:repeat(2,1fr)}.card{min-height:118px;padding:14px}.hero{padding-top:34px}nav button{padding:10px 7px;font-size:14.5px}nav button[data-nav="all"]{display:none}.logo{font-size:17px}.panel{padding:18px}.stats{gap:18px}.kicker{border-radius:14px;line-height:1.45}}
 @media(max-width:400px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card h3{font-size:15px}}
@@ -120,15 +133,15 @@ canvas.preview,img.preview{max-width:100%;max-height:460px;border-radius:12px;bo
 
 <main class="wrap" id="hub">
 <div class="hero">
-<span class="kicker"><i></i> Gratis · tanpa daftar · file diproses di perangkatmu</span>
+<span class="kicker"><i></i> Gratis · tanpa daftar · filemu tidak diunggah</span>
 <h1>Semua alat konten &amp; tugas, <span class="grad">satu studio.</span></h1>
-<p class="sub">Kompres gambar, urus subtitle, hitung CPM YouTube, sampai bantu tugas sekolah dan guru. Pilih alatnya, langsung pakai — tidak ada yang diunggah ke server.</p>
+<p class="sub">Kompres gambar, urus subtitle, hitung CPM YouTube, sampai bantu tugas sekolah dan guru. Pilih alatnya, langsung pakai. File yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman ini memuat font dari Google, dan alat Thumbnail mengambil gambar dari YouTube.</p>
 <div class="search"><div class="box">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
 <input id="q" type="text" placeholder="Cari alat… mis. kompres, terbilang, thumbnail" aria-label="Cari alat">
 </div></div>
 <div class="stats" id="stats"></div>
-<div class="pills" id="pills"></div>
+<div class="pills" id="pills"></div><p class="hint" id="searchStatus" aria-live="polite" style="margin:8px 0 0"></p>
 </div>
 <div id="sections"></div>
 <div class="empty" id="empty" hidden>Tidak ada alat yang cocok. Coba kata kunci lain, atau <button class="pill" id="resetBtn" style="margin-left:6px">tampilkan semua</button></div>
@@ -138,18 +151,26 @@ canvas.preview,img.preview{max-width:100%;max-height:460px;border-radius:12px;bo
 <button class="back" id="backBtn">← Semua alat</button>
 <div class="toolhead"><span class="badge" id="toolBadge"></span><h1 id="toolTitle"></h1><p class="sub" id="toolDesc" style="font-size:15.5px"></p></div>
 <div class="panel" id="toolBody"></div>
-<p class="hint">Semua proses berjalan lokal di browser kamu. File tidak dikirim ke mana pun.</p>
+<p class="hint">File yang kamu pilih diproses di browser kamu dan tidak diunggah ke server kami. Pengecualian yang perlu kamu tahu: halaman ini memuat font dari Google, dan alat Thumbnail YouTube meminta gambar thumbnail ke server YouTube.</p>
 </main>
 
-<footer><div class="wrap"><b>HamGZ Studio</b> — studio alat online untuk kreator, pelajar, dan guru Indonesia.<br>Animasi &amp; klip: YouTube <b>HamGZ</b> · TikTok <b>@hamgzclip</b></div></footer>
+<footer><div class="wrap"><b>HamGZ Studio</b> — studio alat online untuk kreator, pelajar, dan guru Indonesia.<br>Animasi &amp; klip: YouTube <b>HamGZ</b> · TikTok <b>@hamgzclip</b><br>Privasi: file yang kamu pilih diproses di perangkatmu dan tidak diunggah ke server kami. Halaman memuat font dari Google; alat Thumbnail mengambil gambar dari YouTube.</div></footer>
 
 <script>
 "use strict";
 var $=function(s,r){return (r||document).querySelector(s)};
 var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-function rp(n){return "Rp"+Math.round(n).toLocaleString("id-ID")}
-function num(n,d){return Number(n).toLocaleString("id-ID",{maximumFractionDigits:d==null?2:d})}
+function rp(n){n=Math.round(Number(n)||0);return (n<0?"-Rp":"Rp")+Math.abs(n).toLocaleString("id-ID")}
+function num(n,d){n=Number(n);if(!isFinite(n))return "—";return n.toLocaleString("id-ID",{maximumFractionDigits:d==null?2:d})}
+var REDUCED=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var toolCleanup=null;
+function registerCleanup(fn){toolCleanup=fn}
+function runCleanup(){if(toolCleanup){try{toolCleanup()}catch(e){}toolCleanup=null}}
+if(window.CanvasRenderingContext2D&&!CanvasRenderingContext2D.prototype.roundRect){
+ CanvasRenderingContext2D.prototype.roundRect=function(x,y,w,h,r){r=Math.min(r,w/2,h/2);
+  this.moveTo(x+r,y);this.arcTo(x+w,y,x+w,y+h,r);this.arcTo(x+w,y+h,x,y+h,r);
+  this.arcTo(x,y+h,x,y,r);this.arcTo(x,y,x+w,y,r);this.closePath();return this}}
 function copyText(t,btn){function done(){if(btn){var o=btn.textContent;btn.textContent="Tersalin ✓";setTimeout(function(){btn.textContent=o},1400)}}
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fallback()})}else fallback();
  function fallback(){var ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy")}catch(e){}ta.remove();done()}}
@@ -197,21 +218,21 @@ var TOOLS=[
 {id:"konversi-gambar",cat:"gambar",icon:"image",name:"Konversi Gambar",desc:"Ubah ke JPG, PNG, atau WEBP.",kw:"format convert png jpg webp"},
 {id:"watermark",cat:"gambar",icon:"type",name:"Watermark Teks",desc:"Pasang nama atau merek di fotomu.",kw:"tanda air logo nama"},
 {id:"blur-sensor",cat:"gambar",icon:"wand",name:"Blur / Sensor",desc:"Samarkan area tengah foto dengan pikselasi.",kw:"sensor wajah privasi mosaik"},
-{id:"pas-foto",cat:"gambar",icon:"users",name:"Pas Foto",desc:"Crop 2×3, 3×4, 4×6 siap cetak 300 dpi.",kw:"foto ijazah ktp cetak"},
+{id:"pas-foto",cat:"gambar",icon:"users",name:"Pas Foto",desc:"Crop 2×3, 3×4, 4×6; PNG-nya ber-metadata 300 dpi.",kw:"foto ijazah ktp cetak"},
 {id:"ambil-warna",cat:"gambar",icon:"palette",name:"Pengambil Warna",desc:"Klik foto, dapatkan kode HEX & RGB.",kw:"color picker hex rgb"},
 {id:"palet-warna",cat:"gambar",icon:"palette",name:"Palet Warna Foto",desc:"Ambil warna dominan dari sebuah gambar.",kw:"palette dominan skema"},
 {id:"gambar-base64",cat:"gambar",icon:"code",name:"Gambar ke Base64",desc:"Ubah gambar jadi teks data URI.",kw:"encode data uri"},
 {id:"base64-gambar",cat:"gambar",icon:"code",name:"Base64 ke Gambar",desc:"Tempel Base64, unduh gambarnya.",kw:"decode"},
 {id:"favicon",cat:"gambar",icon:"grid",name:"Favicon Generator",desc:"Gambar jadi ikon situs 16–512 px.",kw:"ikon situs ico png"},
-{id:"hapus-background",cat:"gambar",icon:"wand",name:"Hapus Background",desc:"Pisahkan subjek dari latarnya.",kw:"remove bg transparan",soon:1},
+{id:"hapus-background",cat:"gambar",icon:"wand",name:"Hapus Background",desc:"Pisahkan subjek dari latarnya.",kw:"remove bg transparan latar belakang hapus latar",soon:1},
 {id:"upscale",cat:"gambar",icon:"wand",name:"Upscale Gambar",desc:"Perbesar resolusi dengan AI.",kw:"ai resolusi",soon:1},
-{id:"ocr-gambar",cat:"gambar",icon:"type",name:"Gambar ke Teks (OCR)",desc:"Salin tulisan dari foto.",kw:"ocr scan teks",soon:1},
+{id:"ocr-gambar",cat:"gambar",icon:"type",name:"Gambar ke Teks (OCR)",desc:"Salin tulisan dari foto.",kw:"ocr scan teks tulisan foto",soon:1},
 
 {id:"srt-vtt",cat:"video",icon:"type",name:"SRT ↔ VTT & Geser Waktu",desc:"Ubah format subtitle dan geser timing-nya.",kw:"subtitle caption timing"},
 {id:"rasio-video",cat:"video",icon:"video",name:"Kalkulator Rasio Video",desc:"Hitung resolusi 9:16, 16:9, 1:1, 4:5.",kw:"aspect ratio resolusi shorts reels"},
 {id:"estimasi-file",cat:"video",icon:"calc",name:"Estimasi Ukuran File Video",desc:"Perkirakan MB dari bitrate & durasi.",kw:"bitrate mb render"},
-{id:"kompres-video",cat:"video",icon:"video",name:"Kompres Video",desc:"Ukuran kecil, gambar tetap jernih.",kw:"compress mp4",soon:1},
-{id:"video-mp3",cat:"video",icon:"play",name:"Video ke MP3",desc:"Ambil suaranya saja.",kw:"audio ekstrak",soon:1},
+{id:"kompres-video",cat:"video",icon:"video",name:"Kompres Video",desc:"Ukuran kecil, gambar tetap jernih.",kw:"compress mp4 kecilkan ukuran",soon:1},
+{id:"video-mp3",cat:"video",icon:"play",name:"Video ke MP3",desc:"Ambil suaranya saja.",kw:"audio ekstrak suara mp3",soon:1},
 {id:"video-clipper",cat:"video",icon:"video",name:"Video Clipper",desc:"Video panjang jadi klip pendek.",kw:"potong klip",soon:1},
 {id:"subtitle-otomatis",cat:"video",icon:"wand",name:"Subtitle Otomatis",desc:"Subtitle dari suara, gaya kreator.",kw:"auto caption ai",soon:1},
 
@@ -238,7 +259,7 @@ var TOOLS=[
 {id:"acak-nama",cat:"guru",icon:"wand",name:"Acak Nama",desc:"Pilih satu nama secara acak dari daftar.",kw:"undian roda pilih"},
 {id:"timer-kelas",cat:"guru",icon:"clock",name:"Timer Kelas",desc:"Hitung mundur besar untuk ujian/kuis.",kw:"countdown waktu"},
 
-{id:"thumbnail-youtube",cat:"konten",icon:"image",name:"Thumbnail YouTube",desc:"Ambil thumbnail dari link video, semua ukuran.",kw:"yt cover unduh"},
+{id:"thumbnail-youtube",cat:"konten",icon:"image",name:"Thumbnail YouTube",desc:"Ambil thumbnail dari link video (4 ukuran umum).",kw:"yt cover unduh sampul"},
 {id:"penghasilan-youtube",cat:"konten",icon:"money",name:"Estimasi Penghasilan YouTube",desc:"Dari views, CPM, dan persen termonetisasi.",kw:"cpm adsense gaji rpm"},
 {id:"hashtag-caption",cat:"konten",icon:"hash",name:"Hashtag & Caption",desc:"Susun caption singkat + hashtag dari kata kunci.",kw:"tiktok caption tagar"},
 {id:"ide-judul",cat:"konten",icon:"wand",name:"Ide Judul & Hook",desc:"Variasi judul pemancing klik dari topikmu.",kw:"hook shorts viral judul"},
@@ -250,8 +271,8 @@ var TOOLS=[
 {id:"umur",cat:"serbaguna",icon:"clock",name:"Kalkulator Umur",desc:"Umur persis tahun, bulan, hari.",kw:"usia tanggal lahir"},
 {id:"margin-laba",cat:"serbaguna",icon:"money",name:"Margin & Laba",desc:"Harga jual, markup, dan margin bersih.",kw:"untung jualan bisnis"},
 {id:"cicilan",cat:"serbaguna",icon:"money",name:"Kalkulator Cicilan",desc:"Anuitas & flat, dengan uang muka.",kw:"kredit kpr motor bunga"},
-{id:"qr-code",cat:"serbaguna",icon:"qr",name:"QR Code Generator",desc:"Link atau teks jadi QR siap unduh.",kw:"qr tautan wifi"},
-{id:"password",cat:"serbaguna",icon:"lock",name:"Generator Kata Sandi",desc:"Sandi kuat acak, atur panjang & simbol.",kw:"password aman"},
+{id:"qr-code",cat:"serbaguna",icon:"qr",name:"QR Code Generator",desc:"Link atau teks jadi QR siap unduh, dibuat lokal di browser.",kw:"qr tautan wifi barcode"},
+{id:"password",cat:"serbaguna",icon:"lock",name:"Generator Kata Sandi",desc:"Sandi kuat acak, atur panjang & simbol.",kw:"password aman sandi"},
 
 {id:"animasi-teks",cat:"motion",icon:"type",name:"Animasi Teks",desc:"Pratinjau teks bergerak + salin CSS-nya.",kw:"kinetic typography css"},
 {id:"easing",cat:"motion",icon:"motion",name:"Easing & Spring",desc:"Bandingkan kurva gerak, salin cubic-bezier.",kw:"spring interpolate remotion"},
@@ -267,11 +288,38 @@ var TOOLS=[
 ];
 
 /* ---------- pembantu UI alat ---------- */
-function F(label,id,type,val,extra){return '<label class="f"><span>'+label+'</span><input id="'+id+'" type="'+(type||"number")+'" value="'+esc(val==null?"":val)+'" '+(extra||"")+'></label>'}
+function F(label,id,type,val,extra){type=type||"number";
+ var attrs=type==="number"?'type="text" inputmode="decimal" autocomplete="off"':'type="'+type+'"';
+ return '<label class="f"><span>'+label+'</span><input id="'+id+'" '+attrs+' value="'+esc(val==null?"":val)+'" '+(extra||"")+'></label>'}
 function S(label,id,opts,val){return '<label class="f"><span>'+label+'</span><select id="'+id+'">'+opts.map(function(o){return '<option value="'+esc(o[0])+'"'+(String(o[0])===String(val)?" selected":"")+'>'+esc(o[1])+'</option>'}).join("")+'</select></label>'}
 function TA(label,id,val,ph){return '<label class="f" style="margin-bottom:14px"><span>'+label+'</span><textarea id="'+id+'" placeholder="'+esc(ph||"")+'">'+esc(val||"")+'</textarea></label>'}
 function vals(body){var o={};$$("input,select,textarea",body).forEach(function(e){o[e.id]=e.type==="checkbox"?e.checked:e.value});return o}
-function n(v){var x=parseFloat(String(v).replace(/\./g,"").replace(",","."));return isNaN(x)?0:x}
+/* Parser angka Indonesia: "11,5"=11.5 · "11.5"=11.5 · "1.234.567"=1234567 ·
+   "100.000"=100000 · "1.234,56"=1234.56 · "1,234.56"=1234.56 · "0.125"=0.125 */
+function n(v){
+ if(typeof v==="number")return isFinite(v)?v:0;
+ var s=String(v==null?"":v).trim().replace(/\s+/g,"").replace(/^rp/i,"").replace(/%$/,"");
+ if(!s)return 0;
+ var neg=false;
+ if(s[0]==="-"||s[0]==="+"){neg=s[0]==="-";s=s.slice(1)}
+ if(!/^[\d.,]+$/.test(s))return 0;
+ var hasComma=s.indexOf(",")>=0,hasDot=s.indexOf(".")>=0,out;
+ if(hasComma&&hasDot){
+  out=s.lastIndexOf(",")>s.lastIndexOf(".")?s.replace(/\./g,"").replace(",","."):s.replace(/,/g,"");
+ }else if(hasComma){
+  var parts=s.split(",");
+  out=parts.length>2?parts.slice(0,-1).join("")+"."+parts[parts.length-1]:s.replace(",",".");
+ }else if(hasDot){
+  out=(/^\d{1,3}(\.\d{3})+$/.test(s)&&s.indexOf("0.")!==0)?s.replace(/\./g,""):s;
+ }else out=s;
+ var x=parseFloat(out);return isNaN(x)?0:(neg?-x:x);
+}
+function clampWarn(v,min,max,label,warns){
+ if(v<min){warns.push(label+" di bawah "+num(min)+", dipakai "+num(min)+".");return min}
+ if(v>max){warns.push(label+" di atas "+num(max)+", dipakai "+num(max)+".");return max}
+ return v;
+}
+function warnHtml(warns){return warns.length?'<br><span class="err">Periksa isian: '+warns.map(esc).join(" ")+"</span>":""}
 function calcTool(body,fieldsHTML,compute,extra){
  body.innerHTML='<div class="frow">'+fieldsHTML+'</div>'+(extra||"")+'<div class="result" id="res" aria-live="polite"></div>';
  function run(){try{$("#res",body).innerHTML=compute(vals(body))}catch(e){$("#res",body).innerHTML='<span class="hint">'+esc(e.message)+'</span>'}}
@@ -283,7 +331,7 @@ function textTool(body,label,ph,compute,extraFields){
  function run(){last=compute($("#txt",body).value,vals(body));$("#res",body).innerHTML=last.html||esc(last.text||"");last=last.text!=null?last.text:last}
  $$("input,select,textarea",body).forEach(function(e){e.addEventListener("input",run);e.addEventListener("change",run)});run();
  $("#cp",body).onclick=function(){copyText(last,this)};
- $("#dl",body).onclick=function(){downloadText(last,"hamgz-hasil.txt")};
+ $("#dl",body).onclick=function(){downloadText(last,"hamgz-"+(window.__toolId||"hasil")+".txt")};
 }
 function loadImg(file,cb){var img=new Image();img.onload=function(){cb(img)};img.onerror=function(){alert2("File itu bukan gambar yang bisa dibaca browser.")};img.src=URL.createObjectURL(file)}
 function alert2(m){var d=document.createElement("div");d.className="result";d.textContent=m;$("#toolBody").prepend(d);setTimeout(function(){d.remove()},4200)}
@@ -296,18 +344,46 @@ function imgTool(body,controlsHTML,draw,opts){
   +'<div class="btnrow"><button class="btn lime" id="dl" disabled style="opacity:.5">Unduh hasil</button></div>';
  var img=null,cv=$("#cv",body);
  function redraw(){if(!img)return;draw(img,cv,vals(body));cv.hidden=false;
-  $("#info",body).textContent="Asli "+img.naturalWidth+"×"+img.naturalHeight+" px → hasil "+cv.width+"×"+cv.height+" px";
+  $("#info",body).textContent="Asli "+img.naturalWidth+"×"+img.naturalHeight+" px → hasil "+cv.width+"×"+cv.height+" px"+(opts.infoExtra?opts.infoExtra(cv,vals(body)):"");
   var b=$("#dl",body);b.disabled=false;b.style.opacity=1}
  $("#file",body).addEventListener("change",function(){if(this.files[0])loadImg(this.files[0],function(i){img=i;if(opts.onLoad)opts.onLoad(i,body);redraw()})});
  $$("input,select",body).forEach(function(e){if(e.id!=="file"){e.addEventListener("input",redraw);e.addEventListener("change",redraw)}});
  $("#dl",body).onclick=function(){var v=vals(body);var fmt=v.fmt||"image/png";var ext=fmt.split("/")[1].replace("jpeg","jpg");
-  cv.toBlob(function(b){if(b)downloadBlob(b,(opts.name||"hamgz-gambar")+"."+ext)},"image/png"===fmt?"image/png":fmt,0.92)};
+  var qv=v.kualitas!=null?v.kualitas:v.q;var q=qv!=null&&qv!==""?Math.min(100,Math.max(5,n(qv)))/100:0.92;
+  cv.toBlob(function(b){if(!b)return;
+   if(fmt==="image/png"&&opts.pngDpi)b=pngSetDpi(b,opts.pngDpi);
+   Promise.resolve(b).then(function(bb){downloadBlob(bb,(opts.name||"hamgz-gambar")+"."+ext)})},fmt,q)};
  return {redraw:redraw,getImg:function(){return img},canvas:cv};
 }
 function fmtSelect(id){return S("Format unduhan",id||"fmt",[["image/png","PNG"],["image/jpeg","JPG"],["image/webp","WEBP"]],"image/png")}
 function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh)}
 
+/* sisipkan chunk pHYs (dpi) ke PNG */
+var CRC_TABLE=null;
+function crc32(bytes){if(!CRC_TABLE){CRC_TABLE=[];for(var i=0;i<256;i++){var c=i;for(var k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;CRC_TABLE[i]=c>>>0}}
+ var crc=0xFFFFFFFF;for(var j=0;j<bytes.length;j++)crc=CRC_TABLE[(crc^bytes[j])&0xFF]^(crc>>>8);return (crc^0xFFFFFFFF)>>>0}
+function pngSetDpi(blob,dpi){return blob.arrayBuffer().then(function(buf){
+ var src=new Uint8Array(buf);
+ if(src.length<8||src[0]!==0x89)return blob;
+ var ppm=Math.round(dpi/0.0254);
+ var chunk=new Uint8Array(21),dv=new DataView(chunk.buffer);
+ dv.setUint32(0,9);chunk.set([0x70,0x48,0x59,0x73],4); /* pHYs */
+ dv.setUint32(8,ppm);dv.setUint32(12,ppm);chunk[16]=1;
+ dv.setUint32(17,crc32(chunk.subarray(4,17)));
+ /* lewati IHDR: 8 byte tanda tangan + 25 byte chunk IHDR */
+ var ihdrLen=new DataView(src.buffer,src.byteOffset).getUint32(8);
+ var at=8+12+ihdrLen;
+ var out=new Uint8Array(src.length+chunk.length);
+ out.set(src.subarray(0,at),0);out.set(chunk,at);out.set(src.subarray(at),at+chunk.length);
+ return new Blob([out],{type:"image/png"})})}
+
 /* ---------- PDF minimal ---------- */
+var WINANSI={"€":128,"‚":130,"„":132,"…":133,"†":134,"‡":135,"‰":137,"‹":139,"‘":145,"’":146,"“":147,"”":148,"•":149,"–":150,"—":151,"˜":152,"™":153,"›":155};
+function pdfByte(ch){var c=ch.codePointAt(0);if(c>=32&&c<=126)return c;if(c>=160&&c<=255)return c;return WINANSI[ch]||null}
+function pdfUnsupported(t){var bad={};Array.from(String(t)).forEach(function(ch){if(ch!=="\n"&&pdfByte(ch)==null)bad[ch]=1});return Object.keys(bad)}
+function pdfEscape(l){var out="";Array.from(String(l)).forEach(function(ch){var b=pdfByte(ch);
+ if(b==null)out+="?";else if(b===40||b===41||b===92)out+="\\"+String.fromCharCode(b);
+ else if(b>126)out+="\\"+b.toString(8).padStart(3,"0");else out+=String.fromCharCode(b)});return out}
 function makePdf(pages){ /* pages: [{w,h,img:Uint8Array(jpeg),iw,ih} | {w,h,lines:[..]}] */
  var enc=new TextEncoder(),parts=[],offsets=[],len=0;
  function push(b){if(typeof b==="string")b=enc.encode(b);parts.push(b);len+=b.length}
@@ -318,11 +394,11 @@ function makePdf(pages){ /* pages: [{w,h,img:Uint8Array(jpeg),iw,ih} | {w,h,line
  obj(1,"<< /Type /Catalog /Pages 2 0 R >>");
  obj(2,"<< /Type /Pages /Kids ["+pageNums.map(function(x){return x+" 0 R"}).join(" ")+"] /Count "+nPages+" >>");
  pages.forEach(function(p,i){
-  var res=p.img?"/XObject << /Im0 "+imgNums[i]+" 0 R >>":"/Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >>";
+  var res=p.img?"/XObject << /Im0 "+imgNums[i]+" 0 R >>":"/Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> >>";
   obj(pageNums[i],"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 "+p.w+" "+p.h+"] /Contents "+contentNums[i]+" 0 R /Resources << "+res+" >> >>");
   var content;
   if(p.img){content="q "+p.w+" 0 0 "+p.h+" 0 0 cm /Im0 Do Q"}
-  else{content="BT /F1 11 Tf 48 "+(p.h-56)+" Td 15 TL "+p.lines.map(function(l){return "("+l.replace(/\\/g,"\\\\").replace(/\(/g,"\\(").replace(/\)/g,"\\)").replace(/[^\x20-\x7E]/g,"?")+") Tj T*"}).join(" ")+" ET"}
+  else{content="BT /F1 11 Tf 48 "+(p.h-56)+" Td 15 TL "+p.lines.map(function(l){return "("+pdfEscape(l)+") Tj T*"}).join(" ")+" ET"}
   var cb=enc.encode(content);
   offsets[contentNums[i]]=len;push(contentNums[i]+" 0 obj\n<< /Length "+cb.length+" >>\nstream\n");push(cb);push("\nendstream\nendobj\n");
   if(p.img){offsets[imgNums[i]]=len;push(imgNums[i]+" 0 obj\n<< /Type /XObject /Subtype /Image /Width "+p.iw+" /Height "+p.ih+" /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length "+p.img.length+" >>\nstream\n");push(p.img);push("\nendstream\nendobj\n")}
@@ -345,7 +421,7 @@ function terbilang(x){
   else if(n>11){s+=u[n-10]+" belas "}
   else if(n>0){s+=u[n]+" "}
   return s}
- var skala=["","ribu","juta","miliar","triliun","kuadriliun"],out="",i=0;
+ var skala=["","ribu","juta","miliar","triliun","kuadriliun","kuintiliun","sekstiliun"],out="",i=0;
  while(x>0){var g=x%1000;
   if(g){var part=(g===1&&i===1)?"seribu ":(bwh1000(g)+(skala[i]?skala[i]+" ":""));out=part+out}
   x=Math.floor(x/1000);i++}
@@ -358,7 +434,7 @@ var RENDER={};
 /* ===== GAMBAR ===== */
 RENDER["kompres-gambar"]=function(body){
  body.innerHTML='<label class="f"><span>Pilih gambar</span><input type="file" id="file" accept="image/*"></label>'
- +'<div class="frow" style="margin-top:14px">'+F("Kualitas JPG/WEBP (%)","q","number",75,'min="5" max="100"')
+ +'<div class="frow" style="margin-top:14px">'+F("Kualitas JPG/WEBP (%)","kualitas","number",75,'min="5" max="100"')
  +F("Target ukuran maks (KB, 0 = bebas)","target","number",0,'min="0"')
  +F("Lebar maks (px, 0 = asli)","maxw","number",0,'min="0"')
  +S("Format hasil","fmt",[["image/jpeg","JPG"],["image/webp","WEBP"],["image/png","PNG"]],"image/jpeg")+'</div>'
@@ -366,7 +442,7 @@ RENDER["kompres-gambar"]=function(body){
  +'<div class="btnrow"><button class="btn lime" id="dl" disabled style="opacity:.5">Unduh hasil kompres</button></div>';
  var img=null,blob=null,origSize=0;
  function toBlobP(cv,fmt,q){return new Promise(function(r){cv.toBlob(r,fmt,q)})}
- async function run(){if(!img)return;var v=vals(body),fmt=v.fmt,q=Math.min(100,Math.max(5,n(v.q)))/100;
+ async function run(){if(!img)return;var v=vals(body),fmt=v.fmt,q=Math.min(100,Math.max(5,n(v.kualitas)))/100;
   var scale=1;if(n(v.maxw)>0&&img.naturalWidth>n(v.maxw))scale=n(v.maxw)/img.naturalWidth;
   var cv=$("#cv",body);
   for(var attempt=0;attempt<14;attempt++){
@@ -380,7 +456,9 @@ RENDER["kompres-gambar"]=function(body){
   }
   cv.hidden=false;
   var hemat=origSize?Math.round((1-blob.size/origSize)*100):0;
-  $("#res",body).innerHTML="Ukuran awal <b>"+num(origSize/1024,1)+" KB</b> → hasil <span class='big'>"+num(blob.size/1024,1)+" KB</span> ("+cv.width+"×"+cv.height+" px"+(hemat>0?", hemat "+hemat+"%":"")+")."+(n(v.target)>0&&blob.size>n(v.target)*1024?"<br><span class='hint'>Target belum tercapai sepenuhnya; turunkan lebar maks untuk hasil lebih kecil.</span>":"");
+  $("#res",body).innerHTML="Ukuran awal <b>"+num(origSize/1024,1)+" KB</b> → hasil <span class='big'>"+num(blob.size/1024,1)+" KB</span> ("+cv.width+"×"+cv.height+" px"+(hemat>0?", hemat "+hemat+"%":"")+")."
+  +(blob.size>origSize?"<br><span class='err'>Hasilnya lebih besar dari file asli.</span> Coba format JPG/WEBP, turunkan kualitas, atau batasi lebar maks — PNG untuk foto biasanya memang membengkak.":"")
+  +(n(v.target)>0&&blob.size>n(v.target)*1024?"<br><span class='hint'>Target belum tercapai sepenuhnya; turunkan lebar maks untuk hasil lebih kecil.</span>":"");
   var b=$("#dl",body);b.disabled=false;b.style.opacity=1;
  }
  $("#file",body).addEventListener("change",function(){var f=this.files[0];if(!f)return;origSize=f.size;loadImg(f,function(i){img=i;run()})});
@@ -409,7 +487,7 @@ RENDER["crop-putar"]=function(body){
  },{name:"hamgz-crop"});
 };
 RENDER["konversi-gambar"]=function(body){
- imgTool(body,fmtSelect()+F("Kualitas JPG/WEBP (%) — berlaku saat unduh","q","number",92,'min="10" max="100"'),
+ imgTool(body,fmtSelect()+F("Kualitas JPG/WEBP (%)","kualitas","number",92,'min="10" max="100"'),
  function(img,cv){cv.width=img.naturalWidth;cv.height=img.naturalHeight;var ctx=cv.getContext("2d");ctx.fillStyle="#fff";ctx.fillRect(0,0,cv.width,cv.height);ctx.drawImage(img,0,0)},{name:"hamgz-konversi"});
 };
 RENDER["watermark"]=function(body){
@@ -437,10 +515,19 @@ RENDER["blur-sensor"]=function(body){
 };
 RENDER["pas-foto"]=function(body){
  imgTool(body,S("Ukuran pas foto","uk",[["2x3","2×3 cm"],["3x4","3×4 cm"],["4x6","4×6 cm"]],"3x4")
- +S("Latar (isi tepi bila perlu)","bg",[["#ffffff","Putih"],["#c0392b","Merah"],["#2471a3","Biru"]],"#ffffff")+fmtSelect(),
+ +S("Warna latar (terlihat bila zoom &lt; 100%)","bg",[["#ffffff","Putih"],["#c0392b","Merah"],["#2471a3","Biru"]],"#ffffff")
+ +F("Zoom foto (%)","zoom","number",100,'min="40" max="250"')
+ +F("Geser kiri–kanan (%)","gx","number",0,'min="-50" max="50"')
+ +F("Geser atas–bawah (%)","gy","number",0,'min="-50" max="50"')+fmtSelect(),
  function(img,cv,v){var p=v.uk.split("x"),w=Math.round(p[0]/2.54*300),h=Math.round(p[1]/2.54*300);
-  cv.width=w;cv.height=h;var ctx=cv.getContext("2d");ctx.fillStyle=v.bg;ctx.fillRect(0,0,w,h);drawCover(ctx,img,0,0,w,h);
- },{name:"hamgz-pasfoto"});
+  cv.width=w;cv.height=h;var ctx=cv.getContext("2d");ctx.fillStyle=v.bg;ctx.fillRect(0,0,w,h);
+  var zoom=Math.min(250,Math.max(40,n(v.zoom)||100))/100;
+  var scale=Math.max(w/img.naturalWidth,h/img.naturalHeight)*zoom;
+  var dw=img.naturalWidth*scale,dh=img.naturalHeight*scale;
+  var x=(w-dw)/2+n(v.gx)/100*w,y=(h-dh)/2+n(v.gy)/100*h;
+  ctx.drawImage(img,x,y,dw,dh);
+ },{name:"hamgz-pasfoto",pngDpi:300,infoExtra:function(cv,v){
+   return " · "+v.uk.replace("x","×")+" cm pada 300 dpi"+((v.fmt||"image/png")==="image/png"?" (metadata dpi tertanam di PNG)":" (pilih PNG agar metadata 300 dpi tertanam)")}});
 };
 RENDER["ambil-warna"]=function(body){
  body.innerHTML='<label class="f"><span>Pilih gambar, lalu klik titik warnanya</span><input type="file" id="file" accept="image/*"></label>'
@@ -484,14 +571,36 @@ RENDER["gambar-base64"]=function(body){
 };
 RENDER["base64-gambar"]=function(body){
  body.innerHTML=TA("Tempel teks Base64 / data URI","inp","","data:image/png;base64,…")
- +'<div class="btnrow"><button class="btn" id="go">Tampilkan gambar</button><button class="btn lime" id="dl" disabled style="opacity:.5">Unduh gambar</button></div><div id="out"></div>';
- var src="";
- $("#go",body).onclick=function(){var t=$("#inp",body).value.trim();if(!t)return;
-  src=t.indexOf("data:")===0?t:"data:image/png;base64,"+t.replace(/\s/g,"");
-  $("#out",body).innerHTML='<img class="preview" alt="Hasil dekode Base64" src="'+esc(src)+'">';
-  var img=$("img",body);img.onerror=function(){$("#out",body).innerHTML='<div class="result">Base64 tidak valid atau bukan gambar.</div>'};
-  img.onload=function(){var b=$("#dl",body);b.disabled=false;b.style.opacity=1}};
- $("#dl",body).onclick=function(){var a=document.createElement("a");a.href=src;a.download="hamgz-base64.png";a.click()};
+ +'<div class="btnrow"><button class="btn" id="go">Tampilkan gambar</button><button class="btn lime" id="dl" disabled>Unduh gambar</button></div>'
+ +'<div class="result" id="res" aria-live="polite"></div><div id="out"></div>';
+ var src="",ext="png";
+ function sniffExt(b64){
+  if(b64.indexOf("iVBOR")===0)return "png";
+  if(b64.indexOf("/9j/")===0)return "jpg";
+  if(b64.indexOf("R0lGOD")===0)return "gif";
+  if(b64.indexOf("UklGR")===0)return "webp";
+  if(b64.indexOf("PHN2Zy")===0||b64.indexOf("PD94bW")===0)return "svg";
+  return "png";
+ }
+ $("#go",body).onclick=function(){var t=$("#inp",body).value.trim(),res=$("#res",body),dl=$("#dl",body);
+  dl.disabled=true;$("#out",body).innerHTML="";
+  if(!t){res.innerHTML='<span class="err">Tempel dulu teks Base64-nya.</span>';return}
+  var m=t.match(/^data:image\/([\w.+-]+);base64,(.*)$/s);
+  if(m){ext=m[1]==="jpeg"?"jpg":m[1]==="svg+xml"?"svg":m[1];src=t}
+  else{
+   var clean=t.replace(/\s/g,"");
+   if(!/^[A-Za-z0-9+/]+={0,2}$/.test(clean)||clean.length%4===1){
+    res.innerHTML='<span class="err">Teks itu bukan Base64 yang valid.</span>';return}
+   ext=sniffExt(clean);
+   var mime=ext==="jpg"?"jpeg":ext==="svg"?"svg+xml":ext;
+   src="data:image/"+mime+";base64,"+clean;
+  }
+  res.textContent="Memuat gambar…";
+  var img=document.createElement("img");img.className="preview";img.alt="Hasil dekode Base64";
+  img.onerror=function(){res.innerHTML='<span class="err">Base64 valid, tetapi isinya bukan gambar yang bisa ditampilkan.</span>';dl.disabled=true};
+  img.onload=function(){res.innerHTML="Gambar siap diunduh sebagai <b>hamgz-base64."+ext+"</b> ("+img.naturalWidth+"×"+img.naturalHeight+" px).";dl.disabled=false};
+  img.src=src;$("#out",body).appendChild(img)};
+ $("#dl",body).onclick=function(){var a=document.createElement("a");a.href=src;a.download="hamgz-base64."+ext;a.click()};
 };
 RENDER["favicon"]=function(body){
  body.innerHTML='<label class="f"><span>Pilih gambar (sebaiknya persegi)</span><input type="file" id="file" accept="image/*"></label><div id="out"></div>';
@@ -505,32 +614,61 @@ RENDER["favicon"]=function(body){
 };
 
 /* ===== VIDEO ===== */
-function shiftTime(t,sec){var m=t.trim().match(/(\d+):(\d{2}):(\d{2})[,.](\d{3})/);if(!m)return t;
- var total=(+m[1])*3600+(+m[2])*60+(+m[3])+(+m[4])/1000+sec;if(total<0)total=0;
- var h=Math.floor(total/3600),mi=Math.floor(total%3600/60),s=Math.floor(total%60),ms=Math.round((total%1)*1000);
- return String(h).padStart(2,"0")+":"+String(mi).padStart(2,"0")+":"+String(s).padStart(2,"0")+"."+String(ms).padStart(3,"0")}
+function parseStamp(t){
+ var m=String(t).trim().match(/^(?:(\d+):)?(\d{1,2}):(\d{2})[,.](\d{1,3})$/);
+ if(!m)return null;
+ return (+(m[1]||0))*3600+(+m[2])*60+(+m[3])+(+m[4].padEnd(3,"0"))/1000;
+}
+function fmtStamp(total,toSrt){
+ if(total<0)total=0;
+ var h=Math.floor(total/3600),mi=Math.floor(total%3600/60),s=Math.floor(total%60);
+ var ms=Math.round((total-Math.floor(total))*1000);
+ if(ms===1000){ms=0;s++;if(s===60){s=0;mi++;if(mi===60){mi=0;h++}}}
+ return String(h).padStart(2,"0")+":"+String(mi).padStart(2,"0")+":"+String(s).padStart(2,"0")
+  +(toSrt?",":".")+String(ms).padStart(3,"0");
+}
 RENDER["srt-vtt"]=function(body){
  body.innerHTML='<div class="frow">'+S("Ubah ke format","to",[["vtt","VTT (WebVTT)"],["srt","SRT"]],"vtt")
- +F("Geser waktu (detik, boleh minus)","shift","number",0,'step="0.1"')+'</div>'
+ +F("Geser waktu (detik, boleh minus, desimal koma)","shift","number",0,'placeholder="mis. 1,5 atau -2"')+'</div>'
  +'<label class="f" style="margin-bottom:14px"><span>Atau unggah file .srt/.vtt</span><input type="file" id="file" accept=".srt,.vtt,text/plain"></label>'
  +TA("Isi subtitle","inp","","1\n00:00:01,000 --> 00:00:03,500\nHalo, selamat datang!")
  +TA("Hasil","out","","Hasil konversi muncul di sini…")
- +'<div class="btnrow"><button class="btn" id="cp">Salin hasil</button><button class="btn lime" id="dl">Unduh file</button></div>';
- function run(){var v=vals(body),t=v.inp||"",shift=parseFloat(v.shift)||0;
-  var lines=t.replace(/\r/g,"").split("\n").filter(function(l){return l.trim()!=="WEBVTT"});
-  var cues=[],cur=null;
-  lines.forEach(function(l){var m=l.match(/(\d+:\d{2}:\d{2}[,.]\d{3})\s*-->\s*(\d+:\d{2}:\d{2}[,.]\d{3})/);
-   if(m){cur={a:m[1],b:m[2],text:[]};cues.push(cur)}
-   else if(cur&&!/^\d+$/.test(l.trim()))cur.text.push(l)});
-  if(!cues.length){$("#out",body).value="";return}
+ +'<div class="result" id="res" aria-live="polite"></div>'
+ +'<div class="btnrow"><button class="btn" id="cp" disabled>Salin hasil</button><button class="btn lime" id="dl" disabled>Unduh file</button></div>'
+ +'<p class="hint">Timestamp pendek gaya <span class="mono">01:23.500</span> (menit:detik) juga dikenali.</p>';
+ function run(){var v=vals(body),t=String(v.inp||""),shift=n(v.shift),res=$("#res",body);
+  var cues=[],bad=0;
+  t.replace(/\r/g,"").split(/\n\s*\n/).forEach(function(block){
+   var lines=block.split("\n").filter(function(l){return l.trim()!==""});
+   if(!lines.length)return;
+   if(/^WEBVTT/.test(lines[0].trim()))lines.shift();
+   if(!lines.length||/^(NOTE|STYLE|REGION)\b/.test(lines[0].trim()))return;
+   var ti=-1;
+   for(var i=0;i<lines.length;i++)if(lines[i].indexOf("-->")>=0){ti=i;break}
+   if(ti<0){if(lines.join("").trim())bad++;return}
+   var parts=lines[ti].split("-->");
+   var a=parseStamp(parts[0]),b=parseStamp(String(parts[1]||"").trim().split(/\s+/)[0]);
+   var text=lines.slice(ti+1);
+   if(a==null||b==null||!text.length){bad++;return}
+   cues.push({a:a,b:b,text:text});
+  });
+  var cp=$("#cp",body),dl=$("#dl",body);
+  if(!cues.length){$("#out",body).value="";cp.disabled=true;dl.disabled=true;
+   res.innerHTML=t.trim()?'<span class="err">Tidak ada cue subtitle yang valid.</span> Format tiap cue: baris waktu <span class="mono">00:00:01,000 --&gt; 00:00:03,000</span> lalu teksnya.'
+    :"Tempel atau unggah subtitle untuk mulai.";
+   return}
   var out=cues.map(function(c,i){
-   var a=shiftTime(c.a,shift),b=shiftTime(c.b,shift);
-   if(v.to==="srt"){a=a.replace(".",",");b=b.replace(".",",");return (i+1)+"\n"+a+" --> "+b+"\n"+c.text.join("\n")}
-   return a+" --> "+b+"\n"+c.text.join("\n")}).join("\n\n");
+   var line=fmtStamp(c.a+shift,v.to==="srt")+" --> "+fmtStamp(c.b+shift,v.to==="srt");
+   return (v.to==="srt"?(i+1)+"\n":"")+line+"\n"+c.text.join("\n")}).join("\n\n");
   $("#out",body).value=(v.to==="vtt"?"WEBVTT\n\n":"")+out+"\n";
+  cp.disabled=false;dl.disabled=false;
+  res.innerHTML="<b>"+cues.length+" cue</b> berhasil diubah ke "+v.to.toUpperCase()
+   +(shift?" dengan geser "+num(shift)+" detik":"")+"."
+   +(bad?' <span class="err">'+bad+" blok tidak valid dilewati.</span>":"");
  }
  $$("input,select,textarea",body).forEach(function(e){if(e.id!=="file"&&e.id!=="out")e.addEventListener("input",run)});
- $("#file",body).addEventListener("change",function(){var f=this.files[0];if(!f)return;f.text().then(function(t){$("#inp",body).value=t;run()})});
+ $("#file",body).addEventListener("change",function(){var f=this.files[0];if(!f)return;
+  f.text().then(function(t){$("#inp",body).value=t;run()})});
  $("#cp",body).onclick=function(){copyText($("#out",body).value,this)};
  $("#dl",body).onclick=function(){downloadText($("#out",body).value,"subtitle."+$("#to",body).value)};
  run();
@@ -538,8 +676,9 @@ RENDER["srt-vtt"]=function(body){
 RENDER["rasio-video"]=function(body){
  calcTool(body,S("Rasio","ratio",[["9:16","9:16 — Shorts/Reels/TikTok"],["16:9","16:9 — YouTube"],["1:1","1:1 — Persegi"],["4:5","4:5 — Feed potret"],["4:3","4:3 — Klasik"],["21:9","21:9 — Sinematik"]],"9:16")
  +F("Lebar (px)","w","number",1080,'min="1"')+F("atau Tinggi (px, 0 = abaikan)","h","number",0,'min="0"'),
- function(v){var p=v.ratio.split(":"),rw=+p[0],rh=+p[1],w=n(v.w),h=Math.round(w*rh/rw);
-  if(n(v.h)>0){h=n(v.h);w=Math.round(h*rw/rh)}
+ function(v){var p=v.ratio.split(":"),rw=+p[0],rh=+p[1],w=Math.round(n(v.w)),h=Math.round(w*rh/rw);
+  if(n(v.h)>0){h=Math.round(n(v.h));w=Math.round(h*rw/rh)}
+  if(w<1||h<1)return "<span class='err'>Isi lebar (atau tinggi) minimal 1 px.</span>";
   var presets=[[1080,1920],[720,1280],[1920,1080],[1280,720],[1080,1080],[1080,1350]];
   return "Resolusi untuk rasio <b>"+v.ratio+"</b>:<br><span class='big'>"+w+" × "+h+" px</span>"
   +"<br><span class='hint'>Ukuran umum: "+presets.map(function(x){return x[0]+"×"+x[1]}).join(" · ")+"</span>"});
@@ -547,8 +686,11 @@ RENDER["rasio-video"]=function(body){
 RENDER["estimasi-file"]=function(body){
  calcTool(body,F("Durasi video (menit)","dur","number",1,'min="0" step="0.1"')
  +F("Bitrate video (Mbps)","vb","number",16,'min="0" step="0.5"')+F("Bitrate audio (kbps)","ab","number",192,'min="0"'),
- function(v){var mb=(n(v.vb)*1000+n(v.ab))*n(v.dur)*60/8/1000;
-  return "Perkiraan ukuran file:<br><span class='big'>"+num(mb,1)+" MB</span><br><span class='hint'>≈ "+num(mb*8/Math.max(0.01,n(v.dur)*60),1)+" Mbps total. Untuk Shorts 1080×1920, 12–20 Mbps sudah jernih; arsip master pakai lebih tinggi.</span>"});
+ function(v){var warns=[];
+  var dur=Math.max(0,n(v.dur)),vb=Math.max(0,n(v.vb)),ab=Math.max(0,n(v.ab));
+  if(n(v.dur)<0||n(v.vb)<0||n(v.ab)<0)warns.push("Nilai negatif dianggap 0.");
+  var mb=(vb*1000+ab)*dur*60/8/1000;
+  return "Perkiraan ukuran file:<br><span class='big'>"+num(mb,1)+" MB</span>"+warnHtml(warns)+"<br><span class='hint'>≈ "+num(dur?mb*8/(dur*60):0,1)+" Mbps total. Untuk Shorts 1080×1920, 12–20 Mbps sudah jernih; arsip master pakai lebih tinggi.</span>"});
 };
 
 /* ===== PDF ===== */
@@ -580,19 +722,69 @@ RENDER["jpg-pdf"]=function(body){
 };
 RENDER["teks-pdf"]=function(body){
  body.innerHTML=F("Judul dokumen","judul","text","Dokumen HamGZ")+'<div style="height:14px"></div>'
+ +'<div class="frow">'+S("Cara membuat PDF","mode",[["gambar","Utuh: aksen & emoji aman (halaman berupa gambar)"],["teks","Teks asli: bisa diseleksi (Latin & tanda baca umum)"]],"gambar")+'</div>'
  +TA("Isi teks","isi","","Tulis atau tempel teks di sini…")
- +'<div class="btnrow"><button class="btn lime" id="go">Buat &amp; unduh PDF</button></div>';
- $("#go",body).onclick=function(){var v=vals(body),lines=[];
-  if(v.judul)lines.push(v.judul,"");
-  (v.isi||"").split("\n").forEach(function(par){
-   if(!par.trim()){lines.push("");return}
+ +'<div class="result" id="res" aria-live="polite"></div>'
+ +'<div class="btnrow"><button class="btn lime" id="go">Buat &amp; unduh PDF</button></div>'
+ +'<p class="hint">Mode “Utuh” merender halaman sebagai gambar, jadi aksen, tanda baca khusus, dan emoji tampil persis — tetapi teks di PDF tidak bisa diseleksi/dicari. Mode “Teks asli” bisa diseleksi, tetapi karakter di luar Latin umum (mis. emoji) akan ditolak dengan peringatan, tidak diam-diam diganti tanda tanya.</p>';
+ function wrapLines(ctx,text,maxW){
+  var out=[];
+  String(text).split("\n").forEach(function(par){
+   if(!par.trim()){out.push("");return}
    var words=par.split(/\s+/),cur="";
-   words.forEach(function(w){if((cur+" "+w).trim().length>88){lines.push(cur.trim());cur=w}else cur+=" "+w});
-   if(cur.trim())lines.push(cur.trim());
-  });
-  var pages=[];for(var i=0;i<lines.length;i+=46)pages.push({w:595,h:842,lines:lines.slice(i,i+46)});
-  if(!pages.length)pages.push({w:595,h:842,lines:["(kosong)"]});
-  downloadBlob(makePdf(pages),"hamgz-teks.pdf");
+   words.forEach(function(w){
+    while(ctx.measureText(w).width>maxW&&w.length>1){
+     var cut=w.length-1;while(cut>1&&ctx.measureText(w.slice(0,cut)).width>maxW)cut--;
+     if(cur){out.push(cur);cur=""}out.push(w.slice(0,cut));w=w.slice(cut)}
+    var trial=cur?cur+" "+w:w;
+    if(ctx.measureText(trial).width>maxW&&cur){out.push(cur);cur=w}else cur=trial});
+   if(cur)out.push(cur)});
+  return out;
+ }
+ $("#go",body).onclick=async function(){var v=vals(body),res=$("#res",body);
+  var judul=String(v.judul||"").trim(),isi=String(v.isi||"");
+  if(!judul&&!isi.trim()){res.innerHTML='<span class="err">Isi dulu judul atau teksnya.</span>';return}
+  if(v.mode==="teks"){
+   var bad=pdfUnsupported(judul+"\n"+isi);
+   if(bad.length){res.innerHTML='<span class="err">Mode teks asli tidak bisa menulis karakter ini: '+esc(bad.slice(0,12).join(" "))+'</span><br>Pilih mode “Utuh” agar semuanya tampil persis, atau hapus karakter itu.';
+    return}
+   var lines=[];if(judul)lines.push(judul,"");
+   var meas=document.createElement("canvas").getContext("2d");meas.font="22px Helvetica,Arial,sans-serif";
+   lines=lines.concat(wrapLines(meas,isi,990));
+   var pages=[];for(var i=0;i<lines.length;i+=46)pages.push({w:595,h:842,lines:lines.slice(i,i+46)});
+   downloadBlob(makePdf(pages),"hamgz-teks.pdf");
+   res.textContent="PDF teks asli dibuat ("+pages.length+" halaman).";
+   return;
+  }
+  /* mode utuh: render canvas A4 150dpi, embed JPEG */
+  var W=1240,H=1754,M=110,lineH=46;
+  var meas2=document.createElement("canvas").getContext("2d");
+  meas2.font="30px 'Plus Jakarta Sans',system-ui,sans-serif";
+  var bodyLines=wrapLines(meas2,isi,W-2*M);
+  meas2.font="800 46px 'Plus Jakarta Sans',system-ui,sans-serif";
+  var titleLines=judul?wrapLines(meas2,judul,W-2*M):[];
+  var items=[];
+  titleLines.forEach(function(l){items.push({t:l,title:true})});
+  if(titleLines.length)items.push({t:""});
+  bodyLines.forEach(function(l){items.push({t:l})});
+  var pages2=[],cv=document.createElement("canvas");cv.width=W;cv.height=H;
+  var ctx=cv.getContext("2d"),y;
+  function newPage(){ctx.fillStyle="#fff";ctx.fillRect(0,0,W,H);ctx.fillStyle="#1c2433";y=M+20}
+  newPage();
+  for(var k=0;k<items.length;k++){
+   var it=items[k],h=it.title?58:lineH;
+   if(y+h>H-M){pages2.push(await pageBytes(cv));newPage()}
+   if(it.t){
+    ctx.font=it.title?"800 46px 'Plus Jakarta Sans',system-ui,sans-serif":"30px 'Plus Jakarta Sans',system-ui,sans-serif";
+    ctx.fillText(it.t,M,y+(it.title?40:30));
+   }
+   y+=h;
+  }
+  pages2.push(await pageBytes(cv));
+  function pageBytes(c){return new Promise(function(r){c.toBlob(function(b){
+   b.arrayBuffer().then(function(buf){r({w:595,h:842,img:new Uint8Array(buf),iw:W,ih:H})})},"image/jpeg",0.92)})}
+  downloadBlob(makePdf(pages2),"hamgz-teks.pdf");
+  res.textContent="PDF dibuat ("+pages2.length+" halaman) dengan aksen & emoji utuh.";
  };
 };
 
@@ -606,7 +798,8 @@ RENDER["hitung-kata"]=function(body){
   +"<tr><td>Karakter (tanpa spasi)</td><td>"+num(tanpa,0)+"</td></tr><tr><td>Kalimat</td><td>"+num(kalimat,0)+"</td></tr>"
   +"<tr><td>Paragraf</td><td>"+num(par,0)+"</td></tr><tr><td>Waktu baca</td><td>± "+num(baca,1)+" menit</td></tr>"
   +"<tr><td>Dibacakan keras</td><td>± "+num(suara,1)+" menit</td></tr></table>";
-  return {html:html,text:"Kata: "+kata+"\nKarakter: "+kar+"\nKalimat: "+kalimat};
+  return {html:html,text:"Kata: "+kata+"\nKarakter (dengan spasi): "+kar+"\nKarakter (tanpa spasi): "+tanpa
+   +"\nKalimat: "+kalimat+"\nParagraf: "+par+"\nWaktu baca: ± "+num(baca,1)+" menit\nDibacakan keras: ± "+num(suara,1)+" menit"};
  });
 };
 RENDER["ubah-huruf"]=function(body){
@@ -623,8 +816,10 @@ RENDER["ubah-huruf"]=function(body){
 };
 RENDER["terbilang"]=function(body){
  calcTool(body,F("Angka","a","number",1234567)+S("Tambahkan kata “rupiah”","rp",[["ya","Ya"],["tidak","Tidak"]],"ya"),
- function(v){var a=Math.floor(Math.abs(n(v.a)));var s=terbilang(a)+(v.rp==="ya"?" rupiah":"");
-  return num(a,0)+" dibaca:<br><span class='big' style='font-size:22px'>"+esc(s.charAt(0).toUpperCase()+s.slice(1))+"</span>"});
+ function(v){var raw=n(v.a),a=Math.floor(Math.abs(raw));
+  if(a>=1e24)return "<span class='err'>Angka terlalu besar untuk dieja di sini (maks di bawah 1 septiliun).</span>";
+  var s=(raw<0?"minus ":"")+terbilang(a)+(v.rp==="ya"?" rupiah":"");
+  return num(raw,0)+" dibaca:<br><span class='big' style='font-size:22px'>"+esc(s.charAt(0).toUpperCase()+s.slice(1))+"</span>"});
 };
 RENDER["romawi"]=function(body){
  calcTool(body,F("Angka desimal (1–3999)","a","number",2026,'min="1" max="3999"')+F("atau Angka Romawi","r","text","MMXXVI"),
@@ -649,10 +844,10 @@ RENDER["konversi-satuan"]=function(body){
  function fill(){var u=UNITS[$("#jenis",body).value],keys=Object.keys(u);
   $("#dari",body).innerHTML=keys.map(function(k){return '<option>'+k+"</option>"}).join("");
   $("#ke",body).innerHTML=keys.map(function(k,i){return '<option'+(i===1?" selected":"")+">"+k+"</option>"}).join("");run()}
- function run(){var u=UNITS[$("#jenis",body).value],a=parseFloat($("#a",body).value)||0;
-  var hasil=a*u[$("#dari",body).value]/u[$("#ke",body).value];
+ function run(){var u=UNITS[$("#jenis",body).value],a=n($("#a",body).value);
+  var hasil=n($("#a",body).value)*u[$("#dari",body).value]/u[$("#ke",body).value];
   $("#res",body).innerHTML=num(a,6)+" "+esc($("#dari",body).value)+" = <span class='big'>"+num(hasil,6)+" "+esc($("#ke",body).value)+"</span>";
-  var s=parseFloat($("#suhu",body).value)||0,sd=$("#sd",body).value;
+  var s=n($("#suhu",body).value),sd=$("#sd",body).value;
   var c=sd==="C"?s:sd==="F"?(s-32)*5/9:s-273.15;
   $("#res2",body).innerHTML="<b>"+num(c,2)+" °C</b> = <b>"+num(c*9/5+32,2)+" °F</b> = <b>"+num(c+273.15,2)+" K</b>"}
  $("#jenis",body).addEventListener("change",fill);
@@ -661,8 +856,11 @@ RENDER["konversi-satuan"]=function(body){
 };
 RENDER["konversi-bilangan"]=function(body){
  calcTool(body,F("Bilangan","a","text","255")+S("Basis asal","dari",[["10","Desimal (10)"],["2","Biner (2)"],["8","Oktal (8)"],["16","Heksadesimal (16)"]],"10"),
- function(v){var val=parseInt(String(v.a).trim(),+v.dari);
-  if(isNaN(val))return "<span class='hint'>Bilangan tidak valid untuk basis itu.</span>";
+ function(v){var raw=String(v.a).trim(),basis=+v.dari;
+  var pola={2:/^-?[01]+$/,8:/^-?[0-7]+$/,10:/^-?\d+$/,16:/^-?[0-9a-fA-F]+$/}[basis];
+  if(!pola.test(raw))return "<span class='err'>Bilangan tidak valid untuk basis "+basis+".</span>";
+  var val=parseInt(raw,basis);
+  if(!isFinite(val))return "<span class='err'>Bilangan terlalu besar.</span>";
   return "<table><tr><td>Desimal</td><td class='mono'>"+val.toString(10)+"</td></tr>"
   +"<tr><td>Biner</td><td class='mono'>"+val.toString(2)+"</td></tr>"
   +"<tr><td>Oktal</td><td class='mono'>"+val.toString(8)+"</td></tr>"
@@ -675,9 +873,18 @@ RENDER["fpb-kpk"]=function(body){
   if(nums.some(function(x){return !x}))return "<span class='hint'>Isi bilangan bulat bukan nol.</span>";
   return "FPB("+nums.join(", ")+") = <span class='big'>"+nums.reduce(gcd)+"</span><br>KPK("+nums.join(", ")+") = <span class='big'>"+nums.reduce(lcm)+"</span>"});
 };
-function parseNums(t){return (String(t).match(/-?\d+(?:[.,]\d+)?/g)||[]).map(function(x){return parseFloat(x.replace(",","."))})}
+function parseNums(t){
+ var out=[];
+ String(t).split(/[\s;]+/).forEach(function(tok){
+  tok=tok.replace(/,+$/,"");if(!tok)return;
+  if((tok.match(/,/g)||[]).length>1){ /* 80,90,70 = daftar */
+   tok.split(",").forEach(function(x){if(x!=="")out.push(n(x))});return}
+  if(/^-?[\d.,]+$/.test(tok))out.push(n(tok));
+ });
+ return out.filter(function(x){return isFinite(x)});
+}
 RENDER["rata-rata"]=function(body){
- textTool(body,"Daftar nilai (pisahkan spasi, koma, atau baris baru)","80 85 90\n75, 88",function(t){
+ textTool(body,"Daftar nilai (pisahkan spasi atau baris baru; desimal pakai koma)","80 85 90\n75,5 88",function(t){
   var a=parseNums(t);if(!a.length)return {html:'<span class="hint">Masukkan minimal satu nilai.</span>',text:""};
   var sum=a.reduce(function(x,y){return x+y},0),avg=sum/a.length;
   var srt=a.slice().sort(function(x,y){return x-y});
@@ -686,7 +893,8 @@ RENDER["rata-rata"]=function(body){
   +"<tr><td>Jumlah nilai</td><td>"+a.length+"</td></tr><tr><td>Total</td><td>"+num(sum,2)+"</td></tr>"
   +"<tr><td>Tertinggi</td><td>"+num(Math.max.apply(null,a),2)+"</td></tr><tr><td>Terendah</td><td>"+num(Math.min.apply(null,a),2)+"</td></tr>"
   +"<tr><td>Median (nilai tengah)</td><td>"+num(med,2)+"</td></tr></table>";
-  return {html:html,text:"Rata-rata: "+num(avg,2)};
+  return {html:html,text:"Rata-rata: "+num(avg,2)+"\nJumlah nilai: "+a.length+"\nTotal: "+num(sum,2)
+   +"\nTertinggi: "+num(Math.max.apply(null,a),2)+"\nTerendah: "+num(Math.min.apply(null,a),2)+"\nMedian: "+num(med,2)};
  });
 };
 RENDER["ipk"]=function(body){
@@ -698,7 +906,9 @@ RENDER["ipk"]=function(body){
    if(b==null)return;totSks+=sks;totPoin+=sks*b;rows.push("<tr><td>"+sks+" SKS</td><td>"+huruf+" ("+num(b,1)+")</td></tr>")});
   if(!totSks)return {html:'<span class="hint">Format per baris: <span class="mono">3 A</span> — SKS lalu nilai huruf (A, AB, B+, B, BC, C, D, E).</span>',text:""};
   var ip=totPoin/totSks;
-  return {html:"IP semester <span class='big'>"+num(ip,2)+"</span> dari "+totSks+" SKS<table>"+rows.join("")+"</table>",text:"IP: "+num(ip,2)};
+  var teksRows=[];t.split("\n").forEach(function(l){if(l.trim())teksRows.push(l.trim())});
+  return {html:"IP semester <span class='big'>"+num(ip,2)+"</span> dari "+totSks+" SKS<table>"+rows.join("")+"</table>",
+   text:"IP semester: "+num(ip,2)+" dari "+totSks+" SKS\n"+teksRows.join("\n")};
  });
 };
 
@@ -707,12 +917,18 @@ RENDER["nilai-akhir"]=function(body){
  calcTool(body,F("Nilai tugas","tugas","number",85)+F("Bobot tugas (%)","bt","number",30)
  +F("Nilai UTS","uts","number",78)+F("Bobot UTS (%)","bu","number",30)
  +F("Nilai UAS","uas","number",90)+F("Bobot UAS (%)","ba","number",40),
- function(v){var tot=n(v.bt)+n(v.bu)+n(v.ba);if(!tot)return "<span class='hint'>Total bobot tidak boleh nol.</span>";
-  var akhir=(n(v.tugas)*n(v.bt)+n(v.uts)*n(v.bu)+n(v.uas)*n(v.ba))/tot;
+ function(v){var warns=[];
+  var tugas=clampWarn(n(v.tugas),0,100,"Nilai tugas",warns),
+      uts=clampWarn(n(v.uts),0,100,"Nilai UTS",warns),
+      uas=clampWarn(n(v.uas),0,100,"Nilai UAS",warns),
+      bt=Math.max(0,n(v.bt)),bu=Math.max(0,n(v.bu)),ba=Math.max(0,n(v.ba));
+  if(n(v.bt)<0||n(v.bu)<0||n(v.ba)<0)warns.push("Bobot negatif dianggap 0.");
+  var tot=bt+bu+ba;if(!tot)return "<span class='err'>Total bobot tidak boleh nol.</span>"+warnHtml(warns);
+  var akhir=(tugas*bt+uts*bu+uas*ba)/tot;
   var huruf=akhir>=90?"A":akhir>=80?"B":akhir>=70?"C":akhir>=60?"D":"E";
   var pred=akhir>=90?"Sangat baik":akhir>=80?"Baik":akhir>=70?"Cukup":akhir>=60?"Kurang":"Perlu remedial";
   return "Nilai akhir <span class='big'>"+num(akhir,2)+"</span> · Huruf <b>"+huruf+"</b> · "+pred
-  +(tot!==100?"<br><span class='hint'>Total bobotmu "+tot+"%, hasil dinormalisasi ke 100%.</span>":"")});
+  +(tot!==100?"<br><span class='hint'>Total bobotmu "+num(tot)+"%, hasil dinormalisasi ke 100%.</span>":"")+warnHtml(warns)});
 };
 function parseNames(t){return t.split(/[\n,;]+/).map(function(s){return s.trim()}).filter(Boolean)}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
@@ -732,89 +948,141 @@ RENDER["acak-kelompok"]=function(body){
 };
 RENDER["acak-nama"]=function(body){
  body.innerHTML=TA("Daftar nama (satu per baris)","nama","","Andi\nBudi\nCitra\nDewi")
- +'<div class="btnrow"><button class="btn" id="go">Pilih satu secara acak</button></div><div class="stage" id="stage"><span class="hint">Nama terpilih akan tampil besar di sini.</span></div>';
- $("#go",body).onclick=function(){var names=parseNames($("#nama",body).value);
-  if(!names.length){$("#stage",body).innerHTML='<span class="hint">Isi dulu daftar namanya.</span>';return}
-  var stage=$("#stage",body),i=0;
-  var iv=setInterval(function(){stage.innerHTML='<span style="font-size:34px;font-weight:800">'+esc(names[Math.floor(Math.random()*names.length)])+"</span>";
-   if(++i>14){clearInterval(iv);var pick=names[Math.floor(Math.random()*names.length)];
-    stage.innerHTML='<span style="font-size:44px;font-weight:800;color:var(--lime)">'+esc(pick)+"</span>"}},70)};
+ +'<div class="btnrow"><button class="btn" id="go">Pilih satu secara acak</button></div><div class="stage" id="stage" aria-live="polite"><span class="hint">Nama terpilih akan tampil besar di sini.</span></div>';
+ var iv=null;
+ registerCleanup(function(){if(iv)clearInterval(iv)});
+ $("#go",body).onclick=function(){var names=parseNames($("#nama",body).value),stage=$("#stage",body);
+  if(!names.length){stage.innerHTML='<span class="hint">Isi dulu daftar namanya.</span>';return}
+  var pick=names[Math.floor(Math.random()*names.length)];
+  function final(){stage.innerHTML='<span style="font-size:44px;font-weight:800;color:var(--lime)">'+esc(pick)+"</span>"}
+  if(REDUCED||names.length===1){final();return}
+  var btn=this;btn.disabled=true;var i=0;
+  iv=setInterval(function(){
+   if(!document.body.contains(stage)){clearInterval(iv);iv=null;return}
+   stage.innerHTML='<span style="font-size:34px;font-weight:800">'+esc(names[Math.floor(Math.random()*names.length)])+"</span>";
+   if(++i>14){clearInterval(iv);iv=null;btn.disabled=false;final()}},70)};
 };
 RENDER["timer-kelas"]=function(body){
  body.innerHTML='<div class="frow">'+F("Menit","m","number",10,'min="0"')+F("Detik","s","number",0,'min="0" max="59"')+'</div>'
  +'<div class="stage"><span id="clock" style="font-size:clamp(56px,12vw,96px);font-weight:800;font-family:\'JetBrains Mono\',monospace">10:00</span></div>'
+ +'<div class="result" id="res" aria-live="polite"></div>'
  +'<div class="btnrow"><button class="btn lime" id="start">Mulai</button><button class="btn ghost" id="pause">Jeda</button><button class="btn ghost" id="reset">Ulang</button></div>';
- var remain=600,iv=null;
- function show(){var m=Math.floor(remain/60),s=remain%60;
-  $("#clock",body).textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");
-  $("#clock",body).style.color=remain<=10?"var(--pink)":"var(--ink)"}
+ var remain=600,iv=null,deadline=0;
+ function show(){remain=Math.max(0,remain);
+  var m=Math.floor(remain/60),s=remain%60,clock=$("#clock",body);
+  if(!clock)return;
+  clock.textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");
+  clock.style.color=remain<=10&&remain>0?"var(--pink)":"var(--ink)"}
  function beep(){try{var ctx=new (window.AudioContext||window.webkitAudioContext)();
   [0,0.35,0.7].forEach(function(t){var o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=880;
    o.connect(g);g.connect(ctx.destination);g.gain.setValueAtTime(0.25,ctx.currentTime+t);
    g.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+t+0.3);o.start(ctx.currentTime+t);o.stop(ctx.currentTime+t+0.32)})}catch(e){}}
- function setFromInputs(){remain=Math.max(0,Math.floor(n($("#m",body).value))*60+Math.floor(n($("#s",body).value)));show()}
- $$("input",body).forEach(function(e){e.addEventListener("input",function(){clearInterval(iv);iv=null;setFromInputs()})});
- $("#start",body).onclick=function(){if(iv)return;if(remain<=0)setFromInputs();
-  iv=setInterval(function(){remain--;show();if(remain<=0){clearInterval(iv);iv=null;beep()}},1000)};
- $("#pause",body).onclick=function(){clearInterval(iv);iv=null};
- $("#reset",body).onclick=function(){clearInterval(iv);iv=null;setFromInputs()};
+ function stop(){if(iv){clearInterval(iv);iv=null}}
+ function setFromInputs(){remain=Math.max(0,Math.floor(Math.abs(n($("#m",body).value)))*60+Math.floor(Math.abs(n($("#s",body).value))));show()}
+ registerCleanup(stop);
+ $$("input",body).forEach(function(e){e.addEventListener("input",function(){stop();$("#res",body).textContent="";setFromInputs()})});
+ $("#start",body).onclick=function(){if(iv)return;
+  if(remain<=0)setFromInputs();
+  if(remain<=0){$("#res",body).innerHTML='<span class="err">Isi menit atau detik dulu — timer 00:00 tidak bisa dimulai.</span>';show();return}
+  $("#res",body).textContent="";
+  deadline=Date.now()+remain*1000;
+  iv=setInterval(function(){
+   remain=Math.max(0,Math.round((deadline-Date.now())/1000));show();
+   if(remain<=0){stop();$("#res",body).innerHTML="<b>Waktu habis!</b>";beep()}
+  },200)};
+ $("#pause",body).onclick=function(){stop()};
+ $("#reset",body).onclick=function(){stop();$("#res",body).textContent="";setFromInputs()};
  show();
 };
 
 /* ===== KONTEN ===== */
 RENDER["thumbnail-youtube"]=function(body){
- body.innerHTML='<div class="frow">'+F("Link atau ID video YouTube","url","text","https://youtube.com/shorts/Zg5qSCqUyP8")+'</div>'
- +'<div class="btnrow"><button class="btn" id="go">Ambil thumbnail</button></div><div id="out"></div>';
+ body.innerHTML='<div class="frow">'+F("Link atau ID video YouTube","url","text","",'placeholder="https://youtube.com/shorts/…"')+'</div>'
+ +'<div class="btnrow"><button class="btn" id="go">Ambil thumbnail</button></div>'
+ +'<div class="result" id="res" aria-live="polite">Tempel link video YouTube (watch, youtu.be, Shorts, live, atau embed), lalu klik “Ambil thumbnail”. Gambar diminta langsung ke server YouTube (i.ytimg.com).</div><div id="out"></div>';
  function vid(t){t=String(t).trim();
-  var m=t.match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/)([\w-]{6,})/);if(m)return m[1];
-  if(/^[\w-]{6,}$/.test(t))return t;return null}
- function run(){var id=vid($("#url",body).value);
-  if(!id){$("#out",body).innerHTML='<div class="result">Link tidak dikenali. Tempel link youtube.com/watch, youtu.be, atau Shorts.</div>';return}
+  var m=t.match(/(?:youtube\.com\/(?:watch\?[^#]*v=|shorts\/|embed\/|live\/|v\/)|youtu\.be\/)([\w-]{11})(?![\w-])/);
+  if(m)return m[1];
+  if(/^[\w-]{11}$/.test(t))return t;return null}
+ function run(){var id=vid($("#url",body).value),res=$("#res",body),out=$("#out",body);
+  if(!id){out.innerHTML="";
+   res.innerHTML='<span class="err">Link tidak dikenali.</span> ID video YouTube itu 11 karakter; tempel link lengkapnya, mis. https://youtube.com/shorts/XXXXXXXXXXX';
+   return}
   var sizes=[["maxresdefault","Maksimum 1280×720"],["sddefault","SD 640×480"],["hqdefault","HQ 480×360"],["mqdefault","MQ 320×180"]];
-  $("#out",body).innerHTML='<div class="thumbs">'+sizes.map(function(s){
+  res.textContent="Memuat thumbnail dari YouTube…";
+  out.innerHTML='<div class="thumbs">'+sizes.map(function(s){
    var u="https://i.ytimg.com/vi/"+id+"/"+s[0]+".jpg";
-   return '<figure><img src="'+u+'" alt="Thumbnail YouTube '+s[1]+'" loading="lazy"><figcaption>'+s[1]+'</figcaption><a class="btn ghost" style="display:inline-block;text-decoration:none;padding:10px 16px;min-height:42px" href="'+u+'" target="_blank" rel="noopener">Buka / unduh</a></figure>'}).join("")+"</div>"
-  +'<p class="hint">Catatan: ukuran maksimum hanya tersedia bila video memang punya thumbnail HD; bila gambarnya kecil/abu-abu, pakai HQ.</p>'}
- $("#go",body).onclick=run;run();
+   return '<figure><img src="'+u+'" alt="Thumbnail YouTube '+s[1]+'" data-size="'+s[0]+'">'
+   +'<figcaption>'+s[1]+' — <span data-status>memuat…</span></figcaption>'
+   +'<a class="btn ghost" data-open style="display:inline-block;text-decoration:none;padding:10px 16px;min-height:42px;pointer-events:none;opacity:.45" href="'+u+'" target="_blank" rel="noopener" aria-disabled="true">Buka gambar ukuran penuh</a></figure>'}).join("")+"</div>"
+  +'<p class="hint">Tombol membuka gambar di tab baru; untuk menyimpan, klik kanan / tekan lama gambar lalu pilih simpan. Ukuran maksimum &amp; SD hanya ada bila video memang punya thumbnail sebesar itu — yang tidak tersedia ditandai dan tombolnya dimatikan.</p>';
+  var done=0,okCount=0;
+  $$("figure",out).forEach(function(fig){
+   var img=$("img",fig),status=$("[data-status]",fig),open=$("[data-open]",fig);
+   function finish(ok,msg){done++;if(ok){okCount++;open.style.pointerEvents="";open.style.opacity="";open.removeAttribute("aria-disabled")}
+    status.textContent=msg;
+    if(done===sizes.length)res.innerHTML=okCount?("Thumbnail siap: <b>"+okCount+" dari "+sizes.length+" ukuran</b> tersedia untuk video ini.")
+     :'<span class="err">Thumbnail tidak bisa dimuat.</span> Periksa koneksi internet dan ID videonya, lalu coba lagi.'}
+   img.onload=function(){
+    /* YouTube mengirim placeholder 120x90 bila ukuran itu tidak ada */
+    if((img.dataset.size==="maxresdefault"||img.dataset.size==="sddefault")&&img.naturalWidth<=120)
+     finish(false,"tidak tersedia untuk video ini");
+    else finish(true,"siap ("+img.naturalWidth+"×"+img.naturalHeight+")")};
+   img.onerror=function(){finish(false,"gagal dimuat")};
+  });
+ }
+ $("#go",body).onclick=run;
+ $("#url",body).addEventListener("keydown",function(e){if(e.key==="Enter")run()});
 };
 RENDER["penghasilan-youtube"]=function(body){
  calcTool(body,F("Views per bulan","views","number",100000)+F("CPM pengiklan (Rp)","cpm","number",25000)
  +F("Persen views termonetisasi (%)","pct","number",60,'min="0" max="100"')
  +S("Jenis konten","jenis",[["long","Video panjang (bagi hasil 55%)"],["shorts","Shorts (bagi hasil ±45% dari pool)"]],"long"),
- function(v){var share=v.jenis==="shorts"?0.45:0.55;
-  var rev=n(v.views)*(n(v.pct)/100)/1000*n(v.cpm)*share;
-  var rpm=n(v.views)?rev/n(v.views)*1000:0;
+ function(v){var warns=[],share=v.jenis==="shorts"?0.45:0.55;
+  var views=Math.max(0,n(v.views)),cpm=Math.max(0,n(v.cpm));
+  if(n(v.views)<0||n(v.cpm)<0)warns.push("Views/CPM negatif dianggap 0.");
+  var pct=clampWarn(n(v.pct),0,100,"Persen termonetisasi",warns);
+  var rev=views*(pct/100)/1000*cpm*share;
+  var rpm=views?rev/views*1000:0;
   return "Estimasi penghasilan:<br><span class='big'>"+rp(rev)+" / bulan</span>"
   +"<table><tr><td>Per hari</td><td>"+rp(rev/30)+"</td></tr><tr><td>Per tahun</td><td>"+rp(rev*12)+"</td></tr>"
   +"<tr><td>RPM efektif (per 1.000 views)</td><td>"+rp(rpm)+"</td></tr></table>"
-  +"<span class='hint'>Ini perkiraan kasar. CPM Indonesia sangat bervariasi menurut niche, musim iklan, dan negara penonton; Shorts dihitung dari pool iklan, bukan CPM langsung.</span>"});
+  +warnHtml(warns)+"<span class='hint'>Ini perkiraan kasar. CPM Indonesia sangat bervariasi menurut niche, musim iklan, dan negara penonton; Shorts dihitung dari pool iklan, bukan CPM langsung.</span>"});
 };
 RENDER["hashtag-caption"]=function(body){
  body.innerHTML='<div class="frow">'+F("Topik / kata kunci (pisahkan koma)","kw","text","animasi, cicak, fakta unik")
  +S("Platform","plat",[["tiktok","TikTok"],["youtube","YouTube Shorts"],["instagram","Instagram Reels"]],"tiktok")
  +S("Gaya caption","gaya",[["gaul","Singkat & gaul"],["tanya","Pancing komentar"],["singkat","Singkat saja"]],"gaul")+'</div>'
- +'<div class="btnrow"><button class="btn" id="go">Buat caption lain</button><button class="btn ghost" id="cp">Salin caption</button></div><div class="result" id="res"></div>';
+ +'<div class="btnrow"><button class="btn" id="go">Buat caption lain</button><button class="btn ghost" id="cp" disabled>Salin caption</button></div><div class="result" id="res" aria-live="polite"></div>';
  var last="";
- function run(){var v=vals(body);
+ function toTag(k){
+  var clean=k.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"");
+  return clean?"#"+clean:null;
+ }
+ function run(){var v=vals(body),res=$("#res",body),cp=$("#cp",body);
   var kws=String(v.kw).split(",").map(function(s){return s.trim()}).filter(Boolean);
-  if(!kws.length)kws=["animasi"];
-  var tags=kws.map(function(k){return "#"+k.toLowerCase().replace(/[^a-z0-9]+/g,"")});
+  if(!kws.length){last="";cp.disabled=true;
+   res.innerHTML='<span class="err">Isi dulu topik/kata kuncinya.</span>';return}
+  var seen={},tags=[];
+  kws.forEach(function(k){var t=toTag(k);if(t&&!seen[t]){seen[t]=1;tags.push(t)}});
   var umum=v.plat==="tiktok"?["#fyp","#viral","#animasi"]:v.plat==="youtube"?["#shorts","#animasi"]:["#reels","#animasi"];
-  umum.forEach(function(t){if(tags.indexOf(t)<0)tags.push(t)});
+  umum.forEach(function(t){if(!seen[t]){seen[t]=1;tags.push(t)}});
   var topik=kws[0];
   var pembuka=v.gaya==="tanya"?["Menurut kalian, "+topik+" ini gimana?","Tim mana nih soal "+topik+"?","Kalian pernah ngalamin "+topik+" nggak?"]
    :v.gaya==="singkat"?[topik.charAt(0).toUpperCase()+topik.slice(1)+".",topik+" versi HamGZ."]
    :[topik+" ini nggak masuk akal 😭",topik+" kok bisa gini sih","jangan sampai kejadian "+topik+" 😭"];
   last=pembuka[Math.floor(Math.random()*pembuka.length)]+" "+tags.slice(0,6).join(" ");
-  $("#res",body).innerHTML="<b>"+esc(last)+"</b><br><span class='hint'>"+last.length+" karakter · klik “Buat caption lain” untuk variasi.</span>"}
- $("#go",body).onclick=run;$("#cp",body).onclick=function(){copyText(last,this)};
+  cp.disabled=false;
+  res.innerHTML="<b>"+esc(last)+"</b><br><span class='hint'>"+last.length+" karakter · klik “Buat caption lain” untuk variasi.</span>"}
+ $("#go",body).onclick=run;$("#cp",body).onclick=function(){if(last)copyText(last,this)};
  $$("input,select",body).forEach(function(e){e.addEventListener("input",run)});run();
 };
 RENDER["ide-judul"]=function(body){
  body.innerHTML='<div class="frow">'+F("Topik video","topik","text","cicak tidak jatuh dari plafon")
  +S("Format","fmt",[["fakta","Fakta / sains"],["cerita","Cerita pendek"],["absurd","Absurd / lucu"]],"fakta")+'</div>'
  +'<div class="btnrow"><button class="btn" id="go">Buat variasi lain</button></div><div class="result" id="res"></div>';
- function run(){var v=vals(body),t=String(v.topik).trim()||"topik ini";
+ function run(){var v=vals(body),t=String(v.topik).trim();
+  if(!t){$("#res",body).innerHTML='<span class="err">Isi dulu topik videonya.</span>';return}
   var T=t.charAt(0).toUpperCase()+t.slice(1);
   var pool=v.fmt==="cerita"?[T+" — dan tidak ada yang menyangka akhirnya","Setiap pagi "+t+", sampai suatu hari…","Rahasia di balik "+t,"Kenapa "+t+"? Jawabannya bikin nyesek"]
    :v.fmt==="absurd"?["Jangan kasih "+t+" ke siapa pun 😭",T+"?! Ini sudah kelewatan","POV: "+t,"Hari pertama "+t+", langsung kacau"]
@@ -835,20 +1103,124 @@ RENDER["durasi-voiceover"]=function(body){
   +"<tr><td>Tempo normal (140 kpm)</td><td>"+num(kata/140*60,0)+" detik</td></tr>"
   +"<tr><td>Tempo cepat Shorts (165 kpm)</td><td>"+num(kata/165*60,0)+" detik</td></tr></table>"
   +"<span class='hint'>Tambahkan jeda antar adegan ±0,3–0,5 detik per pergantian scene.</span>";
-  return {html:html,text:kata+" kata ≈ "+num(detik,0)+" detik"};
+  return {html:html,text:kata+" kata pada tempo "+wpm+" kata/menit ≈ "+num(detik,0)+" detik"
+   +"\nTempo santai (120 kpm): "+num(kata/120*60,0)+" detik\nTempo normal (140 kpm): "+num(kata/140*60,0)
+   +" detik\nTempo cepat Shorts (165 kpm): "+num(kata/165*60,0)+" detik"};
  },F("Tempo bicara (kata/menit)","wpm","number",140,'min="60" max="260"'));
 };
+
+
+/* ===== QR lokal: encoder byte-mode, koreksi error level M, versi 1-15 =====
+   Ditulis sendiri agar QR tidak bergantung CDN/pustaka luar. */
+var QR_ECC_M=[-1,10,16,26,18,24,16,18,22,22,26,30,22,22,24,24];
+var QR_BLK_M=[-1,1,1,1,2,2,4,4,4,5,5,5,8,9,9,10];
+function qrRawModules(ver){var r=(16*ver+128)*ver+64;
+ if(ver>=2){var a=Math.floor(ver/7)+2;r-=(25*a-10)*a-55;if(ver>=7)r-=36}return r}
+function qrDataCw(ver){return Math.floor(qrRawModules(ver)/8)-QR_ECC_M[ver]*QR_BLK_M[ver]}
+function gfMul(x,y){var r=0;for(var i=7;i>=0;i--){r=(r<<1)^((r>>>7)*0x11D);if(((y>>>i)&1)!==0)r^=x}return r}
+function rsDivisor(deg){var result=[],i,j;for(i=0;i<deg-1;i++)result.push(0);result.push(1);
+ var root=1;for(i=0;i<deg;i++){for(j=0;j<result.length;j++){result[j]=gfMul(result[j],root);
+  if(j+1<result.length)result[j]^=result[j+1]}root=gfMul(root,0x02)}return result}
+function rsRemainder(data,div){var result=div.map(function(){return 0});
+ data.forEach(function(b){var factor=b^result.shift();result.push(0);
+  div.forEach(function(coef,i){result[i]^=gfMul(coef,factor)})});return result}
+function qrMatrix(text){
+ var bytes=Array.prototype.slice.call(new TextEncoder().encode(text));
+ var ver=0;
+ for(var v=1;v<=15;v++){if(4+(v<=9?8:16)+bytes.length*8<=qrDataCw(v)*8){ver=v;break}}
+ if(!ver)throw new Error("Teks terlalu panjang untuk QR di sini (maks ±415 byte). Pendekkan link/teksnya.");
+ var bits=[];
+ function pushBits(val,len){for(var i=len-1;i>=0;i--)bits.push((val>>>i)&1)}
+ pushBits(0x4,4);pushBits(bytes.length,ver<=9?8:16);
+ bytes.forEach(function(b){pushBits(b,8)});
+ var cap=qrDataCw(ver)*8;
+ pushBits(0,Math.min(4,cap-bits.length));
+ while(bits.length%8!==0)bits.push(0);
+ for(var pad=0xEC;bits.length<cap;pad^=0xEC^0x11)pushBits(pad,8);
+ var data=[];for(var i=0;i<bits.length;i+=8){var byte=0;for(var j=0;j<8;j++)byte=(byte<<1)|bits[i+j];data.push(byte)}
+ /* bagi blok + interleaving */
+ var numBlocks=QR_BLK_M[ver],eccLen=QR_ECC_M[ver];
+ var rawCw=Math.floor(qrRawModules(ver)/8);
+ var numShort=numBlocks-rawCw%numBlocks;
+ var shortLen=Math.floor(rawCw/numBlocks);
+ var div=rsDivisor(eccLen),blocks=[],k=0;
+ for(var bi=0;bi<numBlocks;bi++){
+  var datLen=shortLen-eccLen+(bi>=numShort?1:0);
+  var dat=data.slice(k,k+datLen);k+=datLen;
+  var ecc=rsRemainder(dat,div);
+  if(bi<numShort)dat.push(0);
+  blocks.push(dat.concat(ecc));
+ }
+ var result=[];
+ for(var ci=0;ci<blocks[0].length;ci++)blocks.forEach(function(blk,bi2){
+  if(ci!==shortLen-eccLen||bi2>=numShort)result.push(blk[ci])});
+ /* matriks */
+ var size=ver*4+17,mod=[],fn=[],y,x;
+ for(y=0;y<size;y++){mod.push(new Array(size).fill(0));fn.push(new Array(size).fill(false))}
+ function setFn(px,py,val){if(px>=0&&px<size&&py>=0&&py<size){mod[py][px]=val?1:0;fn[py][px]=true}}
+ function getBit(val,idx){return ((val>>>idx)&1)!==0}
+ for(i=0;i<size;i++){setFn(i,6,i%2===0);setFn(6,i,i%2===0)}
+ [[3,3],[size-4,3],[3,size-4]].forEach(function(c){
+  for(var dy=-4;dy<=4;dy++)for(var dx=-4;dx<=4;dx++){
+   var dist=Math.max(Math.abs(dx),Math.abs(dy));
+   setFn(c[0]+dx,c[1]+dy,dist!==2&&dist!==4)}});
+ var align=[];
+ if(ver>1){var num=Math.floor(ver/7)+2;
+  var step=ver===32?26:Math.ceil((ver*4+4)/(num*2-2))*2;
+  align=[6];for(var pos=size-7;align.length<num;pos-=step)align.splice(1,0,pos)}
+ align.forEach(function(ay,ai){align.forEach(function(ax,aj){
+  if((ai===0&&aj===0)||(ai===0&&aj===align.length-1)||(ai===align.length-1&&aj===0))return;
+  for(var dy=-2;dy<=2;dy++)for(var dx=-2;dx<=2;dx++)
+   setFn(ax+dx,ay+dy,Math.max(Math.abs(dx),Math.abs(dy))!==1)})});
+ function drawFormat(mask){
+  var d=mask; /* level M format bits = 00 */
+  var rem=d;for(var fi=0;fi<10;fi++)rem=(rem<<1)^((rem>>>9)*0x537);
+  var fbits=((d<<10)|rem)^0x5412;
+  for(fi=0;fi<=5;fi++)setFn(8,fi,getBit(fbits,fi));
+  setFn(8,7,getBit(fbits,6));setFn(8,8,getBit(fbits,7));setFn(7,8,getBit(fbits,8));
+  for(fi=9;fi<15;fi++)setFn(14-fi,8,getBit(fbits,fi));
+  for(fi=0;fi<8;fi++)setFn(size-1-fi,8,getBit(fbits,fi));
+  for(fi=8;fi<15;fi++)setFn(8,size-15+fi,getBit(fbits,fi));
+  setFn(8,size-8,true);
+ }
+ drawFormat(0);
+ if(ver>=7){var vrem=ver;for(i=0;i<12;i++)vrem=(vrem<<1)^((vrem>>>11)*0x1F25);
+  var vbits=(ver<<12)|vrem;
+  for(i=0;i<18;i++){var bit=getBit(vbits,i);
+   setFn(size-11+i%3,Math.floor(i/3),bit);setFn(Math.floor(i/3),size-11+i%3,bit)}}
+ /* tulis data zigzag, mask 0: (x+y) genap dibalik */
+ var idx=0;
+ for(var right=size-1;right>=1;right-=2){
+  if(right===6)right=5;
+  for(var vert=0;vert<size;vert++)for(var jj=0;jj<2;jj++){
+   x=right-jj;
+   var upward=((right+1)&2)===0;
+   y=upward?size-1-vert:vert;
+   if(!fn[y][x]){
+    var bit2=0;
+    if(idx<result.length*8)bit2=getBit(result[Math.floor(idx/8)],7-(idx%8))?1:0;
+    if((x+y)%2===0)bit2^=1;
+    mod[y][x]=bit2;idx++;
+   }
+  }
+ }
+ return mod;
+}
 
 /* ===== SERBAGUNA ===== */
 RENDER["diskon"]=function(body){
  calcTool(body,F("Harga awal (Rp)","harga","number",200000)+F("Diskon 1 (%)","d1","number",30)
  +F("Diskon tambahan 2 (%)","d2","number",0)+F("Jumlah beli","qty","number",1,'min="1"'),
- function(v){var akhir=n(v.harga)*(1-n(v.d1)/100)*(1-n(v.d2)/100);
-  var eff=n(v.harga)?(1-akhir/n(v.harga))*100:0;
+ function(v){var warns=[];
+  var harga=Math.max(0,n(v.harga));if(n(v.harga)<0)warns.push("Harga negatif dianggap Rp0.");
+  var d1=clampWarn(n(v.d1),0,100,"Diskon 1",warns),d2=clampWarn(n(v.d2),0,100,"Diskon tambahan",warns);
+  var qty=Math.max(1,Math.floor(n(v.qty))||1);
+  var akhir=harga*(1-d1/100)*(1-d2/100);
+  var eff=harga?(1-akhir/harga)*100:0;
   return "Harga bayar per item:<br><span class='big'>"+rp(akhir)+"</span>"
-  +"<table><tr><td>Hemat per item</td><td>"+rp(n(v.harga)-akhir)+"</td></tr>"
+  +"<table><tr><td>Hemat per item</td><td>"+rp(harga-akhir)+"</td></tr>"
   +"<tr><td>Diskon efektif total</td><td>"+num(eff,2)+"%</td></tr>"
-  +"<tr><td>Total "+Math.max(1,n(v.qty))+" item</td><td>"+rp(akhir*Math.max(1,n(v.qty)))+"</td></tr></table>"});
+  +"<tr><td>Total "+qty+" item</td><td>"+rp(akhir*qty)+"</td></tr></table>"+warnHtml(warns)});
 };
 RENDER["persen"]=function(body){
  calcTool(body,F("Nilai A","a","number",25)+F("Nilai B","b","number",200),
@@ -862,11 +1234,13 @@ RENDER["persen"]=function(body){
 RENDER["ppn"]=function(body){
  calcTool(body,F("Nominal (Rp)","a","number",1000000)+F("Tarif PPN (%)","tarif","number",11)
  +S("Nominal itu","mode",[["belum","Belum termasuk PPN"],["sudah","Sudah termasuk PPN"]],"belum"),
- function(v){var a=n(v.a),t=n(v.tarif)/100,dpp,ppn,total;
+ function(v){var warns=[],a=Math.max(0,n(v.a));
+  if(n(v.a)<0)warns.push("Nominal negatif dianggap Rp0.");
+  var tarif=clampWarn(n(v.tarif),0,100,"Tarif PPN",warns),t=tarif/100,dpp,ppn,total;
   if(v.mode==="belum"){dpp=a;ppn=a*t;total=a+ppn}else{total=a;dpp=a/(1+t);ppn=total-dpp}
   return "<table><tr><td>DPP (sebelum PPN)</td><td>"+rp(dpp)+"</td></tr>"
-  +"<tr><td>PPN "+num(n(v.tarif))+"%</td><td>"+rp(ppn)+"</td></tr>"
-  +"<tr><td>Total bayar</td><td>"+rp(total)+"</td></tr></table>"});
+  +"<tr><td>PPN "+num(tarif)+"%</td><td>"+rp(ppn)+"</td></tr>"
+  +"<tr><td>Total bayar</td><td>"+rp(total)+"</td></tr></table>"+warnHtml(warns)});
 };
 RENDER["umur"]=function(body){
  var today=new Date().toISOString().slice(0,10);
@@ -888,43 +1262,70 @@ RENDER["margin-laba"]=function(body){
  calcTool(body,F("Modal / harga beli per item (Rp)","modal","number",50000)
  +F("Harga jual per item (Rp)","jual","number",80000)+F("Biaya lain per item (Rp)","biaya","number",5000)
  +F("Target margin bersih (%)","target","number",30),
- function(v){var modal=n(v.modal)+n(v.biaya),jual=n(v.jual),laba=jual-modal;
+ function(v){var warns=[];
+  var modal=Math.max(0,n(v.modal))+Math.max(0,n(v.biaya)),jual=Math.max(0,n(v.jual));
+  if(n(v.modal)<0||n(v.jual)<0||n(v.biaya)<0)warns.push("Nilai negatif dianggap Rp0.");
+  var laba=jual-modal;
   var margin=jual?laba/jual*100:0,markup=modal?laba/modal*100:0;
-  var saran=n(v.target)<100?modal/(1-n(v.target)/100):0;
+  var target=clampWarn(n(v.target),0,95,"Target margin",warns);
+  var saran=modal/(1-target/100);
   return "Laba per item <span class='big'>"+rp(laba)+"</span>"
   +"<table><tr><td>Margin bersih</td><td>"+num(margin,2)+"%</td></tr>"
   +"<tr><td>Markup dari modal</td><td>"+num(markup,2)+"%</td></tr>"
-  +"<tr><td>Harga jual untuk margin "+num(n(v.target))+"%</td><td>"+rp(saran)+"</td></tr></table>"});
+  +"<tr><td>Harga jual untuk margin "+num(target)+"%</td><td>"+rp(saran)+"</td></tr></table>"
+  +(laba<0?"<br><span class='err'>Harga jual di bawah modal — kamu rugi "+rp(-laba)+" per item.</span>":"")+warnHtml(warns)});
 };
 RENDER["cicilan"]=function(body){
  calcTool(body,F("Harga barang (Rp)","harga","number",20000000)+F("Uang muka / DP (Rp)","dp","number",4000000)
  +F("Bunga per tahun (%)","bunga","number",12,'step="0.1"')+F("Tenor (bulan)","tenor","number",24,'min="1"')
  +S("Jenis bunga","jenis",[["anuitas","Anuitas / efektif"],["flat","Flat"]],"anuitas"),
- function(v){var pokok=Math.max(0,n(v.harga)-n(v.dp)),tenor=Math.max(1,Math.floor(n(v.tenor))),r=n(v.bunga)/100/12;
+ function(v){var warns=[];
+  var harga=Math.max(0,n(v.harga)),dp=Math.max(0,n(v.dp));
+  if(n(v.harga)<0||n(v.dp)<0)warns.push("Harga/DP negatif dianggap Rp0.");
+  if(dp>harga)warns.push("Uang muka melebihi harga barang, jadi tidak ada yang dicicil.");
+  var tenorRaw=Math.floor(n(v.tenor));
+  if(tenorRaw<1)warns.push("Tenor minimal 1 bulan, dipakai 1 bulan.");
+  var bunga=Math.max(0,n(v.bunga));if(n(v.bunga)<0)warns.push("Bunga negatif dianggap 0%.");
+  var pokok=Math.max(0,harga-dp),tenor=Math.max(1,tenorRaw),r=bunga/100/12;
   var perBulan,totalBunga;
-  if(v.jenis==="flat"){totalBunga=pokok*n(v.bunga)/100*tenor/12;perBulan=(pokok+totalBunga)/tenor}
+  if(v.jenis==="flat"){totalBunga=pokok*bunga/100*tenor/12;perBulan=(pokok+totalBunga)/tenor}
   else if(r===0){perBulan=pokok/tenor;totalBunga=0}
   else{perBulan=pokok*r/(1-Math.pow(1+r,-tenor));totalBunga=perBulan*tenor-pokok}
   return "Cicilan per bulan:<br><span class='big'>"+rp(perBulan)+"</span>"
   +"<table><tr><td>Pokok pinjaman</td><td>"+rp(pokok)+"</td></tr>"
   +"<tr><td>Total bunga</td><td>"+rp(totalBunga)+"</td></tr>"
   +"<tr><td>Total dibayar (di luar DP)</td><td>"+rp(perBulan*tenor)+"</td></tr>"
-  +"<tr><td>Total keseluruhan + DP</td><td>"+rp(perBulan*tenor+n(v.dp))+"</td></tr></table>"
-  +"<span class='hint'>Belum termasuk biaya admin, asuransi, dan provisi.</span>"});
+  +"<tr><td>Total keseluruhan + DP</td><td>"+rp(perBulan*tenor+dp)+"</td></tr></table>"
+  +warnHtml(warns)+"<span class='hint'>Belum termasuk biaya admin, asuransi, dan provisi.</span>"});
 };
 RENDER["qr-code"]=function(body){
  body.innerHTML='<div class="frow">'+F("Link atau teks","teks","text","https://www.tiktok.com/@hamgzclip")
- +F("Ukuran (px)","size","number",512,'min="128" max="1024" step="64"')+'</div>'
- +'<div class="stage" id="stage" style="background:#fff"></div>'
- +'<div class="btnrow"><button class="btn lime" id="dl">Unduh QR PNG</button></div>';
- function run(){var v=vals(body),stage=$("#stage",body);stage.innerHTML="";
-  if(typeof QRCode==="undefined"){stage.innerHTML='<span class="hint" style="color:#333">Pustaka QR belum termuat (butuh internet sekali). Muat ulang halaman.</span>';return}
-  new QRCode(stage,{text:v.teks||" ",width:n(v.size)||512,height:n(v.size)||512,correctLevel:QRCode.CorrectLevel.M});
-  var img=$("img",stage);if(img){img.style.maxWidth="100%";img.style.height="auto"}}
+ +F("Ukuran gambar (px)","size","number",512,'min="128" max="1024" step="64"')+'</div>'
+ +'<div class="stage" style="background:#fff"><canvas id="qrcv" width="512" height="512" style="max-width:100%;height:auto" role="img" aria-label="Kode QR hasil"></canvas></div>'
+ +'<div class="result" id="res" aria-live="polite"></div>'
+ +'<div class="btnrow"><button class="btn lime" id="dl" disabled>Unduh QR PNG</button></div>'
+ +'<p class="hint">QR dibuat lokal di browser kamu — tidak ada pustaka luar dan teksmu tidak dikirim ke mana pun. Uji pindai dulu sebelum dicetak.</p>';
+ var ready=false;
+ function run(){var v=vals(body),cv=$("#qrcv",body),res=$("#res",body),dl=$("#dl",body);
+  ready=false;dl.disabled=true;
+  var text=String(v.teks||"").trim();
+  if(!text){res.innerHTML='<span class="err">Isi dulu link atau teksnya.</span>';
+   cv.getContext("2d").clearRect(0,0,cv.width,cv.height);return}
+  try{
+   var mod=qrMatrix(text),modSize=mod.length,quiet=4;
+   var size=Math.min(1024,Math.max(128,Math.floor(n(v.size))||512));
+   cv.width=size;cv.height=size;
+   var ctx=cv.getContext("2d"),scale=size/(modSize+quiet*2);
+   ctx.fillStyle="#fff";ctx.fillRect(0,0,size,size);ctx.fillStyle="#000";
+   for(var y=0;y<modSize;y++)for(var x=0;x<modSize;x++)if(mod[y][x])
+    ctx.fillRect(Math.floor((x+quiet)*scale),Math.floor((y+quiet)*scale),Math.ceil(scale),Math.ceil(scale));
+   ready=true;dl.disabled=false;
+   res.innerHTML="QR siap: <b>"+esc(text.length>60?text.slice(0,60)+"…":text)+"</b> ("+size+"×"+size+" px).";
+  }catch(e){res.innerHTML='<span class="err">'+esc(e.message)+"</span>"}
+ }
  $$("input",body).forEach(function(e){e.addEventListener("input",run)});run();
- $("#dl",body).onclick=function(){var cv=$("canvas",body),img=$("img",body);
-  if(cv)cv.toBlob(function(b){downloadBlob(b,"hamgz-qr.png")},"image/png");
-  else if(img){var a=document.createElement("a");a.href=img.src;a.download="hamgz-qr.png";a.click()}};
+ $("#dl",body).onclick=function(){if(!ready)return;
+  $("#qrcv",body).toBlob(function(b){if(b)downloadBlob(b,"hamgz-qr.png")},"image/png")};
 };
 RENDER["password"]=function(body){
  body.innerHTML='<div class="frow">'+F("Panjang karakter","len","number",16,'min="6" max="64"')
@@ -960,11 +1361,15 @@ RENDER["animasi-teks"]=function(body){
  wave:"@keyframes gelombang{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}\n.teks span{display:inline-block;animation:gelombang 1.1s ease-in-out infinite}",
  zoom:"@keyframes zoomSinema{from{transform:scale(1.6);opacity:0;letter-spacing:.2em}to{transform:scale(1);opacity:1}}\n.teks{animation:zoomSinema 1s cubic-bezier(.22,1,.36,1) both}"};
  function run(){var v=vals(body),stage=$("#stage",body);
-  var inner=v.gaya==="wave"?String(v.teks).split("").map(function(c,i){
+  var size=Math.min(110,Math.max(20,n(v.size)||52));
+  var inner=(!REDUCED&&v.gaya==="wave")?String(v.teks).split("").map(function(c,i){
     return '<span style="display:inline-block;animation:gelombang 1.1s ease-in-out '+(i*0.07)+'s infinite">'+esc(c===" "?"\u00a0":c)+"</span>"}).join("")
    :esc(v.teks);
-  stage.innerHTML='<style>'+CSS[v.gaya]+'</style><div class="teks" style="font-weight:800;font-size:'+n(v.size)+'px;color:'+esc(v.warna)+'">'+inner+"</div>";
-  $("#css",body).textContent=CSS[v.gaya]}
+  stage.innerHTML=(REDUCED?"":'<style>'+CSS[v.gaya]+"</style>")
+   +'<div class="teks" style="font-weight:800;font-size:'+size+'px;color:'+esc(v.warna)+'">'+inner+"</div>"
+   +(REDUCED?'<p class="hint">Pratinjau diam karena perangkatmu meminta kurangi gerakan (prefers-reduced-motion).</p>':"");
+  $("#css",body).textContent=CSS[v.gaya]
+   +"\n@media (prefers-reduced-motion: reduce){.teks,.teks span{animation:none}}"}
  $$("input,select",body).forEach(function(e){e.addEventListener("input",run)});
  $("#replay",body).onclick=run;
  $("#cp",body).onclick=function(){copyText($("#css",body).textContent,this)};
@@ -981,12 +1386,15 @@ RENDER["easing"]=function(body){
  +'<div class="btnrow"><button class="btn" id="go">Putar gerakan</button><button class="btn ghost" id="cp">Salin cubic-bezier</button></div>'
  +'<div class="result mono" id="res"></div>'
  +'<p class="hint">Patokan animasi HamGZ: elemen masuk pakai spring (stiffness ±120, damping ±13), kamera &amp; gerakan pakai ease-out per frame.</p>';
- function run(){var v=vals(body);$("#res",body).textContent="transition: transform "+v.dur+"s "+v.kurva+";"}
+ function run(){var v=vals(body);var dur=Math.min(10,Math.max(0.1,n(v.dur)||1));
+  $("#res",body).textContent="transition: transform "+dur+"s "+v.kurva+";"}
  $("#go",body).onclick=function(){var v=vals(body),ball=$("#ball",body),track=$("#track",body);
-  var jarak=track.clientWidth-56;
+  var jarak=Math.max(0,track.clientWidth-56);
+  if(REDUCED){ball.style.transition="none";ball.style.transform="translateX("+jarak+"px)";
+   $("#res",body).textContent="Gerakan dilompati ke akhir karena prefers-reduced-motion aktif. transition: transform "+v.dur+"s "+v.kurva+";";return}
   ball.style.transition="none";ball.style.transform="translateX(0)";
   requestAnimationFrame(function(){requestAnimationFrame(function(){
-   ball.style.transition="transform "+v.dur+"s "+v.kurva;
+   ball.style.transition="transform "+Math.min(10,Math.max(0.1,n(v.dur)||1))+"s "+v.kurva;
    ball.style.transform="translateX("+jarak+"px)"})})};
  $("#cp",body).onclick=function(){copyText($("#kurva",body).value,this)};
  $$("input,select",body).forEach(function(e){e.addEventListener("input",run)});run();
@@ -1021,55 +1429,84 @@ RENDER["teks-berjalan"]=function(body){
  body.innerHTML='<div class="frow">'+F("Teks berjalan","teks","text","Selamat datang di HamGZ Studio — animasi baru tiap hari!")
  +F("Kecepatan (detik per putaran)","dur","number",10,'min="3" max="40"')
  +'<label class="f"><span>Warna teks</span><input type="color" id="warna" value="#c6f16d"></label></div>'
- +'<div class="stage" id="stage"></div>'
- +'<div class="btnrow"><button class="btn ghost" id="cp">Salin HTML/CSS</button></div>';
+ +'<div class="stage stage-marquee" id="stage"></div>'
+ +'<div class="btnrow"><button class="btn ghost" id="cp">Salin HTML/CSS</button></div>'
+ +'<p class="hint">Snippet salinan sudah termasuk warna pilihanmu dan teksnya di-escape, jadi aman ditempel ke halaman lain.</p>';
+ function snippet(v){
+  var dur=Math.min(60,Math.max(2,n(v.dur)||10));
+  var warna=/^#[0-9a-fA-F]{6}$/.test(v.warna)?v.warna:"#c6f16d";
+  return '<div class="hamgz-marquee"><div class="hamgz-marquee-isi">'+esc(v.teks)+"</div></div>\n"
+  +"<style>\n.hamgz-marquee{overflow:hidden;white-space:nowrap}\n"
+  +".hamgz-marquee-isi{display:inline-block;padding-left:100%;font-weight:800;color:"+warna
+  +";animation:hamgz-jalan "+dur+"s linear infinite}\n"
+  +"@keyframes hamgz-jalan{from{transform:translateX(0)}to{transform:translateX(-100%)}}\n"
+  +"@media (prefers-reduced-motion: reduce){.hamgz-marquee-isi{animation:none;padding-left:0;white-space:normal}}\n</style>";
+ }
  function run(){var v=vals(body);
-  $("#stage",body).innerHTML='<div class="marquee" style="animation-duration:'+n(v.dur)+'s;color:'+esc(v.warna)+'">'+esc(v.teks)+"</div>"}
+  var dur=Math.min(60,Math.max(2,n(v.dur)||10));
+  $("#stage",body).innerHTML='<div class="marquee" style="animation-duration:'+dur+'s;animation-delay:-'+(dur/2)+'s;color:'+esc(v.warna)+'">'+esc(v.teks)+"</div>"}
  $$("input",body).forEach(function(e){e.addEventListener("input",run)});run();
- $("#cp",body).onclick=function(){var v=vals(body);
-  copyText('<div style="overflow:hidden;white-space:nowrap"><div style="display:inline-block;font-weight:800;animation:jalan '+v.dur+'s linear infinite">'+v.teks+'</div></div>\n<style>@keyframes jalan{from{transform:translateX(100%)}to{transform:translateX(-100%)}}</style>',this)};
+ $("#cp",body).onclick=function(){copyText(snippet(vals(body)),this)};
 };
 
 /* ===== CV & MOCKUP ===== */
 RENDER["buat-cv"]=function(body){
- body.innerHTML='<div class="frow">'+F("Nama lengkap","nama","text","Ilham Intishar")
- +F("Profesi / jabatan tujuan","profesi","text","Kreator Animasi & Video Editor")
- +F("Email","email","text","nama@email.com")+F("No. WhatsApp","wa","text","08xxxxxxxxxx")
- +F("Kota","kota","text","Indonesia")+F("Tautan portofolio","link","text","youtube.com/@Ham_gz")+'</div>'
- +TA("Ringkasan diri","ringkas","","Kreator animasi pendek vertikal…")
- +TA("Pengalaman (satu per baris: Jabatan — Tempat — Tahun)","pengalaman","","Kreator Animasi — HamGZ — 2026–sekarang")
+ body.innerHTML='<div class="frow">'+F("Nama lengkap","nama","text","",'placeholder="mis. Ilham Intishar"')
+ +F("Jabatan yang dilamar / profesi","profesi","text","",'placeholder="mis. Kreator Animasi & Video Editor"')
+ +F("Email","email","text","",'placeholder="nama@email.com"')+F("No. WhatsApp","wa","text","",'placeholder="08xxxxxxxxxx"')
+ +F("Kota","kota","text","",'placeholder="mis. Jakarta"')+F("Tautan portofolio","link","text","",'placeholder="mis. youtube.com/@Ham_gz"')+'</div>'
+ +TA("Ringkasan diri","ringkas","","2–3 kalimat: keahlian utama + bukti hasil, mis. “Kreator animasi pendek vertikal, 3 video/hari…”")
+ +TA("Pengalaman (satu per baris: Jabatan — Tempat — Tahun — hasil)","pengalaman","","Kreator Animasi — HamGZ — 2026–sekarang — …")
  +TA("Keahlian (pisahkan koma)","skill","","Animasi 3D, editing video, subtitle, motion graphic")
- +TA("Pendidikan","pendidikan","","")
+ +TA("Pendidikan","pendidikan","","Sekolah/kampus — jurusan — tahun")
+ +'<div class="result" id="res" aria-live="polite"></div>'
  +'<div class="btnrow"><button class="btn lime" id="dl">Unduh CV (HTML)</button></div>'
- +'<p class="hint">File HTML bisa dibuka di browser lalu dicetak/disimpan jadi PDF dari menu cetak browser.</p>';
- $("#dl",body).onclick=function(){var v=vals(body);
+ +'<p class="hint">Langkah berikutnya: buka file HTML-nya di browser, lalu menu ⋮ / Bagikan → Cetak → Simpan sebagai PDF. Contoh di kolom isian hanya petunjuk (placeholder) dan tidak ikut terunduh.</p>';
+ $("#dl",body).onclick=function(){var v=vals(body),res=$("#res",body);
+  if(!String(v.nama).trim()){res.innerHTML='<span class="err">Isi nama lengkap dulu sebelum mengunduh CV.</span>';return}
+  res.textContent="";
   var list=function(t){return "<ul>"+String(t).split("\n").filter(function(x){return x.trim()}).map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+"</ul>"};
+  var skillList=String(v.skill).split(",").map(function(x){return x.trim()}).filter(Boolean);
   var html='<!doctype html><html lang="id"><head><meta charset="utf-8"><title>CV '+esc(v.nama)+'</title>'
   +'<style>body{font-family:Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 24px;color:#1c2433;line-height:1.6}'
   +'h1{margin:0;font-size:32px}.prof{color:#5b4bd6;font-weight:bold;font-size:18px;margin:4px 0 10px}'
   +'.kontak{color:#555;font-size:14px;border-bottom:3px solid #5b4bd6;padding-bottom:14px}'
   +'h2{font-size:17px;text-transform:uppercase;letter-spacing:.06em;margin:26px 0 8px;color:#5b4bd6}ul{margin:0;padding-left:20px}</style></head><body>'
-  +"<h1>"+esc(v.nama)+'</h1><div class="prof">'+esc(v.profesi)+'</div>'
-  +'<div class="kontak">'+[v.email,v.wa,v.kota,v.link].filter(Boolean).map(esc).join(" · ")+"</div>"
-  +(v.ringkas?"<h2>Ringkasan</h2><p>"+esc(v.ringkas)+"</p>":"")
-  +(v.pengalaman?"<h2>Pengalaman</h2>"+list(v.pengalaman):"")
-  +(v.skill?"<h2>Keahlian</h2><p>"+esc(v.skill)+"</p>":"")
-  +(v.pendidikan?"<h2>Pendidikan</h2>"+list(v.pendidikan):"")
+  +"<h1>"+esc(v.nama)+'</h1>'+(v.profesi?'<div class="prof">'+esc(v.profesi)+"</div>":"")
+  +'<div class="kontak">'+[v.email,v.wa,v.kota,v.link].filter(function(x){return String(x).trim()}).map(esc).join(" · ")+"</div>"
+  +(v.ringkas.trim()?"<h2>Ringkasan</h2><p>"+esc(v.ringkas)+"</p>":"")
+  +(v.pengalaman.trim()?"<h2>Pengalaman</h2>"+list(v.pengalaman):"")
+  +(skillList.length?"<h2>Keahlian</h2><ul>"+skillList.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+"</ul>":"")
+  +(v.pendidikan.trim()?"<h2>Pendidikan</h2>"+list(v.pendidikan):"")
   +"</body></html>";
-  downloadText(html,"CV-"+String(v.nama).replace(/\s+/g,"-")+".html","text/html;charset=utf-8")};
+  downloadText(html,"CV-"+String(v.nama).trim().replace(/\s+/g,"-")+".html","text/html;charset=utf-8")};
 };
 RENDER["surat-lamaran"]=function(body){
- body.innerHTML='<div class="frow">'+F("Nama kamu","nama","text","Ilham Intishar")
- +F("Posisi yang dilamar","posisi","text","Video Editor")+F("Nama perusahaan","perusahaan","text","PT Contoh Kreatif")
- +F("Kota & tanggal","kotatgl","text","Jakarta, 23 Desember 2026")+F("Keahlian utama","skill","text","animasi 3D, editing video pendek, dan motion graphic")+'</div>'
- +TA("Hasil surat","out","","")
- +'<div class="btnrow"><button class="btn" id="cp">Salin surat</button><button class="btn ghost" id="dl">Unduh .txt</button></div>';
- function run(){var v=vals(body);
-  $("#out",body).value=v.kotatgl+"\n\nKepada Yth.\nHRD "+v.perusahaan+"\ndi tempat\n\nDengan hormat,\n\n"
-  +"Saya yang bertanda tangan di bawah ini, "+v.nama+", bermaksud melamar posisi "+v.posisi+" di "+v.perusahaan+". "
-  +"Saya memiliki keahlian di bidang "+v.skill+", terbiasa bekerja dengan tenggat yang ketat, dan senang mempelajari hal baru untuk meningkatkan kualitas hasil kerja.\n\n"
+ body.innerHTML='<div class="frow">'+F("Nama kamu","nama","text","",'placeholder="mis. Ilham Intishar"')
+ +F("Posisi yang dilamar","posisi","text","",'placeholder="mis. Video Editor"')
+ +F("Nama perusahaan","perusahaan","text","",'placeholder="mis. PT Contoh Kreatif"')
+ +F("Kota & tanggal","kotatgl","text","",'placeholder="mis. Jakarta, 23 Desember 2026"')
+ +F("Keahlian utama","skill","text","",'placeholder="mis. animasi 3D, editing video pendek, motion graphic"')+'</div>'
+ +TA("Hasil surat","out","","Isi kolom di atas, suratnya tersusun di sini…")
+ +'<div class="result" id="res" aria-live="polite"></div>'
+ +'<div class="btnrow"><button class="btn" id="cp" disabled>Salin surat</button><button class="btn ghost" id="dl" disabled>Unduh .txt</button></div>'
+ +'<p class="hint">Contoh di kolom isian hanya petunjuk dan tidak ikut tersalin/terunduh.</p>';
+ function run(){var v=vals(body),res=$("#res",body);
+  var kurang=[];
+  if(!v.nama.trim())kurang.push("nama");if(!v.posisi.trim())kurang.push("posisi");
+  if(!v.perusahaan.trim())kurang.push("perusahaan");
+  var siap=!kurang.length;
+  $("#cp",body).disabled=!siap;$("#dl",body).disabled=!siap;
+  if(!siap){$("#out",body).value="";
+   res.innerHTML="Isi dulu: <b>"+kurang.join(", ")+"</b> — setelah itu surat tersusun dan bisa disalin.";
+   return}
+  res.textContent="";
+  $("#out",body).value=(v.kotatgl.trim()?v.kotatgl.trim()+"\n\n":"")
+  +"Kepada Yth.\nHRD "+v.perusahaan.trim()+"\ndi tempat\n\nDengan hormat,\n\n"
+  +"Saya yang bertanda tangan di bawah ini, "+v.nama.trim()+", bermaksud melamar posisi "+v.posisi.trim()+" di "+v.perusahaan.trim()+". "
+  +(v.skill.trim()?"Saya memiliki keahlian di bidang "+v.skill.trim()+", terbiasa bekerja dengan tenggat yang ketat, dan senang mempelajari hal baru untuk meningkatkan kualitas hasil kerja.\n\n":"")
   +"Sebagai bahan pertimbangan, saya lampirkan CV dan portofolio. Saya berharap dapat diberikan kesempatan wawancara untuk menjelaskan lebih lanjut mengenai kualifikasi saya.\n\n"
-  +"Demikian surat lamaran ini saya sampaikan. Atas perhatian Bapak/Ibu, saya ucapkan terima kasih.\n\nHormat saya,\n\n\n"+v.nama}
+  +"Demikian surat lamaran ini saya sampaikan. Atas perhatian Bapak/Ibu, saya ucapkan terima kasih.\n\nHormat saya,\n\n\n"+v.nama.trim()}
  $$("input",body).forEach(function(e){if(e.id!=="out")e.addEventListener("input",run)});run();
  $("#cp",body).onclick=function(){copyText($("#out",body).value,this)};
  $("#dl",body).onclick=function(){downloadText($("#out",body).value,"surat-lamaran.txt")};
@@ -1107,6 +1544,31 @@ RENDER["mockup-hp"]=function(body){
 
 /* ===== HUB ===== */
 var activeCat="semua",query="";
+var currentTool=null,hubScroll=0;
+var SOON_ALT={
+ "hapus-background":"blur-sensor","upscale":"ubah-ukuran","ocr-gambar":"teks-pdf",
+ "kompres-video":"estimasi-file","video-mp3":"durasi-voiceover","video-clipper":"rasio-video",
+ "subtitle-otomatis":"srt-vtt","gabung-pdf":"jpg-pdf","pisah-pdf":"teks-pdf",
+ "kompres-pdf":"jpg-pdf","pdf-jpg":"jpg-pdf","pdf-word":"teks-pdf",
+ "rute-perjalanan":"easing","transisi-transparan":"lower-third","mockup-kemasan":"mockup-hp"};
+var SYNONYMS={
+ latar:["background","latar"],background:["latar","background"],
+ foto:["gambar","foto"],gambar:["gambar","foto"],suara:["audio","mp3","suara","voiceover"],
+ tulisan:["teks","tulisan"],unduh:["unduh","download"],kecilkan:["kompres","kecil"],
+ perkecil:["kompres","kecil"],sampul:["thumbnail","sampul","cover"],cover:["thumbnail","cover"],
+ sandi:["password","sandi"],barcode:["qr","barcode"],hitung:["kalkulator","hitung"],
+ gaji:["penghasilan","cpm"],uang:["penghasilan","rupiah","harga"],resmi:["pas foto"],
+ potong:["crop","potong","clipper"],gabung:["gabung","merge"],pisah:["pisah","split"]};
+function normText(t){return String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
+function toolMatches(t,q){
+ if(!q)return true;
+ var cat=CATS.filter(function(c){return c.id===t.cat})[0];
+ var hay=normText(t.name+" "+t.desc+" "+t.kw+" "+(cat?cat.name:""));
+ return q.split(/\s+/).filter(Boolean).every(function(word){
+  var alts=SYNONYMS[word]||[word];
+  return alts.some(function(a){return hay.indexOf(normText(a))>=0});
+ });
+}
 function toolCard(t){
  return '<button class="card'+(t.soon?" soon":"")+'" data-tool="'+t.id+'">'
  +'<span class="top"><span class="ic">'+icon(t.icon)+'</span>'
@@ -1115,60 +1577,98 @@ function toolCard(t){
 }
 function renderHub(){
  var live=TOOLS.filter(function(t){return !t.soon}).length;
- $("#stats").innerHTML="<span><b>"+live+"</b>alat siap pakai</span><span><b>"+CATS.length+"</b>kategori</span><span><b>"+TOOLS.filter(function(t){return t.soon}).length+"</b>segera hadir</span><span><b>0</b>file diunggah ke server</span>";
+ $("#stats").innerHTML="<span><b>"+live+"</b>alat siap pakai</span><span><b>"+CATS.length+"</b>kategori</span><span><b>"+TOOLS.filter(function(t){return t.soon}).length+"</b>segera hadir</span><span><b>0</b>file diunggah ke server kami</span>";
  var pills=[{id:"semua",name:"Semua",n:TOOLS.length}].concat(CATS.map(function(c){
   return {id:c.id,name:c.name.replace("Alat ","").replace("Bantu ",""),n:TOOLS.filter(function(t){return t.cat===c.id}).length}}));
  $("#pills").innerHTML=pills.map(function(p){
-  return '<button class="pill'+(activeCat===p.id?" on":"")+'" data-cat="'+p.id+'">'+esc(p.name)+'<span class="n">'+p.n+"</span></button>"}).join("");
+  return '<button class="pill'+(activeCat===p.id?" on":"")+'" data-cat="'+p.id+'" aria-pressed="'+(activeCat===p.id)+'">'+esc(p.name)+'<span class="n">'+p.n+"</span></button>"}).join("");
  $$("#pills .pill").forEach(function(b){b.onclick=function(){activeCat=b.dataset.cat;renderHub()}});
- var q=query.trim().toLowerCase();
+ var q=normText(query.trim());
  var html="",shown=0;
  CATS.forEach(function(c){
   if(activeCat!=="semua"&&activeCat!==c.id)return;
-  var list=TOOLS.filter(function(t){return t.cat===c.id&&(!q||(t.name+" "+t.desc+" "+t.kw).toLowerCase().indexOf(q)>=0)});
+  var list=TOOLS.filter(function(t){return t.cat===c.id&&toolMatches(t,q)});
   if(!list.length)return;shown+=list.length;
   html+='<section class="cat" id="cat-'+c.id+'"><h2><span class="ic">'+icon(c.icon)+"</span>"+esc(c.name)+"</h2><p>"+esc(c.desc)+'</p><div class="grid">'
    +list.map(toolCard).join("")+"</div></section>";
  });
  $("#sections").innerHTML=html;
  $("#empty").hidden=shown>0;
+ var st=$("#searchStatus");
+ if(st)st.textContent=(q||activeCat!=="semua")?("Menampilkan "+shown+" dari "+TOOLS.length+" alat."):"";
  $$("[data-tool]").forEach(function(b){b.onclick=function(){openTool(b.dataset.tool)}});
 }
-function openTool(id){
+function pushUrl(hash){
+ try{history.pushState({tool:hash||null},"",hash?("#"+hash):(location.pathname+location.search))}
+ catch(e){try{location.hash=hash||""}catch(e2){}}
+}
+function openTool(id,push){
  var t=TOOLS.filter(function(x){return x.id===id})[0];if(!t)return;
+ if(currentTool===null)hubScroll=window.scrollY;
+ runCleanup();
+ currentTool=id;window.__toolId=id;
  $("#hub").hidden=true;$("#toolpage").hidden=false;
  $("#toolTitle").textContent=t.name;
  $("#toolDesc").textContent=t.desc;
+ document.title=t.name+" — HamGZ Studio";
  var badge=$("#toolBadge");
  badge.textContent=t.soon?"SEGERA HADIR":"SIAP PAKAI · GRATIS";
  badge.className="badge"+(t.soon?" soon":"");
  var body=$("#toolBody");body.innerHTML="";
  if(t.soon||!RENDER[id]){
+  var alt=TOOLS.filter(function(x){return x.id===SOON_ALT[id]})[0];
   body.innerHTML='<p style="margin:0 0 8px;font-size:17px"><b>Alat ini sedang disiapkan.</b></p>'
   +'<p class="hint" style="margin:0">“'+esc(t.name)+'” butuh proses yang belum bisa berjalan penuh dan aman di browser saja, jadi belum kami buka daripada memberi hasil setengah jadi. Sementara itu, '+TOOLS.filter(function(x){return !x.soon}).length+' alat lain sudah siap dipakai.</p>'
-  +'<div class="btnrow"><button class="btn" id="soonBack">Lihat alat yang siap</button></div>';
-  $("#soonBack",body).onclick=goHub;
+  +'<div class="btnrow"><button class="btn" id="soonBack">Lihat alat yang siap</button>'
+  +(alt?'<button class="btn ghost" id="soonAlt">Sambil menunggu: '+esc(alt.name)+"</button>":"")+"</div>";
+  $("#soonBack",body).onclick=function(){goHub()};
+  if(alt)$("#soonAlt",body).onclick=function(){openTool(alt.id)};
  }else{
   try{RENDER[id](body)}catch(e){body.innerHTML='<p class="hint">Alat ini gagal dimuat: '+esc(e.message)+'</p>'}
  }
- if(location.hash!=="#"+id)history.replaceState(null,"","#"+id);
+ if(push!==false&&location.hash!=="#"+id)pushUrl(id);
  window.scrollTo(0,0);
+ var title=$("#toolTitle");title.setAttribute("tabindex","-1");
+ try{title.focus({preventScroll:true})}catch(e){}
 }
-function goHub(){
+function goHub(push,restoreScroll){
+ runCleanup();
+ currentTool=null;window.__toolId=null;
  $("#toolpage").hidden=true;$("#hub").hidden=false;
- history.replaceState(null,"","#");
+ document.title="HamGZ Studio — Alat Online Gratis";
+ if(push!==false&&location.hash)pushUrl(null);
  renderHub();
+ if(restoreScroll!==false)window.scrollTo(0,hubScroll);
 }
-$("#backBtn").onclick=goHub;
-$("#logoBtn").onclick=function(){activeCat="semua";query="";$("#q").value="";goHub();window.scrollTo(0,0)};
+function routeFromHash(){
+ var id=location.hash.replace(/^#/,"");
+ var known=id&&TOOLS.some(function(t){return t.id===id});
+ if(known){if(currentTool!==id)openTool(id,false)}
+ else if(currentTool!==null)goHub(false);
+}
+window.addEventListener("popstate",routeFromHash);
+window.addEventListener("hashchange",routeFromHash);
+$("#backBtn").onclick=function(){goHub()};
+$("#logoBtn").onclick=function(){activeCat="semua";query="";$("#q").value="";hubScroll=0;
+ if(currentTool!==null)goHub(true,false);else{renderHub()}window.scrollTo(0,0)};
 $$("[data-nav]").forEach(function(b){b.onclick=function(){
- activeCat=b.dataset.nav==="all"?"semua":b.dataset.nav;goHub();
- var el=$("#cat-"+activeCat);if(el)el.scrollIntoView({behavior:"smooth"})}});
+ activeCat=b.dataset.nav==="all"?"semua":b.dataset.nav;
+ if(currentTool!==null)goHub(true,false);else renderHub();
+ var el=$("#cat-"+activeCat);
+ if(el)el.scrollIntoView({behavior:REDUCED?"auto":"smooth"});
+ else window.scrollTo(0,0)}});
 $("#q").addEventListener("input",function(){query=this.value;renderHub()});
 $("#resetBtn").onclick=function(){query="";$("#q").value="";activeCat="semua";renderHub()};
 renderHub();
-if(location.hash.length>1){var startId=location.hash.slice(1);
- if(TOOLS.some(function(t){return t.id===startId}))openTool(startId)}
+if(location.hash.length>1){
+ var startId=location.hash.slice(1);
+ if(TOOLS.some(function(t){return t.id===startId})){
+  /* deep link: sisipkan entri hub agar tombol Back browser kembali ke hub */
+  try{history.replaceState({tool:null},"",location.pathname+location.search);
+      history.pushState({tool:startId},"","#"+startId)}catch(e){}
+  openTool(startId,false);
+ }
+}
 </script>
 </body>
 </html>
